@@ -1,0 +1,211 @@
+{
+  "date": "2026-11-30",
+  "edition": "am",
+  "briefing_path": "briefings/2026-11-30-am.md",
+  "stats": {
+    "candidates": 26,
+    "security": 13,
+    "trend": 12,
+    "pr": 0,
+    "column": 1,
+    "not_security": 0,
+    "events": 9
+  },
+  "events": [
+    {
+      "slug": "artex-ai-pentest-abuse",
+      "title": "오픈소스 AI 모의해킹 툴 아르텍스 악용 확산",
+      "category": "AI보안",
+      "summary": "중국과 북한 해커들이 AI 도구 아르텍스를 악용해 사이버 공격 속도를 높이고 있음",
+      "cves": []
+    },
+    {
+      "slug": "naonow-children-english-breach",
+      "title": "어린이 화상영어 나오나우 해킹으로 수업 예약 무단 취소",
+      "category": "침해사고",
+      "summary": "어린이 대상 온라인 화상영어 교육서비스가 해킹을 당해 수업 예약과 잔여 횟수가 변경되는 피해 발생",
+      "cves": []
+    },
+    {
+      "slug": "telegram-ios-security-warning",
+      "title": "텔레그램, 구형 iOS 사용자 대상 대규모 해킹 위협 보안 경고 발령",
+      "category": "취약점",
+      "summary": "구버전 아이폰 사용자를 대상으로 사이트 방문만으로 해킹될 수 있는 취약점에 대한 업데이트 권고",
+      "cves": []
+    },
+    {
+      "slug": "swiss-infrastructure-ai-agent-hack",
+      "title": "스위스 전력·수도·통신 핵심 기반시설, AI 에이전트 해킹 피해",
+      "category": "침해사고",
+      "summary": "스위스 사이버보안 당국이 AI 에이전트를 동원한 사이버 공격으로 자국 기관 시스템이 실제로 장악된 사례를 확인",
+      "cves": []
+    },
+    {
+      "slug": "internet-post-office-leak",
+      "title": "인터넷우체국 해킹으로 등기우편물 수취인 개인정보 유출",
+      "category": "침해사고",
+      "summary": "해외 IP를 이용한 해킹으로 인터넷우체국 모바일 웹 수취인 정보 등 대규모 개인정보 유출 확인",
+      "cves": []
+    },
+    {
+      "slug": "sunchang-library-breach",
+      "title": "순창군립도서관 해킹으로 이용자 개인정보 유출",
+      "category": "개인정보",
+      "summary": "도서관리시스템 해킹으로 이용자 성명, 연락처 등 개인정보 7천여 건 유출",
+      "cves": []
+    },
+    {
+      "slug": "gl-inet-router-kvm-malware",
+      "title": "지엘아이넷 라우터 및 KVM 장비 클라우드 관리 기능 해킹",
+      "category": "악성코드·랜섬웨어",
+      "summary": "클라우드 원격관리 서비스 해킹으로 일부 라우터와 원격 제어 장비에 악성코드 설치 확인",
+      "cves": []
+    },
+    {
+      "slug": "qdir-desktopok-supply-chain-attack",
+      "title": "큐디르 및 데스크톱OK 설치 파일 변조 공급망 공격",
+      "category": "악성코드·랜섬웨어",
+      "summary": "공식 사이트에서 배포된 무료 윈도 유틸리티 설치 파일이 원격 제어 악성코드가 심어진 파일로 변조",
+      "cves": []
+    },
+    {
+      "slug": "danawa-external-breach-service-down",
+      "title": "가격비교 플랫폼 다나와, 외부 침해 추정 사고로 서비스 중단",
+      "category": "개인정보",
+      "summary": "외부 불법 접근으로 시스템 침해사고가 발생해 일부 회원의 이름과 연락처 등 개인정보 유출",
+      "cves": []
+    }
+  ],
+  "labels": [
+    {
+      "id": 562433,
+      "label": "security",
+      "event_slug": "artex-ai-pentest-abuse"
+    },
+    {
+      "id": 562434,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 561337,
+      "label": "security",
+      "event_slug": "naonow-children-english-breach"
+    },
+    {
+      "id": 563037,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 563233,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 564465,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 564830,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 563689,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 566027,
+      "label": "security",
+      "event_slug": "telegram-ios-security-warning"
+    },
+    {
+      "id": 565663,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 567282,
+      "label": "security",
+      "event_slug": "swiss-infrastructure-ai-agent-hack"
+    },
+    {
+      "id": 566025,
+      "label": "security",
+      "event_slug": "internet-post-office-leak"
+    },
+    {
+      "id": 565700,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 564937,
+      "label": "security",
+      "event_slug": "sunchang-library-breach"
+    },
+    {
+      "id": 567281,
+      "label": "security",
+      "event_slug": "gl-inet-router-kvm-malware"
+    },
+    {
+      "id": 566217,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 568065,
+      "label": "security",
+      "event_slug": "qdir-desktopok-supply-chain-attack"
+    },
+    {
+      "id": 567280,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 567279,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 568424,
+      "label": "security",
+      "event_slug": "danawa-external-breach-service-down"
+    },
+    {
+      "id": 567413,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 569173,
+      "label": "security",
+      "event_slug": "swiss-infrastructure-ai-agent-hack"
+    },
+    {
+      "id": 568535,
+      "label": "security",
+      "event_slug": "danawa-external-breach-service-down"
+    },
+    {
+      "id": 568534,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 570291,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 570289,
+      "label": "trend",
+      "event_slug": null
+    }
+  ]
+}
