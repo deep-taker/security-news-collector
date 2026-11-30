@@ -1,0 +1,598 @@
+{
+  "date": "2026-11-30",
+  "edition": "pm",
+  "briefing_path": "briefings/2026-11-30-pm.md",
+  "stats": {
+    "candidates": 106,
+    "security": 51,
+    "trend": 10,
+    "pr": 31,
+    "column": 0,
+    "not_security": 14,
+    "events": 7
+  },
+  "events": [
+    {
+      "slug": "krx-disclosure-system-breach",
+      "title": "한국거래소 상장공시시스템 해킹으로 개인정보 유출",
+      "category": "침해사고",
+      "summary": "한국거래소 상장공시시스템에 악성코드가 삽입되어 138명의 개인정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "in9pay-hacking-fund-theft",
+      "title": "소액 해외송금업체 이나인페이 해킹으로 25억 원 자금 탈취",
+      "category": "침해사고",
+      "summary": "이나인페이가 해킹 공격을 받아 결제대금 약 25억 원을 탈취당해 금융감독원이 현장점검 착수",
+      "cves": []
+    },
+    {
+      "slug": "kt-sky-life-breach",
+      "title": "KT스카이라이프 해킹으로 고객 개인정보 유출",
+      "category": "개인정보",
+      "summary": "업무시스템 비인가 접근으로 고객관리번호 등 7만여 건의 개인정보 유출 확인",
+      "cves": []
+    },
+    {
+      "slug": "kofia-disclosure-system-breach",
+      "title": "금융투자협회 업무관리시스템 해킹으로 개인정보 유출",
+      "category": "침해사고",
+      "summary": "한국거래소에 이어 금융투자협회도 해킹을 당해 회원사 담당자 개인정보 유출",
+      "cves": []
+    },
+    {
+      "slug": "government-internet-log-retention-review",
+      "title": "정부, 인터넷 로그기록 보관기간 1년 연장 검토",
+      "category": "정책·제도",
+      "summary": "AI 부정행위 수사 등 증거 보존을 위해 인터넷 로그기록 보관 기간을 3개월에서 1년으로 연장 검토",
+      "cves": []
+    },
+    {
+      "slug": "kisa-illegal-spam-guide-rev8",
+      "title": "KISA, 불법스팸 방지 정보통신망법 안내서 제8차 개정본 발간",
+      "category": "정책·제도",
+      "summary": "불법스팸 방지 의무 및 위반 시 최대 6% 과징금 부과 기준을 담은 정보통신망법 안내서 8차 개정본 발간",
+      "cves": []
+    },
+    {
+      "slug": "white-house-ai-chip-export-control",
+      "title": "미 백악관, AI 칩 중국 유출 확인 시 추가 수출 통제 및 심사 강화",
+      "category": "AI보안",
+      "summary": "최첨단 AI 반도체의 대중국 유출 확인 시 기존 수출 통제 강화 및 차세대 칩 판매 심사 확대 방침",
+      "cves": []
+    }
+  ],
+  "labels": [
+    {
+      "id": 580512,
+      "label": "security",
+      "event_slug": "government-internet-log-retention-review"
+    },
+    {
+      "id": 581728,
+      "label": "security",
+      "event_slug": "kofia-disclosure-system-breach"
+    },
+    {
+      "id": 580274,
+      "label": "security",
+      "event_slug": "kisa-illegal-spam-guide-rev8"
+    },
+    {
+      "id": 580350,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 580346,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 580341,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 579195,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 579986,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 579876,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 580282,
+      "label": "security",
+      "event_slug": "kt-sky-life-breach"
+    },
+    {
+      "id": 579787,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 579784,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 579236,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 579779,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 579286,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 579194,
+      "label": "security",
+      "event_slug": "krx-disclosure-system-breach"
+    },
+    {
+      "id": 579193,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 579192,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 579191,
+      "label": "security",
+      "event_slug": "kisa-illegal-spam-guide-rev8"
+    },
+    {
+      "id": 579776,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 579974,
+      "label": "security",
+      "event_slug": "kisa-illegal-spam-guide-rev8"
+    },
+    {
+      "id": 579190,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 579323,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 579189,
+      "label": "security",
+      "event_slug": "kt-sky-life-breach"
+    },
+    {
+      "id": 579972,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 579874,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 579322,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 579188,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 579187,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 579873,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 579186,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 579971,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 580498,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 581091,
+      "label": "security",
+      "event_slug": "white-house-ai-chip-export-control"
+    },
+    {
+      "id": 581143,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 581001,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 580497,
+      "label": "security",
+      "event_slug": "kisa-illegal-spam-guide-rev8"
+    },
+    {
+      "id": 580397,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 580496,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 580997,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 580495,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 580455,
+      "label": "security",
+      "event_slug": "kofia-disclosure-system-breach"
+    },
+    {
+      "id": 581090,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 580396,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 580454,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 580395,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 581499,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 580987,
+      "label": "security",
+      "event_slug": "in9pay-hacking-fund-theft"
+    },
+    {
+      "id": 580394,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 580453,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 580984,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 580983,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 580982,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 580452,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 581490,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 580451,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 580450,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 580449,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 580494,
+      "label": "security",
+      "event_slug": "in9pay-hacking-fund-theft"
+    },
+    {
+      "id": 580532,
+      "label": "security",
+      "event_slug": "kt-sky-life-breach"
+    },
+    {
+      "id": 580448,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 580447,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 580446,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 581188,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 581087,
+      "label": "security",
+      "event_slug": "krx-disclosure-system-breach"
+    },
+    {
+      "id": 580530,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 580445,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 581611,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 581612,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 580528,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 581219,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 581710,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 581218,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 582815,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 580444,
+      "label": "security",
+      "event_slug": "kt-sky-life-breach"
+    },
+    {
+      "id": 582741,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 582761,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 582389,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 582812,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 582807,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 582221,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 582456,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 582220,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 582384,
+      "label": "security",
+      "event_slug": null,
+      "line": "법원은 모바일 쿠폰 정산금 청구 소송에서 해킹이 불가항력이 아니라고 판시해 11번가의 손을 들어주었다"
+    },
+    {
+      "id": 582744,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 582803,
+      "label": "security",
+      "event_slug": "kt-sky-life-breach"
+    },
+    {
+      "id": 582745,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 581610,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 582329,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 581709,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 582798,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 581609,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 582216,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 582377,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 582376,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 582789,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 582788,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 582787,
+      "label": "security",
+      "event_slug": "in9pay-hacking-fund-theft"
+    },
+    {
+      "id": 582374,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 582212,
+      "label": "security",
+      "event_slug": "kt-sky-life-breach"
+    },
+    {
+      "id": 581661,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 582424,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 581745,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 581660,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 581659,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 582207,
+      "label": "security",
+      "event_slug": "kofia-disclosure-system-breach"
+    }
+  ]
+}
