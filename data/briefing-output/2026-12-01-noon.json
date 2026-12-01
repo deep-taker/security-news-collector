@@ -1,0 +1,301 @@
+{
+  "date": "2026-12-01",
+  "edition": "noon",
+  "briefing_path": "briefings/2026-12-01-noon.md",
+  "stats": {
+    "candidates": 51,
+    "security": 29,
+    "trend": 9,
+    "pr": 7,
+    "column": 2,
+    "not_security": 4,
+    "events": 4
+  },
+  "events": [
+    {
+      "slug": "college-board-ai-breach",
+      "title": "미국 SAT 주관사 칼리지보드, AI 해킹 도구 공격으로 서비스 중단",
+      "category": "침해사고",
+      "summary": "미국 SAT 주관 기관인 칼리지보드가 AI 해킹 도구를 동원한 공격으로 신규 가입과 재정 지원 신청 시스템을 중단함",
+      "cves": []
+    },
+    {
+      "slug": "fnguide-breach",
+      "title": "금융권 해킹 도미노 현상 속 에프앤가이드 개인정보 유출 발생",
+      "category": "침해사고",
+      "summary": "한국거래소에 이어 금융투자협회와 금융정보 제공업체 에프앤가이드에서도 외부 해킹으로 개인정보 유출 발생",
+      "cves": []
+    },
+    {
+      "slug": "ai-rsa-2048-decrypt-rumor",
+      "title": "AI의 RSA-2048 암호체계 해독설 확산 및 양자보안 대책 시급",
+      "category": "취약점",
+      "summary": "AI의 RSA 암호 해독설로 글로벌 암호학계가 긴장하며 국가 차원의 양자보안 전략 마련 촉구",
+      "cves": []
+    },
+    {
+      "slug": "internet-post-office-leak",
+      "title": "인터넷우체국 해킹으로 등기우편물 수취인 개인정보 유출",
+      "category": "침해사고",
+      "summary": "인터넷우체국 모바일 웹 수취인 정보 등 대규모 개인정보 유출 피해 규모가 73만여 명으로 확대",
+      "cves": []
+    }
+  ],
+  "labels": [
+    {
+      "id": 592472,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 591402,
+      "label": "security",
+      "event_slug": "college-board-ai-breach"
+    },
+    {
+      "id": 591354,
+      "label": "security",
+      "event_slug": "fnguide-breach"
+    },
+    {
+      "id": 591279,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 590878,
+      "label": "security",
+      "event_slug": "ai-rsa-2048-decrypt-rumor"
+    },
+    {
+      "id": 591348,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 591276,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 592068,
+      "label": "security",
+      "event_slug": "ai-rsa-2048-decrypt-rumor"
+    },
+    {
+      "id": 591502,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 592005,
+      "label": "security",
+      "event_slug": "ai-rsa-2048-decrypt-rumor"
+    },
+    {
+      "id": 592004,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 592218,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 591996,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 591994,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 592475,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 591401,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 591501,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 591535,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 592468,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 591964,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 591960,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 593723,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 592066,
+      "label": "security",
+      "event_slug": "ai-rsa-2048-decrypt-rumor"
+    },
+    {
+      "id": 592025,
+      "label": "security",
+      "event_slug": "ai-rsa-2048-decrypt-rumor"
+    },
+    {
+      "id": 593725,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 592601,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 593751,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 592696,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 592695,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 592600,
+      "label": "security",
+      "event_slug": "internet-post-office-leak"
+    },
+    {
+      "id": 592694,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 593749,
+      "label": "security",
+      "event_slug": "ai-rsa-2048-decrypt-rumor"
+    },
+    {
+      "id": 593197,
+      "label": "security",
+      "event_slug": "ai-rsa-2048-decrypt-rumor"
+    },
+    {
+      "id": 593192,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 592645,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 592599,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 592693,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 592598,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 592597,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 592596,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 593178,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 592644,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 592692,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 592643,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 592642,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 592595,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 592594,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 593738,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 592593,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 593405,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 592592,
+      "label": "not_security",
+      "event_slug": null
+    }
+  ]
+}
