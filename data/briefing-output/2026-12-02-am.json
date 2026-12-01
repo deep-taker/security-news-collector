@@ -1,0 +1,319 @@
+{
+  "date": "2026-12-02",
+  "edition": "am",
+  "briefing_path": "briefings/2026-12-02-am.md",
+  "stats": {
+    "candidates": 31,
+    "security": 20,
+    "trend": 4,
+    "pr": 5,
+    "column": 0,
+    "not_security": 2,
+    "events": 13
+  },
+  "events": [
+    {
+      "slug": "connected-car-military-access-limit",
+      "title": "국방부, 국가정보원 보안 강화 방침에 따라 커넥티드카 군사시설 출입 제한",
+      "category": "국방·방산",
+      "summary": "국방부가 군사시설 내 커넥티드카 출입을 통제하는 기준을 마련하고 내년 1월부터 시행",
+      "cves": []
+    },
+    {
+      "slug": "rhysida-ai-coding-tool-abuse",
+      "title": "랜섬웨어 조직 라이시다 연계 공격자, 오픈소스 AI 코딩 도구 악용",
+      "category": "악성코드·랜섬웨어",
+      "summary": "랜섬웨어 조직 라이시다와 연계된 공격자가 오픈소스 AI 코딩 도구를 정찰 및 도구 제작에 활용",
+      "cves": []
+    },
+    {
+      "slug": "government-anti-daepopon-policy",
+      "title": "정부, 보이스피싱 근절 위해 대포폰 개통 시 다중 인증 및 제재 강화",
+      "category": "정책·제도",
+      "summary": "안면 인증 등 다중 인증 체계를 확대하고 부정개통 유통점 및 이동통신사 책임 강화",
+      "cves": []
+    },
+    {
+      "slug": "nh-investment-securities-breach",
+      "title": "NH투자증권 외부 해킹으로 임직원 및 고객 정보 유출",
+      "category": "침해사고",
+      "summary": "외부 비정상 접근으로 임직원 및 협력사, 고객 등 5102명의 내부 업무 관련 정보 유출",
+      "cves": []
+    },
+    {
+      "slug": "hanwha-life-breach",
+      "title": "한화생명 다이렉트 홈페이지 해킹으로 개인정보 유출",
+      "category": "침해사고",
+      "summary": "다이렉트 홈페이지에 대한 외부 비인가 접근으로 고객 및 보험설계사 288명의 정보 유출",
+      "cves": []
+    },
+    {
+      "slug": "nexon-games-leak",
+      "title": "넥슨게임즈, 미공개 신작 개발 자료 무단 유출 의혹 관련 추가 정황 확보",
+      "category": "침해사고",
+      "summary": "디나미스 원 관련 신작 개발 자료 무단 유출 의혹과 관련해 내부 회의록 및 추가 정황 공개",
+      "cves": []
+    },
+    {
+      "slug": "enterin-breach",
+      "title": "ERP 소프트웨어 기업 엔터인 해킹으로 임직원 및 거래처 개인정보 유출",
+      "category": "침해사고",
+      "summary": "외부 해킹으로 데모 웹사이트에 악성코드가 삽입되어 7천여 건의 개인정보 유출",
+      "cves": []
+    },
+    {
+      "slug": "anthropic-pqc-vuln",
+      "title": "앤트로픽 AI 모델을 활용한 양자내성암호 표준 기술 약점 발견",
+      "category": "AI보안",
+      "summary": "미공개 AI 모델을 이용해 양자내성암호 표준 기술의 이론적 약점과 해결 알고리즘 발견",
+      "cves": []
+    },
+    {
+      "slug": "mangopay-breach",
+      "title": "결제 청구 서비스 망고페이 두 차례 해킹으로 개인정보 유출",
+      "category": "침해사고",
+      "summary": "서버 취약점을 악용한 외부 침입으로 가맹점 결제 및 청구 고객 1429명의 개인정보 유출",
+      "cves": []
+    },
+    {
+      "slug": "donga-univ-library-breach",
+      "title": "동아대 도서관 전자책 대여 시스템 해킹으로 개인정보 유출",
+      "category": "침해사고",
+      "summary": "전자책 대여 시스템 해킹으로 이용자의 학번, 이름, 접속 기록 등 6만 5천여 건 유출",
+      "cves": []
+    },
+    {
+      "slug": "douzone-bizon-breach",
+      "title": "과기정통부, 더존비즈온 침해사고 민관합동조사단 조사 착수",
+      "category": "침해사고",
+      "summary": "백업서비스 해킹 여파로 한화커넥트 등 여러 고객사로 개인정보 유출 피해 확산 정황",
+      "cves": []
+    },
+    {
+      "slug": "defense-semiconductor-law",
+      "title": "국방반도체법 시행령 제정…핵심 전략기술 유출 방지 및 공급망 보안 강화",
+      "category": "정책·제도",
+      "summary": "국방반도체 연구개발부터 무기체계 적용까지 전 주기 기술보호체계 구축을 위한 법률 시행",
+      "cves": []
+    },
+    {
+      "slug": "boram-sangjo-leaders-breach",
+      "title": "보람상조리더스 해킹으로 사원 개인정보 및 은행 계좌번호 유출",
+      "category": "침해사고",
+      "summary": "업무시스템에 대한 외부 해킹으로 사원번호, 계좌번호 등 개인정보 유출 확인",
+      "cves": []
+    }
+  ],
+  "labels": [
+    {
+      "id": 597555,
+      "label": "security",
+      "event_slug": "connected-car-military-access-limit"
+    },
+    {
+      "id": 597445,
+      "label": "security",
+      "event_slug": "rhysida-ai-coding-tool-abuse"
+    },
+    {
+      "id": 598218,
+      "label": "security",
+      "event_slug": "government-anti-daepopon-policy"
+    },
+    {
+      "id": 597444,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 598168,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 597443,
+      "label": "security",
+      "event_slug": "nh-investment-securities-breach"
+    },
+    {
+      "id": 597442,
+      "label": "security",
+      "event_slug": "hanwha-life-breach"
+    },
+    {
+      "id": 598122,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 597441,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 597440,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 597439,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 597575,
+      "label": "security",
+      "event_slug": "nexon-games-leak"
+    },
+    {
+      "id": 598564,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 597490,
+      "label": "security",
+      "event_slug": "enterin-breach"
+    },
+    {
+      "id": 597489,
+      "label": "security",
+      "event_slug": "nh-investment-securities-breach"
+    },
+    {
+      "id": 598825,
+      "label": "security",
+      "event_slug": "nexon-games-leak"
+    },
+    {
+      "id": 599291,
+      "label": "security",
+      "event_slug": "nexon-games-leak"
+    },
+    {
+      "id": 598824,
+      "label": "security",
+      "event_slug": "anthropic-pqc-vuln"
+    },
+    {
+      "id": 598743,
+      "label": "security",
+      "event_slug": "mangopay-breach"
+    },
+    {
+      "id": 598742,
+      "label": "security",
+      "event_slug": "donga-univ-library-breach"
+    },
+    {
+      "id": 598741,
+      "label": "security",
+      "event_slug": "douzone-bizon-breach"
+    },
+    {
+      "id": 598740,
+      "label": "security",
+      "event_slug": "defense-semiconductor-law"
+    },
+    {
+      "id": 598739,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 600758,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 600538,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 600536,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 600785,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 601730,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 601232,
+      "label": "security",
+      "event_slug": "boram-sangjo-leaders-breach"
+    },
+    {
+      "id": 603093,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 604369,
+      "label": "pr",
+      "event_slug": null
+    }
+  ],
+  "security_events": [
+    {
+      "name": "정보보호 인재혁신협의체 출범 기념 세미나",
+      "start_date": "2026-12-01",
+      "end_date": null,
+      "place": "서울 삼성동 그랜드 인터컨티넨탈 파르나스",
+      "organizer": "과학기술정보통신부",
+      "url": null,
+      "major": true,
+      "note": "AI 시대 변화하는 보안 인재상 및 민관 협력 논의",
+      "article_ids": [
+        597444
+      ]
+    },
+    {
+      "name": "2026 AI 보안 산업 발전 전략 세미나",
+      "start_date": "2026-12-01",
+      "end_date": null,
+      "place": "서울 그랜드 인터컨티넨탈 파르나스",
+      "organizer": null,
+      "url": null,
+      "major": true,
+      "note": "AI 확산과 자동화 위협에 따른 보안 현장 부담과 민관 협력 해법 논의",
+      "article_ids": [
+        597441
+      ]
+    },
+    {
+      "name": "2026 FIDO 얼라이언스 서울 세미나",
+      "start_date": "2026-12-01",
+      "end_date": null,
+      "place": "서울 강남구 한국과학기술회관",
+      "organizer": "FIDO 얼라이언스",
+      "url": null,
+      "major": false,
+      "note": "스마트폰 간 비밀번호 및 패스키 이전 기술 구현 사례 소개",
+      "article_ids": [
+        598564
+      ]
+    },
+    {
+      "name": "화이트햇 2026 콘퍼런스",
+      "start_date": "2026-12-01",
+      "end_date": null,
+      "place": "서울 엘타워",
+      "organizer": "국방부 및 사이버작전사령부",
+      "url": null,
+      "major": true,
+      "note": "AI 시대 사이버 전장 주도권 확보 전략 및 군 사이버 작전역량 강화 논의",
+      "article_ids": [
+        597439,
+        598739
+      ]
+    }
+  ]
+}
