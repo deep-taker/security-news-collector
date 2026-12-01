@@ -1,0 +1,420 @@
+{
+  "date": "2026-12-01",
+  "edition": "pm",
+  "briefing_path": "briefings/2026-12-01-pm.md",
+  "stats": {
+    "candidates": 70,
+    "security": 29,
+    "trend": 20,
+    "pr": 12,
+    "column": 1,
+    "not_security": 8,
+    "events": 5
+  },
+  "events": [
+    {
+      "slug": "nh-investment-securities-breach",
+      "title": "NH투자증권 외부 해킹으로 임직원 및 고객 정보 유출",
+      "category": "침해사고",
+      "summary": "외부 비정상 접근으로 임직원 및 협력사, 고객 등 5102명의 내부 업무 관련 정보 유출",
+      "cves": []
+    },
+    {
+      "slug": "hanwha-life-breach",
+      "title": "한화생명 다이렉트 홈페이지 해킹으로 개인정보 유출",
+      "category": "침해사고",
+      "summary": "다이렉트 홈페이지에 대한 외부 비인가 접근으로 고객 및 보험설계사 288명의 정보 유출",
+      "cves": []
+    },
+    {
+      "slug": "anthropic-pqc-vuln",
+      "title": "앤트로픽 AI 모델을 활용한 양자내성암호 표준 기술 약점 발견",
+      "category": "AI보안",
+      "summary": "미공개 AI 모델을 이용해 양자내성암호 표준 기술의 이론적 약점과 해결 알고리즘 발견",
+      "cves": []
+    },
+    {
+      "slug": "information-security-talent-council",
+      "title": "과학기술정보통신부, AI 시대 대비 정보보호 인재혁신협의체 발족",
+      "category": "정책·제도",
+      "summary": "AI 시대 보안 위협 대응과 최정예 인재 양성을 위한 민관 협력 협의체 출범",
+      "cves": []
+    },
+    {
+      "slug": "xgate-anthropic-cvp",
+      "title": "엑스게이트, 앤트로픽 CVP 레드팀 참여해 신규 취약점 CVE 등록",
+      "category": "취약점",
+      "summary": "생성형 AI를 활용한 보안 검증 연구를 통해 신규 취약점을 발굴하고 CVE 공식 등재",
+      "cves": [
+        "CVE-2026-124747"
+      ]
+    }
+  ],
+  "labels": [
+    {
+      "id": 596329,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 594532,
+      "label": "security",
+      "event_slug": "xgate-anthropic-cvp"
+    },
+    {
+      "id": 593791,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 593891,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 593790,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 594481,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 594389,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 594883,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 594947,
+      "label": "security",
+      "event_slug": "xgate-anthropic-cvp"
+    },
+    {
+      "id": 594943,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 594877,
+      "label": "security",
+      "event_slug": "nh-investment-securities-breach"
+    },
+    {
+      "id": 595001,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 593890,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 594874,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 593840,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 594603,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 596105,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 595621,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 595622,
+      "label": "security",
+      "event_slug": "information-security-talent-council"
+    },
+    {
+      "id": 595787,
+      "label": "security",
+      "event_slug": "information-security-talent-council"
+    },
+    {
+      "id": 595620,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 596146,
+      "label": "security",
+      "event_slug": "nh-investment-securities-breach"
+    },
+    {
+      "id": 595785,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 595618,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 595614,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 595000,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 594999,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 596108,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 595606,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 595052,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 595102,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 595101,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 595051,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 595100,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 594998,
+      "label": "security",
+      "event_slug": "anthropic-pqc-vuln"
+    },
+    {
+      "id": 595099,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 595050,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 595593,
+      "label": "security",
+      "event_slug": "nh-investment-securities-breach"
+    },
+    {
+      "id": 595098,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 595097,
+      "label": "security",
+      "event_slug": "information-security-talent-council"
+    },
+    {
+      "id": 594997,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 595049,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 595584,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 595813,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 595048,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 595047,
+      "label": "security",
+      "event_slug": "xgate-anthropic-cvp"
+    },
+    {
+      "id": 596255,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 596922,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 596254,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 597027,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 596253,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 596304,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 596979,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 596205,
+      "label": "security",
+      "event_slug": "information-security-talent-council"
+    },
+    {
+      "id": 596204,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 596303,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 596975,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 597326,
+      "label": "security",
+      "event_slug": "anthropic-pqc-vuln"
+    },
+    {
+      "id": 596970,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 596348,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 596203,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 597324,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 596969,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 597383,
+      "label": "security",
+      "event_slug": "hanwha-life-breach"
+    },
+    {
+      "id": 596810,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 596918,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 596968,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 596794,
+      "label": "security",
+      "event_slug": "anthropic-pqc-vuln"
+    },
+    {
+      "id": 596967,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 597063,
+      "label": "trend",
+      "event_slug": null
+    }
+  ],
+  "security_events": [
+    {
+      "name": "The COIN 2026",
+      "start_date": "2026-12-03",
+      "end_date": null,
+      "place": "서울 삼성동 코엑스",
+      "organizer": "웹3.0포럼",
+      "url": null,
+      "major": false,
+      "note": null,
+      "article_ids": [
+        593891
+      ]
+    }
+  ]
+}
