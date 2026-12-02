@@ -1,0 +1,539 @@
+{
+  "date": "2026-12-02",
+  "edition": "pm",
+  "briefing_path": "briefings/2026-12-02-pm.md",
+  "stats": {
+    "candidates": 83,
+    "security": 39,
+    "trend": 11,
+    "pr": 27,
+    "column": 0,
+    "not_security": 6,
+    "events": 9
+  },
+  "events": [
+    {
+      "slug": "amanda-dating-app-breach",
+      "title": "소개팅 앱 아만다 해킹으로 익명 게시글 및 위치정보 유출",
+      "category": "침해사고",
+      "summary": "누적 회원 700만 명의 소개팅 앱 아만다가 외부 해킹으로 계정 정보와 익명 게시글, 위치 기반 기록 등 유출",
+      "cves": []
+    },
+    {
+      "slug": "kt-hacking-evidence-destruction",
+      "title": "KT 해킹 조사 과정서 증거 인멸 혐의 전직 간부 2명 송치",
+      "category": "침해사고",
+      "summary": "경찰이 KT 해킹 조사 당시 정부에 허위 보고를 하고 관련 서버를 고의 폐기한 전직 보안실장 등 간부 2명 송치",
+      "cves": []
+    },
+    {
+      "slug": "meta-m-outsourcing-breach-expansion",
+      "title": "고객상담 위탁업체 메타엠 해킹 여파로 삼성화재 등 피해 확산",
+      "category": "침해사고",
+      "summary": "메타엠 시스템 해킹으로 삼성화재 등 여러 기업의 고객 및 상담 관련 정보가 유출되며 위탁 보안 관리 부실 도마 위",
+      "cves": []
+    },
+    {
+      "slug": "opsnow-cloud-management-breach",
+      "title": "클라우드 관리기업 옵스나우 해킹으로 고객 및 연동 정보 유출",
+      "category": "침해사고",
+      "summary": "외부 공격자가 관리자 권한을 가장해 옵스나우에 접근해 고객 정보와 AWS 등 클라우드 연동 정보 유출",
+      "cves": []
+    },
+    {
+      "slug": "government-internet-log-retention-review",
+      "title": "정부, 인터넷 로그기록 보관기간 1년 연장 검토",
+      "category": "정책·제도",
+      "summary": "AI 부정행위 수사 등 증거 보존을 위해 인터넷 로그기록 보관 기간을 3개월에서 1년으로 연장 검토",
+      "cves": []
+    },
+    {
+      "slug": "ai-api-router-abuse",
+      "title": "AI 에이전트용 API 중계 서비스, 악성코드 유포·인증정보 탈취에 악용",
+      "category": "AI 보안",
+      "summary": "이탈리아와 스위스 보안 당국이 인공지능 에이전트를 악용한 사이버 공격으로 다수 시스템이 침해됐다고 발표",
+      "cves": []
+    },
+    {
+      "slug": "ai-rsa-2048-decrypt-rumor",
+      "title": "AI의 RSA-2048 암호체계 해독설 확산 및 양자보안 대책 시급",
+      "category": "취약점",
+      "summary": "AI의 RSA 암호 해독설로 글로벌 암호학계가 긴장하며 국가 차원의 양자보안 전략 마련 촉구",
+      "cves": []
+    },
+    {
+      "slug": "xgate-anthropic-cvp",
+      "title": "엑스게이트, 앤트로픽 CVP 레드팀 참여해 신규 취약점 CVE 등록",
+      "category": "취약점",
+      "summary": "생성형 AI를 활용한 보안 검증 연구를 통해 신규 취약점을 발굴하고 CVE 공식 등재",
+      "cves": [
+        "CVE-2026-124747"
+      ]
+    },
+    {
+      "slug": "nexon-games-leak",
+      "title": "넥슨게임즈, 미공개 신작 개발 자료 무단 유출 의혹 관련 추가 정황 확보",
+      "category": "침해사고",
+      "summary": "디나미스 원 관련 신작 개발 자료 무단 유출 의혹과 관련해 내부 회의록 및 추가 정황 공개",
+      "cves": []
+    }
+  ],
+  "labels": [
+    {
+      "id": 609421,
+      "label": "security",
+      "event_slug": "amanda-dating-app-breach"
+    },
+    {
+      "id": 609418,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 610636,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 609492,
+      "label": "security",
+      "event_slug": "kt-hacking-evidence-destruction"
+    },
+    {
+      "id": 609428,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 609489,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 608930,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 609123,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 609020,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 609019,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 609018,
+      "label": "security",
+      "event_slug": "government-internet-log-retention-review"
+    },
+    {
+      "id": 608912,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 608911,
+      "label": "security",
+      "event_slug": "ai-api-router-abuse"
+    },
+    {
+      "id": 608333,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 609484,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 608907,
+      "label": "security",
+      "event_slug": "ai-rsa-2048-decrypt-rumor"
+    },
+    {
+      "id": 609119,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 608904,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 609118,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 609116,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 608332,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 608331,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 608329,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 608330,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 608428,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 608378,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 608327,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 608328,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 609115,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 608427,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 608377,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 609601,
+      "label": "security",
+      "event_slug": "amanda-dating-app-breach"
+    },
+    {
+      "id": 610289,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 609643,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 609600,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 609599,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 609598,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 609542,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 610234,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 609541,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 610180,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 610166,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 610334,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 609597,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 610163,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 609596,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 609595,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 610232,
+      "label": "security",
+      "event_slug": "ai-api-router-abuse"
+    },
+    {
+      "id": 609594,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 610330,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 610148,
+      "label": "security",
+      "event_slug": "xgate-anthropic-cvp"
+    },
+    {
+      "id": 610147,
+      "label": "security",
+      "event_slug": "nexon-games-leak"
+    },
+    {
+      "id": 609593,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 610146,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 609592,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 609591,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 609642,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 610365,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 610126,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 609641,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 610122,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 610230,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 611940,
+      "label": "security",
+      "event_slug": "meta-m-outsourcing-breach-expansion"
+    },
+    {
+      "id": 611939,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 611583,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 611937,
+      "label": "security",
+      "event_slug": "government-internet-log-retention-review"
+    },
+    {
+      "id": 611578,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 611408,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 611577,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 611574,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 610855,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 611517,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 610806,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 610854,
+      "label": "security",
+      "event_slug": "meta-m-outsourcing-breach-expansion"
+    },
+    {
+      "id": 611569,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 610892,
+      "label": "security",
+      "event_slug": "nexon-games-leak"
+    },
+    {
+      "id": 611568,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 611567,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 611565,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 611931,
+      "label": "security",
+      "event_slug": "amanda-dating-app-breach"
+    },
+    {
+      "id": 610805,
+      "label": "security",
+      "event_slug": "opsnow-cloud-management-breach"
+    },
+    {
+      "id": 611355,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 610804,
+      "label": "security",
+      "event_slug": "meta-m-outsourcing-breach-expansion"
+    }
+  ],
+  "security_events": [
+    {
+      "name": "2026 인공지능 해킹방어대회",
+      "start_date": "2026-12-02",
+      "end_date": null,
+      "place": "서울 코엑스",
+      "organizer": "과학기술정보통신부·한국인터넷진흥원·한국정보보호산업협회",
+      "url": null,
+      "major": true,
+      "note": "AI 기반 보안 위협 대응 인재 양성 및 해킹방어 경진대회 시상식",
+      "article_ids": [
+        608332
+      ]
+    },
+    {
+      "name": "K-DEX 2026 (대한민국 국제지상군방위산업전)",
+      "start_date": "2026-12-08",
+      "end_date": "2026-12-11",
+      "place": "킨텍스 제2전시장",
+      "organizer": "인텔리빅스 등",
+      "url": null,
+      "major": true,
+      "note": "국방 분야에 접목한 영상분석 AI 솔루션 및 전천후 비전 AI 카메라 전시",
+      "article_ids": [
+        609541
+      ]
+    },
+    {
+      "name": "제11회 대한민국 소프트웨어대전, AI x 소프트웨이브 2026",
+      "start_date": "2026-12-02",
+      "end_date": "2026-12-04",
+      "place": "서울 코엑스",
+      "organizer": "더존비즈온 등",
+      "url": null,
+      "major": false,
+      "note": "인공지능 전환 시대의 소프트웨어와 실무 처리 AI 에이전트 솔루션 공개",
+      "article_ids": [
+        610806
+      ]
+    }
+  ]
+}
