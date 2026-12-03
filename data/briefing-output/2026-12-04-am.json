@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-04",
+  "edition": "am",
+  "briefing_path": "briefings/2026-12-04-am.md",
+  "stats": {
+    "candidates": 17,
+    "security": 10,
+    "trend": 5,
+    "pr": 1,
+    "column": 0,
+    "not_security": 1,
+    "events": 2
+  },
+  "events": [
+    {
+      "slug": "ai-pqc-encryption-threat",
+      "title": "AI 발전에 따른 암호체계 위협 및 양자내성암호(PQC) 전환 촉구",
+      "category": "취약점",
+      "summary": "AI 기술 급발전으로 기존 암호체계 안전성 우려가 커지며 미국 NSA와 빅테크 기업들이 PQC 전환을 시급히 촉구",
+      "cves": []
+    },
+    {
+      "slug": "nvidia-china-chip-smuggling",
+      "title": "엔비디아 젠슨 황 CEO, AI 칩의 중국 밀반입 공식 인정",
+      "category": "AI보안",
+      "summary": "미 상원 청문회에 출석한 젠슨 황 엔비디아 최고경영자가 자사 칩이 탑재된 컴퓨터의 중국 밀반입을 처음으로 인정",
+      "cves": []
+    }
+  ],
+  "labels": [
+    {
+      "id": 627191,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 627753,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 626554,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 627284,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 627336,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 626553,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 626552,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 629109,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 629888,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 629918,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 629917,
+      "label": "security",
+      "event_slug": "ai-pqc-encryption-threat"
+    },
+    {
+      "id": 629916,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 632248,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 631657,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 631656,
+      "label": "security",
+      "event_slug": "nvidia-china-chip-smuggling"
+    },
+    {
+      "id": 632247,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 633536,
+      "label": "trend",
+      "event_slug": null
+    }
+  ]
+}
