@@ -1,0 +1,638 @@
+{
+  "date": "2026-12-03",
+  "edition": "pm",
+  "briefing_path": "briefings/2026-12-03-pm.md",
+  "stats": {
+    "candidates": 103,
+    "security": 43,
+    "trend": 9,
+    "pr": 40,
+    "column": 2,
+    "not_security": 9,
+    "events": 14
+  },
+  "events": [
+    {
+      "slug": "nexon-games-leak",
+      "title": "넥슨게임즈, 미공개 신작 개발 자료 무단 유출 의혹 관련 추가 정황 확보",
+      "category": "침해사고",
+      "summary": "디나미스 원 관련 신작 개발 자료 무단 유출 의혹과 관련해 내부 회의록 및 추가 정황 공개",
+      "cves": []
+    },
+    {
+      "slug": "meta-m-outsourcing-breach-expansion",
+      "title": "고객상담 위탁업체 메타엠 해킹 여파로 삼성화재 등 피해 확산",
+      "category": "침해사고",
+      "summary": "메타엠 시스템 해킹으로 삼성화재 등 여러 기업의 고객 및 상담 관련 정보가 유출되며 위탁 보안 관리 부실 도마 위",
+      "cves": []
+    },
+    {
+      "slug": "anthropic-pqc-vuln",
+      "title": "앤트로픽 AI 모델을 활용한 양자내성암호 표준 기술 약점 발견",
+      "category": "AI보안",
+      "summary": "AI의 암호 해독 위협과 미 NSA의 양자내성암호 전환 권고를 둘러싼 업계의 대응과 논란",
+      "cves": []
+    },
+    {
+      "slug": "samsung-sec-customer-breach",
+      "title": "삼성증권 고객의소리 서비스 해킹으로 개인정보 8241건 유출",
+      "category": "개인정보",
+      "summary": "기존 유출 파일 정밀 검증 과정에서 추가 개인·신용정보가 확인되어 전체 피해 규모 증가",
+      "cves": []
+    },
+    {
+      "slug": "artex-ai-pentest-abuse",
+      "title": "오픈소스 AI 모의해킹 툴 아르텍스 악용 확산",
+      "category": "AI보안",
+      "summary": "오픈소스 AI 모의해킹 도구 아르텍스가 미끼 파일의 지시문을 신뢰해 해킹 시도에 잇따라 실패",
+      "cves": []
+    },
+    {
+      "slug": "white-house-ai-chip-export-control",
+      "title": "미 백악관, AI 칩 중국 유출 확인 시 추가 수출 통제 및 심사 강화",
+      "category": "AI보안",
+      "summary": "엔비디아의 첨단 AI 반도체 중국 유출 의혹을 두고 미국 정부 주요 부처 간 엇갈린 입장 표명",
+      "cves": []
+    },
+    {
+      "slug": "mangopay-breach",
+      "title": "결제 청구 서비스 망고페이 두 차례 해킹으로 개인정보 유출",
+      "category": "침해사고",
+      "summary": "서버 취약점을 악용한 외부 침입으로 가맹점 결제 및 청구 고객 개인정보 유출",
+      "cves": []
+    },
+    {
+      "slug": "kakao-kakao-talk-suspension-tool",
+      "title": "타인의 카카오톡 계정을 강제로 영구정지시키는 해킹툴 유포",
+      "category": "침해사고",
+      "summary": "가짜 채팅 로그를 조작하여 카카오 공식 신고 서버로 전송하는 수법으로 계정 영구정지 피해 발생",
+      "cves": []
+    },
+    {
+      "slug": "barunson-card-breach",
+      "title": "바른손카드 모바일 청첩장 서비스 레터비콤마 개인정보 유출",
+      "category": "침해사고",
+      "summary": "자동화된 수단을 이용한 접근으로 신랑·신부 및 혼주의 연락처와 계좌번호 등 유출",
+      "cves": []
+    },
+    {
+      "slug": "hpe-central-on-premises-vuln",
+      "title": "HPE 네트워크 관리 플랫폼 센트럴 온프레미시스 고정 자격증명 등 취약점 패치",
+      "category": "취약점",
+      "summary": "로그인 없이 SSH로 관리자 권한을 탈취할 수 있는 최고점 취약점 등 13건 수정",
+      "cves": [
+        "CVE-2026-137285",
+        "CVE-2026-137286"
+      ]
+    },
+    {
+      "slug": "openssl-vuln-update",
+      "title": "오픈SSL 널 포인터 역참조 등 취약점 11건 발견",
+      "category": "취약점",
+      "summary": "다양한 버전에서 발생하는 취약점 해결을 위해 한국인터넷진흥원이 최신 버전 업데이트 권고",
+      "cves": [
+        "CVE-2026-84786",
+        "CVE-2026-88823"
+      ]
+    },
+    {
+      "slug": "pipc-budget-2027",
+      "title": "개인정보보호위원회 2027년 예산 1099억원 확정",
+      "category": "정책·제도",
+      "summary": "전년 대비 50% 이상 증가한 예산으로 사전 예방체계 구축과 인공지능 시대 안전한 개인정보 활용에 투자",
+      "cves": []
+    },
+    {
+      "slug": "telegram-ios-security-warning",
+      "title": "텔레그램, 구형 iOS 사용자 대상 대규모 해킹 위협 보안 경고 발령",
+      "category": "취약점",
+      "summary": "구버전 아이폰 사용자를 대상으로 사이트 방문만으로 해킹될 수 있는 취약점에 대한 업데이트 권고",
+      "cves": []
+    },
+    {
+      "slug": "japan-karte-shikoku-electric-leak",
+      "title": "일본 고객 데이터 플랫폼 카르테 해킹 여파로 대규모 유출 확인",
+      "category": "침해사고",
+      "summary": "공급사 서버 취약점 악용으로 시코쿠전력 등의 고객 정보가 외부로 유출",
+      "cves": []
+    }
+  ],
+  "labels": [
+    {
+      "id": 623959,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 622891,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 623660,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 622887,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 622886,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 622885,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 622883,
+      "label": "security",
+      "event_slug": "anthropic-pqc-vuln"
+    },
+    {
+      "id": 622884,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 622882,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 622881,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 623656,
+      "label": "security",
+      "event_slug": "openssl-vuln-update"
+    },
+    {
+      "id": 622880,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 622879,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 623654,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 622878,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 623459,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 622877,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 622975,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 622876,
+      "label": "security",
+      "event_slug": "artex-ai-pentest-abuse"
+    },
+    {
+      "id": 622875,
+      "label": "security",
+      "event_slug": "meta-m-outsourcing-breach-expansion"
+    },
+    {
+      "id": 624083,
+      "label": "security",
+      "event_slug": "samsung-sec-customer-breach"
+    },
+    {
+      "id": 622926,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 622925,
+      "label": "security",
+      "event_slug": "artex-ai-pentest-abuse"
+    },
+    {
+      "id": 623687,
+      "label": "security",
+      "event_slug": "telegram-ios-security-warning"
+    },
+    {
+      "id": 623450,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 623553,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 624132,
+      "label": "security",
+      "event_slug": "japan-karte-shikoku-electric-leak"
+    },
+    {
+      "id": 624131,
+      "label": "security",
+      "event_slug": "samsung-sec-customer-breach"
+    },
+    {
+      "id": 624931,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 625274,
+      "label": "security",
+      "event_slug": "white-house-ai-chip-export-control"
+    },
+    {
+      "id": 624130,
+      "label": "security",
+      "event_slug": "anthropic-pqc-vuln"
+    },
+    {
+      "id": 624129,
+      "label": "security",
+      "event_slug": "hpe-central-on-premises-vuln"
+    },
+    {
+      "id": 624913,
+      "label": "security",
+      "event_slug": "artex-ai-pentest-abuse"
+    },
+    {
+      "id": 624912,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 624128,
+      "label": "security",
+      "event_slug": "anthropic-pqc-vuln"
+    },
+    {
+      "id": 624848,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 625272,
+      "label": "security",
+      "event_slug": "nexon-games-leak"
+    },
+    {
+      "id": 624127,
+      "label": "security",
+      "event_slug": "anthropic-pqc-vuln"
+    },
+    {
+      "id": 624082,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 624126,
+      "label": "security",
+      "event_slug": "anthropic-pqc-vuln"
+    },
+    {
+      "id": 624897,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 625263,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 625262,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 624081,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 624935,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 624080,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 624079,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 624711,
+      "label": "security",
+      "event_slug": "anthropic-pqc-vuln"
+    },
+    {
+      "id": 624078,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 624177,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 624077,
+      "label": "security",
+      "event_slug": "anthropic-pqc-vuln"
+    },
+    {
+      "id": 624223,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 624218,
+      "label": "security",
+      "event_slug": "anthropic-pqc-vuln"
+    },
+    {
+      "id": 624688,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 624787,
+      "label": "security",
+      "event_slug": "anthropic-pqc-vuln"
+    },
+    {
+      "id": 624682,
+      "label": "security",
+      "event_slug": "anthropic-pqc-vuln"
+    },
+    {
+      "id": 624923,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 625187,
+      "label": "security",
+      "event_slug": "anthropic-pqc-vuln"
+    },
+    {
+      "id": 624176,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 624213,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 624786,
+      "label": "security",
+      "event_slug": "anthropic-pqc-vuln"
+    },
+    {
+      "id": 624671,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 624076,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 624838,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 626461,
+      "label": "security",
+      "event_slug": "nexon-games-leak"
+    },
+    {
+      "id": 625319,
+      "label": "security",
+      "event_slug": "mangopay-breach"
+    },
+    {
+      "id": 625318,
+      "label": "security",
+      "event_slug": "nexon-games-leak"
+    },
+    {
+      "id": 626139,
+      "label": "security",
+      "event_slug": "nexon-games-leak"
+    },
+    {
+      "id": 625370,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 626138,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 625317,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 625950,
+      "label": "security",
+      "event_slug": "anthropic-pqc-vuln"
+    },
+    {
+      "id": 625949,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 626459,
+      "label": "security",
+      "event_slug": "pipc-budget-2027"
+    },
+    {
+      "id": 625369,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 625316,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 625315,
+      "label": "security",
+      "event_slug": "hpe-central-on-premises-vuln"
+    },
+    {
+      "id": 625414,
+      "label": "security",
+      "event_slug": "kakao-kakao-talk-suspension-tool"
+    },
+    {
+      "id": 625368,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 625367,
+      "label": "security",
+      "event_slug": "anthropic-pqc-vuln",
+      "line": "쿤텍은 국방 및 공공 사업 검증을 거친 사이버 유인기만 기술로 AI 공격 조기 탐지 체계를 고도화합니다."
+    },
+    {
+      "id": 625366,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 626082,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 625451,
+      "label": "security",
+      "event_slug": "nexon-games-leak"
+    },
+    {
+      "id": 625413,
+      "label": "security",
+      "event_slug": "pipc-budget-2027"
+    },
+    {
+      "id": 625412,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 625365,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 625314,
+      "label": "security",
+      "event_slug": "barunson-card-breach"
+    },
+    {
+      "id": 626080,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 626452,
+      "label": "security",
+      "event_slug": "nexon-games-leak"
+    },
+    {
+      "id": 625364,
+      "label": "security",
+      "event_slug": "barunson-card-breach"
+    },
+    {
+      "id": 625363,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 625313,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 625922,
+      "label": "security",
+      "event_slug": "pipc-budget-2027"
+    },
+    {
+      "id": 625362,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 625361,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 625312,
+      "label": "security",
+      "event_slug": "anthropic-pqc-vuln"
+    },
+    {
+      "id": 625410,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 625411,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 625915,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 625360,
+      "label": "security",
+      "event_slug": "nexon-games-leak"
+    },
+    {
+      "id": 625311,
+      "label": "security",
+      "event_slug": "nexon-games-leak"
+    },
+    {
+      "id": 625310,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 625911,
+      "label": "security",
+      "event_slug": "anthropic-pqc-vuln"
+    }
+  ]
+}
