@@ -1,0 +1,342 @@
+{
+  "date": "2026-12-03",
+  "edition": "noon",
+  "briefing_path": "briefings/2026-12-03-noon.md",
+  "stats": {
+    "candidates": 53,
+    "security": 28,
+    "trend": 8,
+    "pr": 13,
+    "column": 0,
+    "not_security": 4,
+    "events": 6
+  },
+  "events": [
+    {
+      "slug": "tiorder-data-breach",
+      "title": "테이블오더 기업 티오더 해킹으로 가맹점주 및 고객 정보 유출",
+      "category": "침해사고",
+      "summary": "테이블오더 1위 기업 티오더 시스템에 외부 불법 접근이 발생해 점주 계정과 고객 연락처 등 개인정보 유출",
+      "cves": []
+    },
+    {
+      "slug": "samsung-sec-customer-breach",
+      "title": "삼성증권 고객의소리 서비스 해킹으로 개인정보 8241건 유출",
+      "category": "개인정보",
+      "summary": "기존 유출 파일 정밀 검증 과정에서 추가 개인·신용정보가 확인되어 전체 피해 규모 증가",
+      "cves": []
+    },
+    {
+      "slug": "anthropic-pqc-vuln",
+      "title": "앤트로픽 AI 모델을 활용한 양자내성암호 표준 기술 약점 발견",
+      "category": "AI보안",
+      "summary": "AI의 암호 해독 위협과 미 NSA의 양자내성암호 전환 권고를 둘러싼 업계의 대응과 논란",
+      "cves": []
+    },
+    {
+      "slug": "artex-ai-pentest-abuse",
+      "title": "오픈소스 AI 모의해킹 툴 아르텍스 악용 확산",
+      "category": "AI보안",
+      "summary": "오픈소스 AI 모의해킹 도구 아르텍스가 미끼 파일의 지시문을 신뢰해 해킹 시도에 잇따라 실패",
+      "cves": []
+    },
+    {
+      "slug": "douzone-bizon-breach",
+      "title": "과기정통부, 더존비즈온 침해사고 민관합동조사단 조사 착수",
+      "category": "침해사고",
+      "summary": "백업서비스 이용 기업들로 개인정보 유출 피해가 확산되며 고객사들의 대응 부담 가중",
+      "cves": []
+    },
+    {
+      "slug": "white-house-ai-chip-export-control",
+      "title": "미 백악관, AI 칩 중국 유출 확인 시 추가 수출 통제 및 심사 강화",
+      "category": "AI보안",
+      "summary": "엔비디아의 첨단 AI 반도체 중국 유출 의혹을 두고 미국 정부 주요 부처 간 엇갈린 입장 표명",
+      "cves": []
+    }
+  ],
+  "labels": [
+    {
+      "id": 620599,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 620054,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 619842,
+      "label": "security",
+      "event_slug": "anthropic-pqc-vuln"
+    },
+    {
+      "id": 619841,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 620351,
+      "label": "security",
+      "event_slug": "anthropic-pqc-vuln"
+    },
+    {
+      "id": 619329,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 619948,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 619328,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 620525,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 621066,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 621067,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 621196,
+      "label": "security",
+      "event_slug": "samsung-sec-customer-breach"
+    },
+    {
+      "id": 620524,
+      "label": "security",
+      "event_slug": "tiorder-data-breach"
+    },
+    {
+      "id": 621550,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 621243,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 621242,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 621194,
+      "label": "security",
+      "event_slug": "samsung-sec-customer-breach"
+    },
+    {
+      "id": 621192,
+      "label": "security",
+      "event_slug": "samsung-sec-customer-breach"
+    },
+    {
+      "id": 621059,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 620574,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 621548,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 621547,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 621671,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 621053,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 622303,
+      "label": "security",
+      "event_slug": "anthropic-pqc-vuln"
+    },
+    {
+      "id": 622796,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 622790,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 622470,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 622467,
+      "label": "security",
+      "event_slug": "artex-ai-pentest-abuse"
+    },
+    {
+      "id": 621670,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 622841,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 622351,
+      "label": "security",
+      "event_slug": "white-house-ai-chip-export-control"
+    },
+    {
+      "id": 621669,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 621668,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 621768,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 621718,
+      "label": "security",
+      "event_slug": "douzone-bizon-breach"
+    },
+    {
+      "id": 622257,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 622834,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 622251,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 622248,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 622831,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 621767,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 621717,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 622494,
+      "label": "security",
+      "event_slug": "anthropic-pqc-vuln"
+    },
+    {
+      "id": 621766,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 621716,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 621715,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 621667,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 622350,
+      "label": "security",
+      "event_slug": "white-house-ai-chip-export-control"
+    },
+    {
+      "id": 622819,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 621765,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 621666,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 621665,
+      "label": "pr",
+      "event_slug": null
+    }
+  ],
+  "security_events": [
+    {
+      "name": "시큐리티 페스타 2026",
+      "start_date": "2026-12-02",
+      "end_date": "2026-12-02",
+      "place": "서울 앰배서더 서울 풀만호텔",
+      "organizer": "한국CISO협의회, 시큐리티어워드코리아위원회, 보안뉴스, 시큐리티월드",
+      "url": null,
+      "major": true,
+      "note": "국내 물리 및 사이버 보안 산업인의 노고를 치하하고 산업 유공자 시상 진행",
+      "article_ids": [
+        621670,
+        621669,
+        621667
+      ]
+    }
+  ]
+}
