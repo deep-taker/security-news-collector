@@ -1,0 +1,223 @@
+{
+  "date": "2026-12-05",
+  "edition": "am",
+  "briefing_path": "briefings/2026-12-05-am.md",
+  "stats": {
+    "candidates": 25,
+    "security": 20,
+    "trend": 1,
+    "pr": 3,
+    "column": 0,
+    "not_security": 1,
+    "events": 7
+  },
+  "events": [
+    {
+      "slug": "pqc-transition-urgency-nsa",
+      "title": "미국 NSA의 양자내성암호 전환 촉구 및 암호체계 위협 논란",
+      "category": "취약점",
+      "summary": "미국 NSA의 양자내성암호(PQC) 전환 촉구 경고와 AI 연구 성과 여파로 비트코인 등 암호화폐 급락 및 PQC 도입 논의 확산",
+      "cves": []
+    },
+    {
+      "slug": "secure-korea-2026-conference",
+      "title": "제17회 시큐어코리아 2026 컨퍼런스 개최",
+      "category": "정책·제도",
+      "summary": "한국해킹보안협회와 국회의원실이 공동으로 AI 확산에 따른 사이버 위협 대응을 주제로 컨퍼런스 개최",
+      "cves": []
+    },
+    {
+      "slug": "aidc-security-workshop-2026",
+      "title": "AIDC 사이버회복력 강화 기술 워크숍 개최",
+      "category": "AI보안",
+      "summary": "국가 AI 데이터센터의 사이버 회복력 내재화와 SBOM 및 AI 에이전트 보안 방안 논의",
+      "cves": []
+    },
+    {
+      "slug": "pi-disclosure-expansion-briefing",
+      "title": "내년 정보보호 공시 의무 대상 전체 상장사로 확대",
+      "category": "정책·제도",
+      "summary": "과기정통부가 정보보호 공시 의무 대상 확대에 따른 첫 설명회를 개최하고 기업 책임 강화 유도",
+      "cves": []
+    },
+    {
+      "slug": "nh-investment-securities-breach",
+      "title": "NH투자증권 외부 해킹으로 임직원 및 고객 정보 유출",
+      "category": "침해사고",
+      "summary": "NH투자증권과 삼성증권이 자체 보안 점검 과정에서 고객 계좌번호 등 개인정보 추가 유출 확인",
+      "cves": []
+    },
+    {
+      "slug": "douzone-bizon-breach",
+      "title": "과기정통부, 더존비즈온 침해사고 민관합동조사단 조사 착수",
+      "category": "침해사고",
+      "summary": "더존비즈온 ERP 침해사고로 수탁 업무를 수행하던 새빛회계법인 등에서 고객사 임직원 개인정보 유출 확인",
+      "cves": []
+    },
+    {
+      "slug": "in9pay-hacking-fund-theft",
+      "title": "소액 해외송금업체 이나인페이 해킹으로 25억 원 자금 탈취",
+      "category": "침해사고",
+      "summary": "운영자금 탈취 피해를 입은 이나인페이가 추가 조사를 통해 고객 258명의 개인정보 유출 사실 확인",
+      "cves": []
+    }
+  ],
+  "labels": [
+    {
+      "id": 641261,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 641216,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 641164,
+      "label": "security",
+      "event_slug": "pi-disclosure-expansion-briefing"
+    },
+    {
+      "id": 641215,
+      "label": "security",
+      "event_slug": "aidc-security-workshop-2026"
+    },
+    {
+      "id": 641163,
+      "label": "security",
+      "event_slug": "pqc-transition-urgency-nsa"
+    },
+    {
+      "id": 641162,
+      "label": "security",
+      "event_slug": "aidc-security-workshop-2026"
+    },
+    {
+      "id": 641161,
+      "label": "security",
+      "event_slug": "douzone-bizon-breach"
+    },
+    {
+      "id": 641214,
+      "label": "security",
+      "event_slug": "secure-korea-2026-conference"
+    },
+    {
+      "id": 641213,
+      "label": "security",
+      "event_slug": "nh-investment-securities-breach"
+    },
+    {
+      "id": 641212,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 644714,
+      "label": "security",
+      "event_slug": "nh-investment-securities-breach"
+    },
+    {
+      "id": 641211,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 644713,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 641210,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 641160,
+      "label": "security",
+      "event_slug": "aidc-security-workshop-2026"
+    },
+    {
+      "id": 641260,
+      "label": "security",
+      "event_slug": "secure-korea-2026-conference"
+    },
+    {
+      "id": 642260,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 643191,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 643184,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 643662,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 644890,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 644889,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 644888,
+      "label": "security",
+      "event_slug": "in9pay-hacking-fund-theft"
+    },
+    {
+      "id": 645394,
+      "label": "security",
+      "event_slug": "pqc-transition-urgency-nsa"
+    },
+    {
+      "id": 644887,
+      "label": "security",
+      "event_slug": null
+    }
+  ],
+  "security_events": [
+    {
+      "name": "제17회 시큐어코리아 2026 컨퍼런스",
+      "start_date": "2026-12-11",
+      "end_date": null,
+      "place": "서울 여의도 국회의원회관 제1소회의실",
+      "organizer": "한국해킹보안협회·윤재옥 국회의원실",
+      "url": null,
+      "major": true,
+      "note": "AI 확산에 따른 사이버 위협 대응과 정보보호 유공자 시상 진행",
+      "article_ids": [
+        641214,
+        641260
+      ]
+    },
+    {
+      "name": "AIDC 사이버회복력 강화 기술 워크숍",
+      "start_date": "2026-12-03",
+      "end_date": null,
+      "place": "서울 종로구 KT 광화문빌딩",
+      "organizer": "한국사이버안보학회",
+      "url": null,
+      "major": false,
+      "note": "국가 AI 데이터센터의 사이버회복력 확보 방안 및 SBOM 적용 논의",
+      "article_ids": [
+        641215,
+        641162,
+        641160
+      ]
+    }
+  ]
+}
