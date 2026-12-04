@@ -1,0 +1,436 @@
+{
+  "date": "2026-12-04",
+  "edition": "pm",
+  "briefing_path": "briefings/2026-12-04-pm.md",
+  "stats": {
+    "candidates": 78,
+    "security": 49,
+    "trend": 7,
+    "pr": 13,
+    "column": 4,
+    "not_security": 5,
+    "events": 4
+  },
+  "events": [
+    {
+      "slug": "ai-pqc-encryption-threat",
+      "title": "AI 발전에 따른 암호체계 위협 및 양자내성암호(PQC) 전환 촉구",
+      "category": "취약점",
+      "summary": "인공지능과 양자컴퓨터 발전으로 기존 암호체계가 위협받음에 따라 미국·독일 등 주요국과 블록체인 업계가 PQC 전환을 서두름",
+      "cves": []
+    },
+    {
+      "slug": "nvidia-china-chip-smuggling",
+      "title": "엔비디아 젠슨 황 CEO, AI 칩의 중국 밀반입 공식 인정",
+      "category": "AI보안",
+      "summary": "미 상원 청문회에서 엔비디아의 첨단 AI 반도체 대중국 우회 수출 의혹과 내부 통제 부실 여부가 집중 추궁됨",
+      "cves": []
+    },
+    {
+      "slug": "doordash-ai-breach",
+      "title": "미국 배달앱 도어대시, AI 활용 사이버 공격으로 고객 정보 유출",
+      "category": "침해사고",
+      "summary": "미국 배달 플랫폼 도어대시가 AI 도구를 악용한 해킹으로 고객의 이름과 이메일 등 개인정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "samsung-sec-customer-breach",
+      "title": "삼성증권 고객의소리 서비스 해킹으로 개인정보 8241건 유출",
+      "category": "개인정보",
+      "summary": "삼성증권이 해킹으로 유출이 확인된 고객 전원에게 1인당 3만원의 지원금과 보이스피싱 보상보험 가입을 지원",
+      "cves": []
+    }
+  ],
+  "labels": [
+    {
+      "id": 637630,
+      "label": "security",
+      "event_slug": "ai-pqc-encryption-threat"
+    },
+    {
+      "id": 637530,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 638110,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 638311,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 637629,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 639919,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 638617,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 638309,
+      "label": "security",
+      "event_slug": "ai-pqc-encryption-threat"
+    },
+    {
+      "id": 638308,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 638616,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 638208,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 638307,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 637529,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 638207,
+      "label": "security",
+      "event_slug": "ai-pqc-encryption-threat"
+    },
+    {
+      "id": 639920,
+      "label": "security",
+      "event_slug": "ai-pqc-encryption-threat"
+    },
+    {
+      "id": 638783,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 638833,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 639826,
+      "label": "security",
+      "event_slug": "ai-pqc-encryption-threat"
+    },
+    {
+      "id": 638732,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 639823,
+      "label": "security",
+      "event_slug": "ai-pqc-encryption-threat"
+    },
+    {
+      "id": 639911,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 639950,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 638832,
+      "label": "security",
+      "event_slug": "ai-pqc-encryption-threat"
+    },
+    {
+      "id": 639331,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 639326,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 639321,
+      "label": "security",
+      "event_slug": "nvidia-china-chip-smuggling"
+    },
+    {
+      "id": 639316,
+      "label": "security",
+      "event_slug": "ai-pqc-encryption-threat"
+    },
+    {
+      "id": 639314,
+      "label": "security",
+      "event_slug": "ai-pqc-encryption-threat"
+    },
+    {
+      "id": 639312,
+      "label": "security",
+      "event_slug": "ai-pqc-encryption-threat"
+    },
+    {
+      "id": 639309,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 639306,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 639949,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 639552,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 638782,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 639566,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 639948,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 639947,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 641060,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 640039,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 639991,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 640764,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 641043,
+      "label": "security",
+      "event_slug": "samsung-sec-customer-breach"
+    },
+    {
+      "id": 640562,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 641119,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 641117,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 640561,
+      "label": "security",
+      "event_slug": "doordash-ai-breach"
+    },
+    {
+      "id": 641116,
+      "label": "security",
+      "event_slug": "ai-pqc-encryption-threat"
+    },
+    {
+      "id": 640576,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 640758,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 639946,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 639990,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 640560,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 639945,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 641055,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 641112,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 640559,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 640640,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 641057,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 640747,
+      "label": "security",
+      "event_slug": "ai-pqc-encryption-threat"
+    },
+    {
+      "id": 640546,
+      "label": "security",
+      "event_slug": "ai-pqc-encryption-threat"
+    },
+    {
+      "id": 640686,
+      "label": "security",
+      "event_slug": "samsung-sec-customer-breach"
+    },
+    {
+      "id": 640744,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 641106,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 640742,
+      "label": "security",
+      "event_slug": "nvidia-china-chip-smuggling"
+    },
+    {
+      "id": 639944,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 640741,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 641105,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 641104,
+      "label": "security",
+      "event_slug": "samsung-sec-customer-breach"
+    },
+    {
+      "id": 641103,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 641102,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 640532,
+      "label": "security",
+      "event_slug": "samsung-sec-customer-breach"
+    },
+    {
+      "id": 639943,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 639942,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 639941,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 639940,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 639939,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 640511,
+      "label": "security",
+      "event_slug": "ai-pqc-encryption-threat"
+    },
+    {
+      "id": 639989,
+      "label": "pr",
+      "event_slug": null
+    }
+  ]
+}
