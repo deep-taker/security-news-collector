@@ -1,0 +1,445 @@
+{
+  "date": "2026-12-06",
+  "edition": "am",
+  "briefing_path": "briefings/2026-12-06-am.md",
+  "stats": {
+    "candidates": 66,
+    "security": 47,
+    "trend": 14,
+    "pr": 3,
+    "column": 1,
+    "not_security": 1,
+    "events": 8
+  },
+  "events": [
+    {
+      "slug": "nh-investment-securities-breach",
+      "title": "NH투자증권 외부 해킹으로 임직원 및 고객 정보 유출",
+      "category": "침해사고",
+      "summary": "NH투자증권과 삼성증권이 자체 보안 점검 과정에서 고객 계좌번호 등 개인정보 추가 유출 확인",
+      "cves": []
+    },
+    {
+      "slug": "pqc-transition-urgency-nsa",
+      "title": "미국 NSA의 양자내성암호 전환 촉구 및 암호체계 위협 논란",
+      "category": "취약점",
+      "summary": "미국 NSA의 양자내성암호(PQC) 전환 촉구 경고와 AI 연구 성과 여파로 비트코인 등 암호화폐 급락 및 PQC 도입 논의 확산",
+      "cves": []
+    },
+    {
+      "slug": "douzone-bizon-breach",
+      "title": "과기정통부, 더존비즈온 침해사고 민관합동조사단 조사 착수",
+      "category": "침해사고",
+      "summary": "더존비즈온 ERP 침해사고로 수탁 업무를 수행하던 새빛회계법인 등에서 고객사 임직원 개인정보 유출 확인",
+      "cves": []
+    },
+    {
+      "slug": "artex-ai-pentest-abuse",
+      "title": "오픈소스 AI 모의해킹 툴 아르텍스 악용 확산",
+      "category": "AI보안",
+      "summary": "오픈소스 AI 모의해킹 도구 아르텍스가 미끼 파일의 지시문을 신뢰해 해킹 시도에 잇따라 실패",
+      "cves": []
+    },
+    {
+      "slug": "woongjin-thinkbig-breach",
+      "title": "웅진씽크빅 해킹으로 수학 진단평가 응시 이력 및 개인정보 유출",
+      "category": "침해사고",
+      "summary": "웅진씽크빅이 외부 공격으로 보호자 및 자녀의 이름, 생년월일, 수학 진단평가 응시 이력이 유출",
+      "cves": []
+    },
+    {
+      "slug": "11st-data-breach",
+      "title": "11번가 외부 비정상 접근으로 판매자 및 고객 개인정보 유출",
+      "category": "침해사고",
+      "summary": "11번가에서 외부 비정상 시스템 접근으로 인해 판매자와 고객 7000여 명의 개인정보 유출",
+      "cves": []
+    },
+    {
+      "slug": "industry-bank-kdb-breach",
+      "title": "KDB산업은행 퇴직연금 및 뱅킹 시스템 외부 접근 정황",
+      "category": "침해사고",
+      "summary": "산업은행 퇴직연금·뱅킹 시스템에서 비정상적인 외부 접근 정황이 확인되어 개인정보 유출 조사 중",
+      "cves": []
+    },
+    {
+      "slug": "danal-ent-aurora-breach",
+      "title": "다날엔터테인먼트 음원 플랫폼 오로라 해킹으로 개인정보 유출",
+      "category": "침해사고",
+      "summary": "음원 유통 플랫폼 오로라에서 로그인 처리 취약점을 악용한 외부 접근으로 회원 2625명의 개인정보 유출",
+      "cves": []
+    }
+  ],
+  "labels": [
+    {
+      "id": 653381,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 649630,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 649562,
+      "label": "security",
+      "event_slug": "artex-ai-pentest-abuse"
+    },
+    {
+      "id": 649627,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 650255,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 650253,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 650462,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 650246,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 650245,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 650760,
+      "label": "security",
+      "event_slug": "nh-investment-securities-breach"
+    },
+    {
+      "id": 650759,
+      "label": "security",
+      "event_slug": "industry-bank-kdb-breach"
+    },
+    {
+      "id": 650242,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 654327,
+      "label": "security",
+      "event_slug": "artex-ai-pentest-abuse"
+    },
+    {
+      "id": 652013,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 651550,
+      "label": "security",
+      "event_slug": "artex-ai-pentest-abuse"
+    },
+    {
+      "id": 651549,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 651648,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 650932,
+      "label": "security",
+      "event_slug": "douzone-bizon-breach"
+    },
+    {
+      "id": 651017,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 651678,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 650931,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 652639,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 652638,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 652127,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 652637,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 652076,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 652126,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 652075,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 652125,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 652074,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 652124,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 652837,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 652870,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 652123,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 652073,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 653262,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 653827,
+      "label": "security",
+      "event_slug": "pqc-transition-urgency-nsa"
+    },
+    {
+      "id": 653826,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 655568,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 653825,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 654498,
+      "label": "security",
+      "event_slug": "danal-ent-aurora-breach"
+    },
+    {
+      "id": 655208,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 655207,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 655206,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 654497,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 655106,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 654496,
+      "label": "security",
+      "event_slug": "woongjin-thinkbig-breach"
+    },
+    {
+      "id": 654495,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 655686,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 655685,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 655684,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 656751,
+      "label": "security",
+      "event_slug": "woongjin-thinkbig-breach"
+    },
+    {
+      "id": 655683,
+      "label": "security",
+      "event_slug": "pqc-transition-urgency-nsa"
+    },
+    {
+      "id": 655682,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 655681,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 655764,
+      "label": "security",
+      "event_slug": "11st-data-breach"
+    },
+    {
+      "id": 655680,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 655679,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 655678,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 656289,
+      "label": "security",
+      "event_slug": "pqc-transition-urgency-nsa"
+    },
+    {
+      "id": 656420,
+      "label": "security",
+      "event_slug": "11st-data-breach"
+    },
+    {
+      "id": 656419,
+      "label": "security",
+      "event_slug": "danal-ent-aurora-breach"
+    },
+    {
+      "id": 657870,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 657375,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 657374,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 657373,
+      "label": "security",
+      "event_slug": "industry-bank-kdb-breach"
+    }
+  ],
+  "security_events": [
+    {
+      "name": "AI안전포럼 출범식 및 세미나",
+      "start_date": "2026-12-07",
+      "end_date": null,
+      "place": "국회도서관 지하 1층 소강당",
+      "organizer": "국회",
+      "url": null,
+      "major": true,
+      "note": null,
+      "article_ids": [
+        652870
+      ]
+    },
+    {
+      "name": "2026년 양자내성암호 전환 성과공유회",
+      "start_date": "2026-12-09",
+      "end_date": null,
+      "place": "서울 송파구 시그니엘 서울 그랜드볼룸",
+      "organizer": "과학기술정보통신부·한국인터넷진흥원",
+      "url": null,
+      "major": true,
+      "note": null,
+      "article_ids": [
+        655683
+      ]
+    },
+    {
+      "name": "K-DEX 2026 국방 AX 세미나",
+      "start_date": "2026-12-10",
+      "end_date": null,
+      "place": "일산 킨텍스 세미나장 408호실",
+      "organizer": "국방산업연구원 등",
+      "url": null,
+      "major": true,
+      "note": null,
+      "article_ids": [
+        655206
+      ]
+    }
+  ]
+}
