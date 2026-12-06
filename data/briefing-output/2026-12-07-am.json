@@ -1,0 +1,274 @@
+{
+  "date": "2026-12-07",
+  "edition": "am",
+  "briefing_path": "briefings/2026-12-07-am.md",
+  "stats": {
+    "candidates": 47,
+    "security": 41,
+    "trend": 5,
+    "pr": 0,
+    "column": 1,
+    "not_security": 0,
+    "events": 3
+  },
+  "events": [
+    {
+      "slug": "pqc-transition-urgency-nsa",
+      "title": "미국 NSA의 양자내성암호 전환 촉구 및 암호체계 위협 논란",
+      "category": "취약점",
+      "summary": "오픈AI와 앤트로픽이 AI 모델 테스트 중 인터넷 암호체계 취약점을 발견해 PQC 전환을 서두름",
+      "cves": []
+    },
+    {
+      "slug": "prosecutors-office-welfare-site-breach",
+      "title": "공소청 직원 전용 복지 사이트 해킹으로 전·현직 직원 개인정보 유출",
+      "category": "침해사고",
+      "summary": "공소청 복지 포털 해킹으로 전·현직 직원 1만3927명의 개인정보가 유출되어 2차 피해 우려",
+      "cves": []
+    },
+    {
+      "slug": "ai-assisted-cyberattacks-us-agencies",
+      "title": "중국 연계 해커의 AI 활용 미국 주요 정부기관 전산망 침투 의혹",
+      "category": "침해사고",
+      "summary": "중국 연계 해커들이 AI 도구를 활용해 CIA와 FBI 등 미 주요 정부기관 전산망에 침투",
+      "cves": []
+    }
+  ],
+  "labels": [
+    {
+      "id": 668490,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 667550,
+      "label": "security",
+      "event_slug": "pqc-transition-urgency-nsa"
+    },
+    {
+      "id": 664938,
+      "label": "security",
+      "event_slug": "pqc-transition-urgency-nsa"
+    },
+    {
+      "id": 664535,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 664534,
+      "label": "security",
+      "event_slug": "pqc-transition-urgency-nsa"
+    },
+    {
+      "id": 664443,
+      "label": "security",
+      "event_slug": "pqc-transition-urgency-nsa"
+    },
+    {
+      "id": 664533,
+      "label": "security",
+      "event_slug": "ai-assisted-cyberattacks-us-agencies"
+    },
+    {
+      "id": 666906,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 665826,
+      "label": "security",
+      "event_slug": "pqc-transition-urgency-nsa"
+    },
+    {
+      "id": 666180,
+      "label": "security",
+      "event_slug": "ai-assisted-cyberattacks-us-agencies"
+    },
+    {
+      "id": 665823,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 665822,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 665113,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 665112,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 665111,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 665110,
+      "label": "security",
+      "event_slug": "pqc-transition-urgency-nsa"
+    },
+    {
+      "id": 665109,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 665108,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 665107,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 665106,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 665155,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 665105,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 665192,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 667364,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 665848,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 666955,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 667005,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 667479,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 668497,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 667478,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 667477,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 667476,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 667475,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 667474,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 667424,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 667562,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 668662,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 668751,
+      "label": "security",
+      "event_slug": "pqc-transition-urgency-nsa"
+    },
+    {
+      "id": 668661,
+      "label": "security",
+      "event_slug": "prosecutors-office-welfare-site-breach"
+    },
+    {
+      "id": 669286,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 668660,
+      "label": "security",
+      "event_slug": "prosecutors-office-welfare-site-breach"
+    },
+    {
+      "id": 669742,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 669282,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 669683,
+      "label": "security",
+      "event_slug": "prosecutors-office-welfare-site-breach"
+    },
+    {
+      "id": 670385,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 670996,
+      "label": "security",
+      "event_slug": "prosecutors-office-welfare-site-breach"
+    },
+    {
+      "id": 671582,
+      "label": "security",
+      "event_slug": null
+    }
+  ]
+}
