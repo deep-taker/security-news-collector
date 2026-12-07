@@ -1,0 +1,356 @@
+{
+  "date": "2026-12-07",
+  "edition": "noon",
+  "briefing_path": "briefings/2026-12-07-noon.md",
+  "stats": {
+    "candidates": 62,
+    "security": 29,
+    "trend": 13,
+    "pr": 12,
+    "column": 1,
+    "not_security": 7,
+    "events": 4
+  },
+  "events": [
+    {
+      "slug": "nhn-cloud-gpu-driver-breach",
+      "title": "NHN클라우드 광주 리전 해킹으로 인프라 침해",
+      "category": "침해사고",
+      "summary": "엔비디아 GPU 드라이버 취약점을 악용한 외부 접근으로 광주 리전 컨테이너가 침해되고 일부 고객 인스턴스 외부 통신 흔적 확인",
+      "cves": []
+    },
+    {
+      "slug": "lg-energy-solution-cyberattack",
+      "title": "LG에너지솔루션 외부 사이버 공격으로 글로벌 생산 중단",
+      "category": "침해사고",
+      "summary": "외부 사이버 공격 감지로 추가 피해 확산을 막기 위해 국내외 모든 생산시설 가동을 선제적으로 중단하고 안전성 점검 진행",
+      "cves": []
+    },
+    {
+      "slug": "pqc-transition-urgency-nsa",
+      "title": "미국 NSA의 양자내성암호 전환 촉구 및 암호체계 위협 논란",
+      "category": "취약점",
+      "summary": "오픈AI와 앤트로픽의 AI 모델 시험 과정에서 기존 인터넷 암호화 기술 취약점이 발견되며 양자내성암호 전환 가속화",
+      "cves": []
+    },
+    {
+      "slug": "industry-bank-kdb-breach",
+      "title": "KDB산업은행 퇴직연금 및 뱅킹 시스템 외부 접근 정황",
+      "category": "침해사고",
+      "summary": "산업은행 퇴직연금과 뱅킹 사이트가 해킹을 당해 고객의 주민등록번호와 금융거래 정보 등 개인신용정보 유출 확인",
+      "cves": []
+    }
+  ],
+  "labels": [
+    {
+      "id": 679397,
+      "label": "security",
+      "event_slug": "industry-bank-kdb-breach"
+    },
+    {
+      "id": 678150,
+      "label": "security",
+      "event_slug": "nhn-cloud-gpu-driver-breach"
+    },
+    {
+      "id": 679224,
+      "label": "security",
+      "event_slug": "nhn-cloud-gpu-driver-breach"
+    },
+    {
+      "id": 678149,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 678148,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 679160,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 678147,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 679159,
+      "label": "security",
+      "event_slug": "nhn-cloud-gpu-driver-breach"
+    },
+    {
+      "id": 678678,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 678674,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 678234,
+      "label": "security",
+      "event_slug": "nhn-cloud-gpu-driver-breach"
+    },
+    {
+      "id": 678146,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 678860,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 678670,
+      "label": "security",
+      "event_slug": "pqc-transition-urgency-nsa"
+    },
+    {
+      "id": 678195,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 678668,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 678232,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 678891,
+      "label": "security",
+      "event_slug": "nhn-cloud-gpu-driver-breach"
+    },
+    {
+      "id": 678145,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 678665,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 679902,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 678885,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 679379,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 680394,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 679917,
+      "label": "security",
+      "event_slug": "pqc-transition-urgency-nsa"
+    },
+    {
+      "id": 679933,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 680366,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 679900,
+      "label": "security",
+      "event_slug": "pqc-transition-urgency-nsa"
+    },
+    {
+      "id": 680066,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 680385,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 680381,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 680426,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 680376,
+      "label": "security",
+      "event_slug": "pqc-transition-urgency-nsa"
+    },
+    {
+      "id": 680378,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 680375,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 679893,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 679892,
+      "label": "security",
+      "event_slug": "pqc-transition-urgency-nsa"
+    },
+    {
+      "id": 679378,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 679891,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 680353,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 679952,
+      "label": "security",
+      "event_slug": "pqc-transition-urgency-nsa"
+    },
+    {
+      "id": 680424,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 680058,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 679887,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 680421,
+      "label": "security",
+      "event_slug": "lg-energy-solution-cyberattack"
+    },
+    {
+      "id": 680420,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 680056,
+      "label": "security",
+      "event_slug": "lg-energy-solution-cyberattack"
+    },
+    {
+      "id": 679884,
+      "label": "security",
+      "event_slug": "lg-energy-solution-cyberattack"
+    },
+    {
+      "id": 680052,
+      "label": "security",
+      "event_slug": "lg-energy-solution-cyberattack"
+    },
+    {
+      "id": 679880,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 680352,
+      "label": "security",
+      "event_slug": "lg-energy-solution-cyberattack"
+    },
+    {
+      "id": 680003,
+      "label": "security",
+      "event_slug": "lg-energy-solution-cyberattack"
+    },
+    {
+      "id": 679872,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 679870,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 679869,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 679415,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 680094,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 680091,
+      "label": "security",
+      "event_slug": "pqc-transition-urgency-nsa"
+    },
+    {
+      "id": 679858,
+      "label": "security",
+      "event_slug": "pqc-transition-urgency-nsa"
+    },
+    {
+      "id": 679278,
+      "label": "security",
+      "event_slug": "nhn-cloud-gpu-driver-breach"
+    },
+    {
+      "id": 679857,
+      "label": "security",
+      "event_slug": "pqc-transition-urgency-nsa"
+    },
+    {
+      "id": 679854,
+      "label": "trend",
+      "event_slug": null
+    }
+  ]
+}
