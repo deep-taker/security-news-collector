@@ -1,0 +1,268 @@
+{
+  "date": "2026-12-09",
+  "edition": "am",
+  "briefing_path": "briefings/2026-12-09-am.md",
+  "stats": {
+    "candidates": 40,
+    "security": 24,
+    "trend": 5,
+    "pr": 8,
+    "column": 1,
+    "not_security": 2,
+    "events": 5
+  },
+  "events": [
+    {
+      "slug": "hyundai-card-breach",
+      "title": "현대카드 외부 해킹으로 가맹점주 80만명 개인정보 유출",
+      "category": "침해사고",
+      "summary": "현대카드 비정상 접근으로 가맹점주 80만명의 성명과 연락처 등 개인정보 유출",
+      "cves": []
+    },
+    {
+      "slug": "nhn-payco-breach",
+      "title": "간편결제 서비스 NHN페이코 해킹으로 회원 600만여 명 개인정보 유출",
+      "category": "침해사고",
+      "summary": "NHN클라우드 취약점 악용으로 NHN페이코 회원 606만여 명의 개인정보 유출",
+      "cves": []
+    },
+    {
+      "slug": "ksd-breach",
+      "title": "한국예탁결제원 증권대행 홈페이지 해킹으로 개인주주 정보 유출 정황",
+      "category": "침해사고",
+      "summary": "한국예탁결제원 증권대행 홈페이지에서 비정상 침입 정황 포착 및 차단 조치",
+      "cves": []
+    },
+    {
+      "slug": "nh-investment-securities-breach",
+      "title": "NH투자증권 외부 해킹으로 임직원 및 고객 정보 유출",
+      "category": "침해사고",
+      "summary": "삼성증권과 NH투자증권 해킹 사건에 대해 경찰이 입건 전 조사에 착수",
+      "cves": []
+    },
+    {
+      "slug": "pqc-transition-urgency-nsa",
+      "title": "미국 NSA의 양자내성암호 전환 촉구 및 암호체계 위협 논란",
+      "category": "취약점",
+      "summary": "인공지능과 양자컴퓨터 위협에 대응해 클라우드플레어와 인스피언 등 업계가 PQC 전환 서둘러",
+      "cves": []
+    }
+  ],
+  "labels": [
+    {
+      "id": 698999,
+      "label": "security",
+      "event_slug": "hyundai-card-breach"
+    },
+    {
+      "id": 706190,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 698936,
+      "label": "security",
+      "event_slug": "nhn-payco-breach"
+    },
+    {
+      "id": 700025,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 698884,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 699515,
+      "label": "security",
+      "event_slug": "nh-investment-securities-breach"
+    },
+    {
+      "id": 699514,
+      "label": "security",
+      "event_slug": "ksd-breach"
+    },
+    {
+      "id": 699023,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 698985,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 699513,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 700086,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 700085,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 698935,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 698934,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 700082,
+      "label": "security",
+      "event_slug": "nh-investment-securities-breach"
+    },
+    {
+      "id": 698933,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 703758,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 698984,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 698983,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 699731,
+      "label": "security",
+      "event_slug": "nh-investment-securities-breach"
+    },
+    {
+      "id": 699670,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 698982,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 698932,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 699725,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 699724,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 699722,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 699721,
+      "label": "security",
+      "event_slug": "pqc-transition-urgency-nsa"
+    },
+    {
+      "id": 699719,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 699018,
+      "label": "security",
+      "event_slug": "hyundai-card-breach"
+    },
+    {
+      "id": 700018,
+      "label": "security",
+      "event_slug": "hyundai-card-breach"
+    },
+    {
+      "id": 698883,
+      "label": "security",
+      "event_slug": "hyundai-card-breach"
+    },
+    {
+      "id": 698882,
+      "label": "security",
+      "event_slug": "ksd-breach"
+    },
+    {
+      "id": 699017,
+      "label": "security",
+      "event_slug": "hyundai-card-breach"
+    },
+    {
+      "id": 699016,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 700141,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 700926,
+      "label": "security",
+      "event_slug": "hyundai-card-breach"
+    },
+    {
+      "id": 702018,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 702017,
+      "label": "security",
+      "event_slug": "pqc-transition-urgency-nsa"
+    },
+    {
+      "id": 702015,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 705879,
+      "label": "pr",
+      "event_slug": null
+    }
+  ],
+  "security_events": [
+    {
+      "name": "2026 제주 사이버보안 컨퍼런스",
+      "start_date": "2026-12-08",
+      "end_date": null,
+      "place": "메종글래드 제주호텔 크리스탈홀",
+      "organizer": "제주특별자치도",
+      "url": null,
+      "major": true,
+      "note": "공공기관 실태평가 대비 자산 파악 강조",
+      "article_ids": [
+        698933
+      ]
+    }
+  ]
+}
