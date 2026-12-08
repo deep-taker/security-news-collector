@@ -1,0 +1,354 @@
+{
+  "date": "2026-12-08",
+  "edition": "noon",
+  "briefing_path": "briefings/2026-12-08-noon.md",
+  "stats": {
+    "candidates": 54,
+    "security": 27,
+    "trend": 12,
+    "pr": 8,
+    "column": 1,
+    "not_security": 6,
+    "events": 7
+  },
+  "events": [
+    {
+      "slug": "lg-energy-solution-cyberattack",
+      "title": "LG에너지솔루션 외부 사이버 공격으로 글로벌 생산 중단",
+      "category": "침해사고",
+      "summary": "외부 사이버 공격으로 가동이 중단된 LG에너지솔루션의 글로벌 생산시설 중 13곳이 복구되어 생산 재개",
+      "cves": []
+    },
+    {
+      "slug": "pqc-transition-urgency-nsa",
+      "title": "미국 NSA의 양자내성암호 전환 촉구 및 암호체계 위협 논란",
+      "category": "취약점",
+      "summary": "AI와 양자컴퓨터 발전에 따른 암호체계 위협이 대두되면서 미국 NSA의 연구 규제 검토 및 빅테크의 PQC 전환 가속화",
+      "cves": []
+    },
+    {
+      "slug": "lf-mall-data-breach",
+      "title": "패션 플랫폼 LF몰 외부 비인가 접근으로 고객 개인정보 유출",
+      "category": "침해사고",
+      "summary": "온라인 쇼핑몰 LF몰에서 외부 제3자의 무단 접근으로 고객 15만여 명의 개인정보 유출",
+      "cves": []
+    },
+    {
+      "slug": "daewoo-group-data-breach",
+      "title": "대웅그룹 전산 시스템 외부 비인가 접근으로 개인정보 유출",
+      "category": "침해사고",
+      "summary": "대웅그룹 전산 시스템에서 비인가 접근 정황이 발견되어 임직원 정보 등 개인정보 유출 가능성 조사",
+      "cves": []
+    },
+    {
+      "slug": "parnas-hotel-repeated-breach",
+      "title": "파르나스호텔앤리조트 식음 예약 시스템 해킹으로 개인정보 유출",
+      "category": "침해사고",
+      "summary": "멤버십 정보 유출에 이어 파르나스호텔의 식음 예약 시스템에서도 외부 무단 접근으로 고객 예약 정보 유출",
+      "cves": []
+    },
+    {
+      "slug": "nexon-games-leak",
+      "title": "넥슨게임즈, 미공개 신작 개발 자료 무단 유출 의혹 관련 추가 정황 확보",
+      "category": "침해사고",
+      "summary": "넥슨게임즈와 디나미스원 간 개발 자료 유출 및 게임 운영 차질 의혹을 둘러싼 공방 격화",
+      "cves": []
+    },
+    {
+      "slug": "nhn-cloud-gpu-driver-breach",
+      "title": "NHN클라우드 광주 리전 해킹으로 인프라 침해",
+      "category": "침해사고",
+      "summary": "NHN클라우드 해킹에 악용된 엔비디아 GPU 드라이버 취약점에 대해 KISA가 보안 업데이트 권고",
+      "cves": [
+        "CVE-2026-115560"
+      ]
+    }
+  ],
+  "labels": [
+    {
+      "id": 692734,
+      "label": "security",
+      "event_slug": "nhn-cloud-gpu-driver-breach"
+    },
+    {
+      "id": 692685,
+      "label": "security",
+      "event_slug": "pqc-transition-urgency-nsa"
+    },
+    {
+      "id": 692684,
+      "label": "security",
+      "event_slug": "nexon-games-leak"
+    },
+    {
+      "id": 692683,
+      "label": "security",
+      "event_slug": "daewoo-group-data-breach"
+    },
+    {
+      "id": 692681,
+      "label": "security",
+      "event_slug": "pqc-transition-urgency-nsa"
+    },
+    {
+      "id": 692159,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 692157,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 692674,
+      "label": "security",
+      "event_slug": "pqc-transition-urgency-nsa"
+    },
+    {
+      "id": 692673,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 692671,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 692670,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 693515,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 693932,
+      "label": "security",
+      "event_slug": "lf-mall-data-breach"
+    },
+    {
+      "id": 693387,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 692895,
+      "label": "security",
+      "event_slug": "lg-energy-solution-cyberattack"
+    },
+    {
+      "id": 693384,
+      "label": "security",
+      "event_slug": "pqc-transition-urgency-nsa"
+    },
+    {
+      "id": 692844,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 695113,
+      "label": "security",
+      "event_slug": "lg-energy-solution-cyberattack"
+    },
+    {
+      "id": 693379,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 692894,
+      "label": "security",
+      "event_slug": "lg-energy-solution-cyberattack"
+    },
+    {
+      "id": 693599,
+      "label": "security",
+      "event_slug": "lg-energy-solution-cyberattack"
+    },
+    {
+      "id": 693376,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 693928,
+      "label": "security",
+      "event_slug": "lg-energy-solution-cyberattack"
+    },
+    {
+      "id": 694773,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 694622,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 694620,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 694768,
+      "label": "security",
+      "event_slug": "pqc-transition-urgency-nsa"
+    },
+    {
+      "id": 694038,
+      "label": "security",
+      "event_slug": "parnas-hotel-repeated-breach"
+    },
+    {
+      "id": 695107,
+      "label": "security",
+      "event_slug": "parnas-hotel-repeated-breach"
+    },
+    {
+      "id": 694091,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 694603,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 694600,
+      "label": "security",
+      "event_slug": "pqc-transition-urgency-nsa"
+    },
+    {
+      "id": 694596,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 693997,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 693996,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 693995,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 693994,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 694584,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 694820,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 694125,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 694090,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 694089,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 694088,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 693993,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 693992,
+      "label": "security",
+      "event_slug": "pqc-transition-urgency-nsa"
+    },
+    {
+      "id": 693991,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 693990,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 695074,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 693989,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 694717,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 693988,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 694807,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 694573,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 694798,
+      "label": "trend",
+      "event_slug": null
+    }
+  ],
+  "security_events": [
+    {
+      "name": "2026 AI 기반 전자기기 부정행위 탐지 기술 세미나",
+      "start_date": "2026-12-17",
+      "end_date": null,
+      "place": "서울 여의도 FKI타워 파인 1관",
+      "organizer": "더스텔스랩, 글로벌티에쓰시엠그룹",
+      "url": null,
+      "major": false,
+      "note": null,
+      "article_ids": [
+        693989
+      ]
+    }
+  ]
+}
