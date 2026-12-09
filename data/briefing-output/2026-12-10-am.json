@@ -1,0 +1,283 @@
+{
+  "date": "2026-12-10",
+  "edition": "am",
+  "briefing_path": "briefings/2026-12-10-am.md",
+  "stats": {
+    "candidates": 42,
+    "security": 23,
+    "trend": 11,
+    "pr": 3,
+    "column": 0,
+    "not_security": 5,
+    "events": 7
+  },
+  "events": [
+    {
+      "slug": "nhn-group-breach",
+      "title": "NHN 계열사 연쇄 해킹 및 정보 유출 사고",
+      "category": "침해사고",
+      "summary": "NHN 계열사 운영 데이터센터와 클라우드 서비스에 외부인 무단 접근이 발생해 일본 게임 서비스 접속이 중단됨",
+      "cves": []
+    },
+    {
+      "slug": "soop-data-breach",
+      "title": "인터넷 방송 플랫폼 SOOP 쇼핑몰 해킹으로 개인정보 유출",
+      "category": "침해사고",
+      "summary": "숲의 커머스 서비스 숲토어 제휴사 관리 기능이 SQL 인젝션 공격을 받아 이용자 정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "woongjin-group-breach",
+      "title": "웅진그룹 계열사 웅진프리드라이프 및 웅진씽크빅 해킹 발생",
+      "category": "침해사고",
+      "summary": "웅진프리드라이프와 웅진씽크빅 정보시스템에 외부 비정상 접근이 확인되어 개인정보 유출 여부 조사 진행",
+      "cves": []
+    },
+    {
+      "slug": "lg-energy-solution-cyberattack",
+      "title": "LG에너지솔루션 외부 사이버 공격으로 글로벌 생산 중단",
+      "category": "침해사고",
+      "summary": "외부 사이버 공격으로 가동이 중단되었던 LG에너지솔루션의 글로벌 생산시설 15곳 모두 복구 완료",
+      "cves": []
+    },
+    {
+      "slug": "ksd-breach",
+      "title": "한국예탁결제원 증권대행 홈페이지 해킹으로 개인주주 정보 유출 정황",
+      "category": "침해사고",
+      "summary": "한국예탁결제원 해킹 사고 추가 조사 결과 성명과 암호화된 실명번호까지 유출된 사실이 확인됨",
+      "cves": []
+    },
+    {
+      "slug": "kisa-microsoft-patch-advisory",
+      "title": "한국인터넷진흥원 마이크로소프트 및 주요 소프트웨어 취약점 긴급 패치 권고",
+      "category": "취약점",
+      "summary": "마이크로소프트 12월 정기 업데이트와 닷넷, 팀뷰어, SAP 등에서 고위험 취약점이 발견되어 긴급 패치 권고",
+      "cves": [
+        "CVE-2026-142748",
+        "CVE-2026-125690",
+        "CVE-2026-120172"
+      ]
+    },
+    {
+      "slug": "nhn-cloud-gpu-driver-breach",
+      "title": "NHN클라우드 광주 리전 해킹으로 인프라 침해",
+      "category": "침해사고",
+      "summary": "NHN클라우드 해킹에 악용된 엔비디아 GPU 드라이버 취약점에 대해 KISA가 보안 업데이트 권고",
+      "cves": [
+        "CVE-2026-115560"
+      ]
+    }
+  ],
+  "labels": [
+    {
+      "id": 714776,
+      "label": "security",
+      "event_slug": "nhn-group-breach"
+    },
+    {
+      "id": 714773,
+      "label": "security",
+      "event_slug": "soop-data-breach"
+    },
+    {
+      "id": 713601,
+      "label": "security",
+      "event_slug": "woongjin-group-breach"
+    },
+    {
+      "id": 713651,
+      "label": "security",
+      "event_slug": "nhn-cloud-gpu-driver-breach"
+    },
+    {
+      "id": 713600,
+      "label": "security",
+      "event_slug": "woongjin-group-breach"
+    },
+    {
+      "id": 714364,
+      "label": "security",
+      "event_slug": "nhn-group-breach"
+    },
+    {
+      "id": 713599,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 713598,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 713698,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 713699,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 713700,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 713701,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 714200,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 714706,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 714199,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 714307,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 714306,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 714357,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 713650,
+      "label": "security",
+      "event_slug": "ksd-breach"
+    },
+    {
+      "id": 713649,
+      "label": "security",
+      "event_slug": "woongjin-group-breach"
+    },
+    {
+      "id": 713648,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 714356,
+      "label": "security",
+      "event_slug": "soop-data-breach"
+    },
+    {
+      "id": 714436,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 714881,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 714977,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 715644,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 715450,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 715592,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 716169,
+      "label": "security",
+      "event_slug": "lg-energy-solution-cyberattack"
+    },
+    {
+      "id": 716910,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 717358,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 718112,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 718111,
+      "label": "security",
+      "event_slug": "lg-energy-solution-cyberattack"
+    },
+    {
+      "id": 718110,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 717357,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 718562,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 718561,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 718560,
+      "label": "security",
+      "event_slug": "kisa-microsoft-patch-advisory"
+    },
+    {
+      "id": 718559,
+      "label": "security",
+      "event_slug": "kisa-microsoft-patch-advisory"
+    },
+    {
+      "id": 718558,
+      "label": "security",
+      "event_slug": "kisa-microsoft-patch-advisory"
+    },
+    {
+      "id": 718557,
+      "label": "security",
+      "event_slug": "kisa-microsoft-patch-advisory"
+    },
+    {
+      "id": 720509,
+      "label": "pr",
+      "event_slug": null
+    }
+  ]
+}
