@@ -1,0 +1,586 @@
+{
+  "date": "2026-12-09",
+  "edition": "pm",
+  "briefing_path": "briefings/2026-12-09-pm.md",
+  "stats": {
+    "candidates": 101,
+    "security": 51,
+    "trend": 21,
+    "pr": 15,
+    "column": 3,
+    "not_security": 11,
+    "events": 9
+  },
+  "events": [
+    {
+      "slug": "nightspire-ransomware-hospital-breach",
+      "title": "나이트스파이어 랜섬웨어 공격으로 국내 병의원 등 136곳 침해",
+      "category": "악성코드·랜섬웨어",
+      "summary": "의료정보시스템 업체를 경유해 중소형 병의원으로 확산된 나이트스파이어 랜섬웨어에 대응해 경찰과 KISA가 주의를 당부하고 복구 지원을 진행",
+      "cves": []
+    },
+    {
+      "slug": "nhn-group-breach",
+      "title": "NHN 계열사 연쇄 해킹 및 정보 유출 사고",
+      "category": "침해사고",
+      "summary": "NHN 계열사에서 하반기 동안 해킹과 정보 유출 사고가 잇따라 발생하며 일본 계열사 테코러스까지 피해가 확산",
+      "cves": []
+    },
+    {
+      "slug": "soop-data-breach",
+      "title": "인터넷 방송 플랫폼 SOOP 쇼핑몰 해킹으로 개인정보 유출",
+      "category": "침해사고",
+      "summary": "SOOP의 커머스 서비스 숲토어 제휴 관리 기능이 SQL 인젝션 공격을 받아 일부 회원의 개인정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "pos-link-breach",
+      "title": "POS 솔루션 기업 링크 해킹으로 가맹점 및 결제 내역 유출",
+      "category": "침해사고",
+      "summary": "POS 솔루션 기업 링크가 시스템 취약점 악용으로 가맹점 정보와 고객 결제 내역이 유출되는 사고를 당함",
+      "cves": []
+    },
+    {
+      "slug": "moneybox-remit-breach",
+      "title": "소액해외송금 기업 머니박스레밋 해킹으로 자금 무단 이체 및 유출",
+      "category": "침해사고",
+      "summary": "머니박스레밋이 외부 해킹으로 회사 운영자금이 무단 이체되고 고객 개인정보가 유출되는 피해를 입음",
+      "cves": []
+    },
+    {
+      "slug": "meatbox-global-breach",
+      "title": "미트박스글로벌 해킹으로 고객 개인정보 유출",
+      "category": "침해사고",
+      "summary": "축산물 직거래 플랫폼 운영사인 미트박스글로벌이 외부 해킹을 당해 고객 이름과 연락처 등 개인정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "golf-resort-data-leak-telegram",
+      "title": "국내 주요 골프장 및 리조트 회원정보 다크웹 거래 정황 포착",
+      "category": "침해사고",
+      "summary": "텔레그램 채널을 통해 국내 골프장과 리조트 3곳의 회원정보 52만 건이 판매 거래되는 정황이 포착됨",
+      "cves": []
+    },
+    {
+      "slug": "hyundai-card-breach",
+      "title": "현대카드 외부 해킹으로 가맹점주 80만명 개인정보 유출",
+      "category": "침해사고",
+      "summary": "현대카드 비정상 접근으로 가맹점주 80만명의 성명과 연락처 등 개인정보 유출",
+      "cves": []
+    },
+    {
+      "slug": "lg-energy-solution-cyberattack",
+      "title": "LG에너지솔루션 외부 사이버 공격으로 글로벌 생산 중단",
+      "category": "침해사고",
+      "summary": "외부 사이버 공격으로 가동이 중단된 LG에너지솔루션의 글로벌 생산시설 중 13곳이 복구되어 생산 재개",
+      "cves": []
+    }
+  ],
+  "labels": [
+    {
+      "id": 711037,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 710737,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 710542,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 710537,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 710733,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 711036,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 711038,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 710530,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 710631,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 711027,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 711032,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 710728,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 709993,
+      "label": "security",
+      "event_slug": "moneybox-remit-breach"
+    },
+    {
+      "id": 710627,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 710756,
+      "label": "security",
+      "event_slug": "nightspire-ransomware-hospital-breach"
+    },
+    {
+      "id": 709992,
+      "label": "security",
+      "event_slug": "meatbox-global-breach"
+    },
+    {
+      "id": 709940,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 709991,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 709990,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 712285,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 712284,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 711206,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 711966,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 711152,
+      "label": "security",
+      "event_slug": "nightspire-ransomware-hospital-breach"
+    },
+    {
+      "id": 711911,
+      "label": "security",
+      "event_slug": "hyundai-card-breach"
+    },
+    {
+      "id": 711205,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 711963,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 711909,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 711204,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 711961,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 711957,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 711768,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 711906,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 712276,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 711762,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 712275,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 711952,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 712319,
+      "label": "security",
+      "event_slug": "lg-energy-solution-cyberattack"
+    },
+    {
+      "id": 712274,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 711759,
+      "label": "security",
+      "event_slug": "soop-data-breach"
+    },
+    {
+      "id": 711203,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 711848,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 712271,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 712317,
+      "label": "security",
+      "event_slug": "lg-energy-solution-cyberattack"
+    },
+    {
+      "id": 711254,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 712270,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 711253,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 711252,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 711202,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 712260,
+      "label": "security",
+      "event_slug": "soop-data-breach"
+    },
+    {
+      "id": 712261,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 712314,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 712253,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 712252,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 711734,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 711983,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 713486,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 713484,
+      "label": "security",
+      "event_slug": "nhn-group-breach"
+    },
+    {
+      "id": 712437,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 712436,
+      "label": "security",
+      "event_slug": "pos-link-breach"
+    },
+    {
+      "id": 713193,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 713191,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 712376,
+      "label": "security",
+      "event_slug": "soop-data-breach"
+    },
+    {
+      "id": 712435,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 712475,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 713188,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 713086,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 713134,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 713085,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 713187,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 712434,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 713553,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 713568,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 713565,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 713185,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 713083,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 713184,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 713547,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 712433,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 712432,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 713081,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 712431,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 712430,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 713179,
+      "label": "security",
+      "event_slug": "nightspire-ransomware-hospital-breach"
+    },
+    {
+      "id": 712429,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 712428,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 713080,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 712967,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 712427,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 713078,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 712426,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 712375,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 713478,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 713543,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 712425,
+      "label": "security",
+      "event_slug": "golf-resort-data-leak-telegram"
+    },
+    {
+      "id": 713476,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 713541,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 712374,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 713076,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 712424,
+      "label": "security",
+      "event_slug": "nhn-group-breach"
+    },
+    {
+      "id": 712474,
+      "label": "trend",
+      "event_slug": null
+    }
+  ]
+}
