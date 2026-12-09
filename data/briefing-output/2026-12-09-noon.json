@@ -1,0 +1,490 @@
+{
+  "date": "2026-12-09",
+  "edition": "noon",
+  "briefing_path": "briefings/2026-12-09-noon.md",
+  "stats": {
+    "candidates": 81,
+    "security": 38,
+    "trend": 17,
+    "pr": 19,
+    "column": 0,
+    "not_security": 7,
+    "events": 7
+  },
+  "events": [
+    {
+      "slug": "hyundai-card-breach",
+      "title": "현대카드 외부 해킹으로 가맹점주 80만명 개인정보 유출",
+      "category": "침해사고",
+      "summary": "현대카드 비정상 접근으로 가맹점주 80만명의 성명과 연락처 등 개인정보 유출",
+      "cves": []
+    },
+    {
+      "slug": "pqc-transition-urgency-nsa",
+      "title": "미국 NSA의 양자내성암호 전환 촉구 및 암호체계 위협 논란",
+      "category": "취약점",
+      "summary": "인공지능과 양자컴퓨터 위협에 대응해 클라우드플레어와 인스피언 등 업계가 PQC 전환 서둘러",
+      "cves": []
+    },
+    {
+      "slug": "nhn-payco-breach",
+      "title": "간편결제 서비스 NHN페이코 해킹으로 회원 600만여 명 개인정보 유출",
+      "category": "침해사고",
+      "summary": "NHN클라우드 취약점 악용으로 NHN페이코 회원 606만여 명의 개인정보 유출",
+      "cves": []
+    },
+    {
+      "slug": "lg-energy-solution-cyberattack",
+      "title": "LG에너지솔루션 외부 사이버 공격으로 글로벌 생산 중단",
+      "category": "침해사고",
+      "summary": "외부 사이버 공격으로 가동이 중단된 LG에너지솔루션의 글로벌 생산시설 중 13곳이 복구되어 생산 재개",
+      "cves": []
+    },
+    {
+      "slug": "lg-cns-vdi-breach",
+      "title": "LG CNS 운영 일부 계열사 클라우드PC에서 사이버 침해 의심 정황 포착",
+      "category": "침해사고",
+      "summary": "LG CNS가 운영하는 일부 계열사 클라우드PC 환경에서 사이버 침해 의심 정황이 확인되어 접속을 차단하고 복구 진행",
+      "cves": []
+    },
+    {
+      "slug": "strongswan-dos-vuln",
+      "title": "스트롱스완 오픈소스 VPN 20년 만에 DoS 취약점 발견",
+      "category": "취약점",
+      "summary": "국민대 연구팀이 스트롱스완에서 20년 만에 DoS 취약점을 발견해 패치 배포",
+      "cves": [
+        "CVE-2026-132818"
+      ]
+    },
+    {
+      "slug": "nightspire-ransomware-hospital-breach",
+      "title": "나이트스파이어 랜섬웨어 공격으로 국내 병의원 등 136곳 침해",
+      "category": "악성코드·랜섬웨어",
+      "summary": "중소형 병의원을 겨냥한 랜섬웨어 공격 확산으로 일부 의료기관 휴진 및 관계당국 보안권고문 발표",
+      "cves": []
+    }
+  ],
+  "labels": [
+    {
+      "id": 707481,
+      "label": "security",
+      "event_slug": "hyundai-card-breach"
+    },
+    {
+      "id": 707478,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 707413,
+      "label": "security",
+      "event_slug": "pqc-transition-urgency-nsa"
+    },
+    {
+      "id": 707412,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 706879,
+      "label": "security",
+      "event_slug": "pqc-transition-urgency-nsa"
+    },
+    {
+      "id": 707471,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 707407,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 707129,
+      "label": "security",
+      "event_slug": "lg-energy-solution-cyberattack"
+    },
+    {
+      "id": 707531,
+      "label": "security",
+      "event_slug": "hyundai-card-breach"
+    },
+    {
+      "id": 708127,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 708121,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 708685,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 707530,
+      "label": "security",
+      "event_slug": "hyundai-card-breach"
+    },
+    {
+      "id": 708113,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 708199,
+      "label": "security",
+      "event_slug": "pqc-transition-urgency-nsa"
+    },
+    {
+      "id": 708108,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 708847,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 708105,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 708102,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 708678,
+      "label": "security",
+      "event_slug": "pqc-transition-urgency-nsa"
+    },
+    {
+      "id": 709878,
+      "label": "security",
+      "event_slug": "nhn-payco-breach"
+    },
+    {
+      "id": 709365,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 708845,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 708846,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 709524,
+      "label": "security",
+      "event_slug": "pqc-transition-urgency-nsa"
+    },
+    {
+      "id": 708844,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 708843,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 709863,
+      "label": "security",
+      "event_slug": "hyundai-card-breach"
+    },
+    {
+      "id": 709839,
+      "label": "security",
+      "event_slug": "pqc-transition-urgency-nsa"
+    },
+    {
+      "id": 708752,
+      "label": "security",
+      "event_slug": "pqc-transition-urgency-nsa"
+    },
+    {
+      "id": 709521,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 709519,
+      "label": "security",
+      "event_slug": "pqc-transition-urgency-nsa"
+    },
+    {
+      "id": 709817,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 708751,
+      "label": "security",
+      "event_slug": "hyundai-card-breach"
+    },
+    {
+      "id": 709844,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 708841,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 708842,
+      "label": "security",
+      "event_slug": "pqc-transition-urgency-nsa"
+    },
+    {
+      "id": 709363,
+      "label": "security",
+      "event_slug": "pqc-transition-urgency-nsa"
+    },
+    {
+      "id": 708840,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 709578,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 708750,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 709572,
+      "label": "security",
+      "event_slug": "hyundai-card-breach"
+    },
+    {
+      "id": 708749,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 708748,
+      "label": "security",
+      "event_slug": "hyundai-card-breach"
+    },
+    {
+      "id": 708747,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 708746,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 708745,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 708791,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 709474,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 708744,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 708743,
+      "label": "security",
+      "event_slug": "hyundai-card-breach"
+    },
+    {
+      "id": 709895,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 709892,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 708742,
+      "label": "security",
+      "event_slug": "lg-energy-solution-cyberattack"
+    },
+    {
+      "id": 709472,
+      "label": "security",
+      "event_slug": "hyundai-card-breach"
+    },
+    {
+      "id": 708741,
+      "label": "security",
+      "event_slug": "hyundai-card-breach"
+    },
+    {
+      "id": 708839,
+      "label": "security",
+      "event_slug": "pqc-transition-urgency-nsa"
+    },
+    {
+      "id": 708790,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 709343,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 709342,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 709340,
+      "label": "security",
+      "event_slug": "pqc-transition-urgency-nsa"
+    },
+    {
+      "id": 709338,
+      "label": "security",
+      "event_slug": "pqc-transition-urgency-nsa"
+    },
+    {
+      "id": 709334,
+      "label": "security",
+      "event_slug": "pqc-transition-urgency-nsa"
+    },
+    {
+      "id": 708838,
+      "label": "security",
+      "event_slug": "pqc-transition-urgency-nsa"
+    },
+    {
+      "id": 708789,
+      "label": "security",
+      "event_slug": "hyundai-card-breach"
+    },
+    {
+      "id": 709333,
+      "label": "security",
+      "event_slug": "pqc-transition-urgency-nsa"
+    },
+    {
+      "id": 709331,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 709329,
+      "label": "security",
+      "event_slug": "pqc-transition-urgency-nsa"
+    },
+    {
+      "id": 709328,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 709327,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 709322,
+      "label": "security",
+      "event_slug": "pqc-transition-urgency-nsa"
+    },
+    {
+      "id": 709321,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 709317,
+      "label": "security",
+      "event_slug": "pqc-transition-urgency-nsa",
+      "line": "이더리움 재단이 2027년 1분기 메인넷에 양자내성 서명을 도입하는 방안을 추진한다."
+    },
+    {
+      "id": 709316,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 708874,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 708740,
+      "label": "security",
+      "event_slug": "pqc-transition-urgency-nsa"
+    },
+    {
+      "id": 709880,
+      "label": "security",
+      "event_slug": "lg-cns-vdi-breach"
+    },
+    {
+      "id": 708788,
+      "label": "security",
+      "event_slug": "nightspire-ransomware-hospital-breach"
+    },
+    {
+      "id": 708739,
+      "label": "security",
+      "event_slug": "strongswan-dos-vuln"
+    },
+    {
+      "id": 708738,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 709552,
+      "label": "security",
+      "event_slug": "hyundai-card-breach"
+    }
+  ],
+  "security_events": [
+    {
+      "name": "6G 비전 페스트",
+      "start_date": "2026-12-09",
+      "end_date": "2026-12-11",
+      "place": "인천 송도컨벤시아",
+      "organizer": "인텔리안테크놀로지스",
+      "url": null,
+      "major": false,
+      "note": "6G 비지상망 지상 인프라 및 위성통신 단말 기술 소개",
+      "article_ids": [
+        708847
+      ]
+    }
+  ]
+}
