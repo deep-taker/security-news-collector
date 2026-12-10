@@ -1,0 +1,505 @@
+{
+  "date": "2026-12-10",
+  "edition": "noon",
+  "briefing_path": "briefings/2026-12-10-noon.md",
+  "stats": {
+    "candidates": 71,
+    "security": 31,
+    "trend": 17,
+    "pr": 13,
+    "column": 2,
+    "not_security": 8,
+    "events": 9
+  },
+  "events": [
+    {
+      "slug": "lg-energy-solution-cyberattack",
+      "title": "LG에너지솔루션 외부 사이버 공격으로 글로벌 생산 중단",
+      "category": "침해사고",
+      "summary": "외부 사이버 공격으로 가동이 중단되었던 LG에너지솔루션의 글로벌 생산시설 15곳 모두 복구 완료",
+      "cves": []
+    },
+    {
+      "slug": "industry-bank-kdb-breach",
+      "title": "KDB산업은행 퇴직연금 및 뱅킹 시스템 외부 접근 정황",
+      "category": "침해사고",
+      "summary": "산업은행 퇴직연금 및 뱅킹 사이트 해킹에 국내외 17개국 IP가 동원된 사실이 의원실 자료로 밝혀짐",
+      "cves": []
+    },
+    {
+      "slug": "icecream-media-data-breach",
+      "title": "아이스크림미디어 개인정보 45만 건 유출 과징금",
+      "category": "개인정보",
+      "summary": "초등교사 콘텐츠 서비스 운영사 아이스크림미디어가 관리자 페이지 해킹으로 45만 건 유출되어 17억 원대 과징금 부과",
+      "cves": []
+    },
+    {
+      "slug": "lg-cns-vdi-breach",
+      "title": "LG CNS 운영 일부 계열사 클라우드PC에서 사이버 침해 의심 정황 포착",
+      "category": "침해사고",
+      "summary": "LG CNS가 운영하는 일부 계열사 클라우드PC 환경에서 사이버 침해 의심 정황이 확인되어 대기업들도 긴급 점검 실시",
+      "cves": []
+    },
+    {
+      "slug": "seoul-health-center-breach",
+      "title": "서울시 통합건강증진사업지원단 해킹 개인정보 유출",
+      "category": "침해사고",
+      "summary": "서울시 통합건강증진사업지원단 홈페이지 해킹으로 탈퇴 회원을 포함한 2832명의 개인정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "store-line-ransomware-breach",
+      "title": "점포라인 랜섬웨어 공격 데이터베이스 암호화",
+      "category": "악성코드·랜섬웨어",
+      "summary": "상가·점포 매매 플랫폼 점포라인이 랜섬웨어 공격을 받아 데이터베이스가 암호화되고 개인정보 유출 가능성 제기",
+      "cves": []
+    },
+    {
+      "slug": "inkross-data-breach",
+      "title": "인크로스 T딜 가입자 해시값 개인정보 유출",
+      "category": "침해사고",
+      "summary": "인크로스가 자체 점검을 통해 T딜 가입자의 해시값 등 일부 개인정보 유출을 확인하고 조사 중",
+      "cves": []
+    },
+    {
+      "slug": "samsung-fire-vdi-breach",
+      "title": "삼성화재 임직원 VDI 비정상 접근 포착",
+      "category": "침해사고",
+      "summary": "삼성화재의 VDI 시스템에서 비정상적인 접근 시도가 포착되었으나 개인정보 유출 피해는 없음",
+      "cves": []
+    },
+    {
+      "slug": "nhn-payco-breach",
+      "title": "간편결제 서비스 NHN페이코 해킹으로 회원 600만여 명 개인정보 유출",
+      "category": "침해사고",
+      "summary": "NHN페이코의 570만 명 개인정보 유출 사태와 관련해 피해 회원들의 손해배상 소송이 진행됨",
+      "cves": []
+    }
+  ],
+  "labels": [
+    {
+      "id": 721995,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 723187,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 724427,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 722056,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 722055,
+      "label": "security",
+      "event_slug": "lg-cns-vdi-breach"
+    },
+    {
+      "id": 722226,
+      "label": "security",
+      "event_slug": "industry-bank-kdb-breach"
+    },
+    {
+      "id": 721712,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 721987,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 721630,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 722051,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 721005,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 722209,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 720955,
+      "label": "security",
+      "event_slug": "seoul-health-center-breach"
+    },
+    {
+      "id": 722887,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 722714,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 722208,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 722157,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 722710,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 722708,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 722707,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 722830,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 722207,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 722703,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 722701,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 722700,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 722696,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 724426,
+      "label": "security",
+      "event_slug": "icecream-media-data-breach"
+    },
+    {
+      "id": 723943,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 724121,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 724445,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 723941,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 723940,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 723314,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 724447,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 724448,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 724117,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 723937,
+      "label": "security",
+      "event_slug": "lg-energy-solution-cyberattack"
+    },
+    {
+      "id": 724444,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 723413,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 724111,
+      "label": "security",
+      "event_slug": "inkross-data-breach"
+    },
+    {
+      "id": 723924,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 723922,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 723361,
+      "label": "security",
+      "event_slug": "store-line-ransomware-breach"
+    },
+    {
+      "id": 724056,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 724479,
+      "label": "security",
+      "event_slug": "lg-energy-solution-cyberattack"
+    },
+    {
+      "id": 724409,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 724474,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 724473,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 723912,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 723412,
+      "label": "security",
+      "event_slug": "icecream-media-data-breach"
+    },
+    {
+      "id": 724398,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 723411,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 723313,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 724407,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 723410,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 724098,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 723360,
+      "label": "security",
+      "event_slug": "icecream-media-data-breach"
+    },
+    {
+      "id": 724406,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 724147,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 724146,
+      "label": "security",
+      "event_slug": "samsung-fire-vdi-breach"
+    },
+    {
+      "id": 723907,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 723903,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 723902,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 724139,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 723312,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 723311,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 723310,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 723359,
+      "label": "security",
+      "event_slug": "nhn-payco-breach"
+    },
+    {
+      "id": 723409,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 723309,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 724131,
+      "label": "pr",
+      "event_slug": null
+    }
+  ],
+  "security_events": [
+    {
+      "name": "2026 정보보호산업인의 밤",
+      "start_date": "2026-12-09",
+      "end_date": null,
+      "place": "서울 엘타워",
+      "organizer": "과학기술정보통신부·한국정보보호산업협회",
+      "url": null,
+      "major": true,
+      "note": "정보보호산업 발전에 힘쓴 종사자 격려 및 민관 협력 논의",
+      "article_ids": [
+        722056,
+        722887
+      ]
+    },
+    {
+      "name": "2026년 가명정보 기술 세미나",
+      "start_date": "2026-12-08",
+      "end_date": null,
+      "place": "춘천 KT&G상상마당 춘천스테이 나비홀",
+      "organizer": "강원테크노파크",
+      "url": null,
+      "major": false,
+      "note": "AI 시대 데이터 활용 역량 제고 전략 공유",
+      "article_ids": [
+        722207
+      ]
+    },
+    {
+      "name": "사이버보안 특화 인공지능 모델 연계 사업 설명회",
+      "start_date": "2026-12-15",
+      "end_date": null,
+      "place": "서울 한국프레스센터",
+      "organizer": "과학기술정보통신부·한국인터넷진흥원",
+      "url": null,
+      "major": true,
+      "note": "1200억원 규모 사이버보안 특화 AI 모델 연계 사업 추진 설명회",
+      "article_ids": [
+        722707,
+        724445
+      ]
+    },
+    {
+      "name": "2026 K-DEX",
+      "start_date": "2026-12-09",
+      "end_date": null,
+      "place": "경기도 고양시 킨텍스 제2전시장",
+      "organizer": "한국우주항공산업협회 등",
+      "url": null,
+      "major": true,
+      "note": "방산기업 사이버보안 인증 및 수출통제 법률 지원 업무협약 체결",
+      "article_ids": [
+        724117
+      ]
+    },
+    {
+      "name": "2026 사이버군협회 기술교류회",
+      "start_date": "2026-12-09",
+      "end_date": null,
+      "place": "군인공제회 C&C 대회의실",
+      "organizer": "한국사이버국군발전협회",
+      "url": null,
+      "major": true,
+      "note": "AI 기반 사이버 위협 대응 및 미래 국방 사이버안보 역량 강화 민군 기술교류",
+      "article_ids": [
+        723409
+      ]
+    }
+  ]
+}
