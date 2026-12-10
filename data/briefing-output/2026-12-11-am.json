@@ -1,0 +1,172 @@
+{
+  "date": "2026-12-11",
+  "edition": "am",
+  "briefing_path": "briefings/2026-12-11-am.md",
+  "stats": {
+    "candidates": 25,
+    "security": 14,
+    "trend": 3,
+    "pr": 7,
+    "column": 1,
+    "not_security": 0,
+    "events": 2
+  },
+  "events": [
+    {
+      "slug": "lg-cns-vdi-breach",
+      "title": "LG CNS 운영 일부 계열사 클라우드PC에서 사이버 침해 의심 정황 포착",
+      "category": "침해사고",
+      "summary": "과학기술정보통신부가 LG CNS, LG에너지솔루션, LG전자 등 LG 계열사 3곳에서 잇따라 발생한 침해사고와 관련해 민관합동조사단을 가동하여 원인 파악에 나섬",
+      "cves": []
+    },
+    {
+      "slug": "lotte-on-data-breach",
+      "title": "이커머스 플랫폼 롯데온 해킹으로 회원 714만 명 개인정보 유출",
+      "category": "침해사고",
+      "summary": "롯데쇼핑 이커머스 플랫폼 롯데ON에서 외부 비정상 시스템 호출과 불법 로그인으로 회원 약 714만 명의 개인정보가 유출됨",
+      "cves": []
+    }
+  ],
+  "labels": [
+    {
+      "id": 728223,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 728222,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 728221,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 729412,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 728948,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 729410,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 728220,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 728947,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 728219,
+      "label": "security",
+      "event_slug": "lotte-on-data-breach"
+    },
+    {
+      "id": 729004,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 729048,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 729350,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 728996,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 728218,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 728321,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 728320,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 728319,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 728318,
+      "label": "security",
+      "event_slug": "lg-cns-vdi-breach"
+    },
+    {
+      "id": 728353,
+      "label": "security",
+      "event_slug": "lg-cns-vdi-breach"
+    },
+    {
+      "id": 728841,
+      "label": "security",
+      "event_slug": "lg-cns-vdi-breach"
+    },
+    {
+      "id": 728992,
+      "label": "security",
+      "event_slug": "lg-cns-vdi-breach"
+    },
+    {
+      "id": 730716,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 731568,
+      "label": "security",
+      "event_slug": "lg-cns-vdi-breach"
+    },
+    {
+      "id": 735166,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 735109,
+      "label": "security",
+      "event_slug": null
+    }
+  ],
+  "security_events": [
+    {
+      "name": "2026 첨단안전산업인의 밤",
+      "start_date": "2026-12-10",
+      "end_date": null,
+      "place": "서울 삼성동 그랜드 인터컨티넨탈 서울 파르나스",
+      "organizer": "한국첨단안전산업협회",
+      "url": null,
+      "major": true,
+      "note": "AI 대전환과 첨단안전산업의 미래를 주제로 시상식 및 컨퍼런스 진행",
+      "article_ids": [
+        730716
+      ]
+    }
+  ]
+}
