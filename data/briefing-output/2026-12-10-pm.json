@@ -1,0 +1,549 @@
+{
+  "date": "2026-12-10",
+  "edition": "pm",
+  "briefing_path": "briefings/2026-12-10-pm.md",
+  "stats": {
+    "candidates": 95,
+    "security": 35,
+    "trend": 23,
+    "pr": 26,
+    "column": 2,
+    "not_security": 9,
+    "events": 7
+  },
+  "events": [
+    {
+      "slug": "nhn-payco-breach",
+      "title": "간편결제 서비스 NHN페이코 해킹으로 회원 600만여 명 개인정보 유출",
+      "category": "침해사고",
+      "summary": "NHN페이코 개인정보 유출 사고와 관련해 피해 회원들의 손해배상 소송이 진행됨",
+      "cves": []
+    },
+    {
+      "slug": "samsung-fire-vdi-breach",
+      "title": "삼성화재 임직원 VDI 비정상 접근 포착",
+      "category": "침해사고",
+      "summary": "삼성화재 임직원 업무용 VDI 시스템에서 외부 비정상 접근 정황이 포착되었으나 개인정보 유출은 없음",
+      "cves": []
+    },
+    {
+      "slug": "kisa-microsoft-patch-advisory",
+      "title": "한국인터넷진흥원 마이크로소프트 및 주요 소프트웨어 취약점 긴급 패치 권고",
+      "category": "취약점",
+      "summary": "마이크로소프트 12월 정기 업데이트와 닷넷, SAP 등에서 고위험 취약점이 발견되어 패치 권고 및 공격 시도 확인",
+      "cves": [
+        "CVE-2026-120172",
+        "CVE-2026-142748",
+        "CVE-2026-125690"
+      ]
+    },
+    {
+      "slug": "coway-data-breach",
+      "title": "코웨이 판매인 모바일 주문서비스 해킹으로 고객 개인정보 유출",
+      "category": "침해사고",
+      "summary": "코웨이 모바일 주문서비스의 인증 취약점을 악용한 외부 비정상 접근으로 고객 개인정보가 유출되어 긴급 보안조치 시행",
+      "cves": []
+    },
+    {
+      "slug": "lotte-on-data-breach",
+      "title": "이커머스 플랫폼 롯데온 해킹으로 회원 714만 명 개인정보 유출",
+      "category": "침해사고",
+      "summary": "롯데온에서 외부 비인가 시스템 접근으로 환불계좌와 공동현관 비밀번호를 포함한 가입자 714만 명의 개인정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "nhn-cloud-gpu-driver-breach",
+      "title": "NHN클라우드 광주 리전 해킹으로 인프라 침해",
+      "category": "침해사고",
+      "summary": "NHN클라우드 해킹에 악용된 엔비디아 GPU 드라이버 취약점에 대해 KISA가 보안 업데이트 권고",
+      "cves": [
+        "CVE-2026-115560"
+      ]
+    },
+    {
+      "slug": "icecream-media-data-breach",
+      "title": "아이스크림미디어 개인정보 45만 건 유출 과징금",
+      "category": "개인정보",
+      "summary": "초등교사 콘텐츠 서비스 운영사 아이스크림미디어가 관리자 페이지 해킹으로 45만 건 유출되어 17억 원대 과징금 부과",
+      "cves": []
+    }
+  ],
+  "labels": [
+    {
+      "id": 724645,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 725620,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 724576,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 725743,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 725322,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 725684,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 724575,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 724574,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 724573,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 724572,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 724571,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 726572,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 726385,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 726384,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 726374,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 725742,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 725803,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 725802,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 725801,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 725843,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 725800,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 725799,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 725884,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 726560,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 726512,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 726355,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 725798,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 725797,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 726980,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 725882,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 726508,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 725796,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 725842,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 726979,
+      "label": "security",
+      "event_slug": "kisa-microsoft-patch-advisory"
+    },
+    {
+      "id": 726505,
+      "label": "security",
+      "event_slug": "nhn-payco-breach"
+    },
+    {
+      "id": 725795,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 726549,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 726860,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 725879,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 726351,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 725794,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 726922,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 728124,
+      "label": "security",
+      "event_slug": "coway-data-breach"
+    },
+    {
+      "id": 726920,
+      "label": "security",
+      "event_slug": "coway-data-breach"
+    },
+    {
+      "id": 726349,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 725793,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 725792,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 727036,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 727619,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 727617,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 727035,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 727610,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 727609,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 727829,
+      "label": "security",
+      "event_slug": "coway-data-breach"
+    },
+    {
+      "id": 727034,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 727759,
+      "label": "security",
+      "event_slug": "nhn-cloud-gpu-driver-breach"
+    },
+    {
+      "id": 727033,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 727079,
+      "label": "security",
+      "event_slug": "coway-data-breach"
+    },
+    {
+      "id": 726978,
+      "label": "security",
+      "event_slug": "kisa-microsoft-patch-advisory"
+    },
+    {
+      "id": 727032,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 727821,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 727031,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 728129,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 727078,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 728128,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 728127,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 727117,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 728171,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 727600,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 726977,
+      "label": "security",
+      "event_slug": "icecream-media-data-breach"
+    },
+    {
+      "id": 728169,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 727030,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 727029,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 727595,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 727594,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 726976,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 727758,
+      "label": "security",
+      "event_slug": "nhn-cloud-gpu-driver-breach"
+    },
+    {
+      "id": 727077,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 727593,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 727028,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 727808,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 727806,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 727697,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 727804,
+      "label": "security",
+      "event_slug": "lotte-on-data-breach"
+    },
+    {
+      "id": 727695,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 727027,
+      "label": "security",
+      "event_slug": "lotte-on-data-breach"
+    },
+    {
+      "id": 727026,
+      "label": "security",
+      "event_slug": "coway-data-breach"
+    },
+    {
+      "id": 728094,
+      "label": "security",
+      "event_slug": "lotte-on-data-breach"
+    },
+    {
+      "id": 728159,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 727795,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 727793,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 727692,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 727076,
+      "label": "column",
+      "event_slug": null,
+      "line": "사이버 공격이 물리적 생산 체계까지 침투함에 따라 국가 전략시설에 대한 철저한 보안 점검이 필요하다"
+    },
+    {
+      "id": 727745,
+      "label": "security",
+      "event_slug": "samsung-fire-vdi-breach"
+    },
+    {
+      "id": 727743,
+      "label": "trend",
+      "event_slug": null
+    }
+  ]
+}
