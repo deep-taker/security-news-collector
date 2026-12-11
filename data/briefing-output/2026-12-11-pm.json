@@ -1,0 +1,470 @@
+{
+  "date": "2026-12-11",
+  "edition": "pm",
+  "briefing_path": "briefings/2026-12-11-pm.md",
+  "stats": {
+    "candidates": 82,
+    "security": 39,
+    "trend": 10,
+    "pr": 20,
+    "column": 2,
+    "not_security": 11,
+    "events": 5
+  },
+  "events": [
+    {
+      "slug": "ksd-breach",
+      "title": "한국예탁결제원 증권대행 홈페이지 해킹으로 개인주주 정보 유출 정황",
+      "category": "침해사고",
+      "summary": "한국예탁결제원의 증권대행 홈페이지가 해킹되어 주주 63명의 암호화된 실명번호 등 개인정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "lg-cns-vdi-breach",
+      "title": "LG CNS 운영 일부 계열사 클라우드PC에서 사이버 침해 의심 정황 포착",
+      "category": "침해사고",
+      "summary": "과기정통부와 KISA가 LG CNS, LG에너지솔루션, LG전자 등 LG 계열사 3곳의 침해사고 원인 규명을 위한 민관합동조사단에 착수",
+      "cves": []
+    },
+    {
+      "slug": "microsoft-iis-nemesis-vuln",
+      "title": "마이크로소프트 웹서버 IIS 취약점 악용 대규모 해킹 발생",
+      "category": "취약점",
+      "summary": "마이크로소프트 웹서버 IIS와 닷넷 프레임워크 관련 고위험 취약점이 공개되고 실제 공격에 악용되어 긴급 패치 권고",
+      "cves": [
+        "CVE-2026-105519",
+        "CVE-2026-142748"
+      ]
+    },
+    {
+      "slug": "cu-customer-center-breach",
+      "title": "편의점 CU 고객센터 시스템 해킹으로 개인정보 유출",
+      "category": "침해사고",
+      "summary": "CU를 운영하는 BGF리테일의 고객센터 시스템에 외부 비정상 접근이 발생해 고객 개인정보 497건이 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "mvno-data-breach-emergency-inspection",
+      "title": "알뜰폰 업계 잇단 개인정보 유출 사고에 따른 정부 민관 합동 긴급 점검",
+      "category": "침해사고",
+      "summary": "과기정통부와 KISA가 잇따른 알뜰폰 업계의 개인정보 유출 사고를 차단하기 위해 전수 체크리스트 점검 및 모의해킹 실시",
+      "cves": []
+    }
+  ],
+  "labels": [
+    {
+      "id": 740537,
+      "label": "security",
+      "event_slug": "ksd-breach",
+      "line": "한국예탁결제원은 증권대행 홈페이지 해킹 사고로 주주 63명의 개인정보가 유출됐다고 밝혔다"
+    },
+    {
+      "id": 742715,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 739315,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 739213,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 739814,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 740360,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 740001,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 739811,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 739809,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 739807,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 739896,
+      "label": "security",
+      "event_slug": "lg-cns-vdi-breach"
+    },
+    {
+      "id": 739895,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 739993,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 739314,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 739262,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 739313,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 739312,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 739212,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 739800,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 740486,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 740485,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 740484,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 740483,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 740423,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 741022,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 741512,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 740482,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 741575,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 740481,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 740480,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 741510,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 741509,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 741204,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 742735,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 740479,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 740422,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 740478,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 741503,
+      "label": "security",
+      "event_slug": "mvno-data-breach-emergency-inspection"
+    },
+    {
+      "id": 740421,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 740477,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 741505,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 740476,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 740475,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 740474,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 740420,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 741015,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 740419,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 740418,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 741239,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 740473,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 740472,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 740471,
+      "label": "security",
+      "event_slug": "mvno-data-breach-emergency-inspection"
+    },
+    {
+      "id": 742385,
+      "label": "security",
+      "event_slug": "mvno-data-breach-emergency-inspection"
+    },
+    {
+      "id": 740470,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 741567,
+      "label": "security",
+      "event_slug": "ksd-breach"
+    },
+    {
+      "id": 740469,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 742791,
+      "label": "security",
+      "event_slug": "microsoft-iis-nemesis-vuln"
+    },
+    {
+      "id": 742789,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 740468,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 741230,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 742488,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 741678,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 742482,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 741677,
+      "label": "security",
+      "event_slug": "microsoft-iis-nemesis-vuln"
+    },
+    {
+      "id": 742485,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 741630,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 741629,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 742314,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 742226,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 742472,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 742372,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 742313,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 742221,
+      "label": "security",
+      "event_slug": "mvno-data-breach-emergency-inspection"
+    },
+    {
+      "id": 742722,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 742782,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 742717,
+      "label": "security",
+      "event_slug": "cu-customer-center-breach"
+    },
+    {
+      "id": 742455,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 742448,
+      "label": "security",
+      "event_slug": null,
+      "line": "인공지능이 기존 암호체계를 흔드는 위협에 대응하기 위해 국가AI전략위가 양자보안 대응 방안을 논의했다"
+    },
+    {
+      "id": 742446,
+      "label": "pr",
+      "event_slug": null,
+      "line": "HP가 프린터가 단순한 출력을 넘어 인공지능 기반의 강력한 업무 혁신 도구로 진화했다고 밝혔다"
+    },
+    {
+      "id": 741628,
+      "label": "security",
+      "event_slug": "mvno-data-breach-emergency-inspection"
+    },
+    {
+      "id": 741627,
+      "label": "security",
+      "event_slug": "microsoft-iis-nemesis-vuln"
+    },
+    {
+      "id": 742445,
+      "label": "security",
+      "event_slug": "cu-customer-center-breach",
+      "line": "편의점 CU를 운영하는 BGF리테일의 고객센터 시스템 해킹으로 일부 고객의 개인정보가 유출됐다"
+    }
+  ]
+}
