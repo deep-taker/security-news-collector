@@ -1,0 +1,397 @@
+{
+  "date": "2026-12-11",
+  "edition": "noon",
+  "briefing_path": "briefings/2026-12-11-noon.md",
+  "stats": {
+    "candidates": 61,
+    "security": 34,
+    "trend": 10,
+    "pr": 14,
+    "column": 1,
+    "not_security": 2,
+    "events": 10
+  },
+  "events": [
+    {
+      "slug": "lotte-on-data-breach",
+      "title": "이커머스 플랫폼 롯데온 해킹으로 회원 714만 명 개인정보 유출",
+      "category": "침해사고",
+      "summary": "롯데온에서 외부 비정상 시스템 호출로 불법 로그인이 발생해 회원 약 714만 명의 개인정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "lg-cns-vdi-breach",
+      "title": "LG CNS 운영 일부 계열사 클라우드PC에서 사이버 침해 의심 정황 포착",
+      "category": "침해사고",
+      "summary": "과기정통부가 LG CNS, LG에너지솔루션, LG전자 등 LG 계열사 3곳의 침해사고 조사를 위한 민관합동조사단 구성",
+      "cves": []
+    },
+    {
+      "slug": "inkross-data-breach",
+      "title": "인크로스 T딜 가입자 해시값 개인정보 유출",
+      "category": "침해사고",
+      "summary": "NHN클라우드 해킹 여파로 인크로스가 위탁 운영하는 SK텔레콤 티딜 커머스 서비스에서 고객 개인정보 유출",
+      "cves": []
+    },
+    {
+      "slug": "nhn-group-breach",
+      "title": "NHN 계열사 연쇄 해킹 및 정보 유출 사고",
+      "category": "침해사고",
+      "summary": "NHN 일본 클라우드 계열사 테코러스 해킹으로 사이게임즈 데이터가 유출되고, 자회사 와플랫도 개인정보 유출",
+      "cves": []
+    },
+    {
+      "slug": "microsoft-iis-nemesis-vuln",
+      "title": "마이크로소프트 웹서버 IIS 취약점 악용 대규모 해킹 발생",
+      "category": "취약점",
+      "summary": "마이크로소프트 웹서버 IIS 취약점 네메시스를 악용한 공격으로 전 세계 3200여 대 서버 침해 및 랜섬웨어 확산",
+      "cves": [
+        "CVE-2026-XXXXXX"
+      ]
+    },
+    {
+      "slug": "fortinet-auth-bypass-vuln",
+      "title": "포티넷 포티매니저 인증 우회 취약점 실제 악용",
+      "category": "취약점",
+      "summary": "포티넷 포티매니저와 포티애널라이저 관리자 인증 우회 취약점 CVE-2026-147577의 실제 악용이 확인되어 긴급 패치 권고",
+      "cves": [
+        "CVE-2026-147577"
+      ]
+    },
+    {
+      "slug": "us-cyber-command-breach",
+      "title": "미국 사이버사령부 내부망 2곳 외국 적대 세력에게 해킹",
+      "category": "침해사고",
+      "summary": "미군의 사이버 작전을 총괄하는 미국 사이버사령부의 내부 업무용 네트워크 2곳이 외국 적대 세력에게 침해당함",
+      "cves": []
+    },
+    {
+      "slug": "soongeui-univ-data-breach",
+      "title": "숭실대학교 클라우드 해킹으로 개인정보 유출",
+      "category": "침해사고",
+      "summary": "숭실대학교가 이용하는 외부 클라우드 서비스 인프라 해킹으로 학생과 교직원 등 3만 1718명의 개인정보 유출",
+      "cves": []
+    },
+    {
+      "slug": "nananaum-data-breach",
+      "title": "공영장례 지원단체 나눔과나눔 해킹으로 민감 정보 유출",
+      "category": "침해사고",
+      "summary": "공영장례 지원단체 나눔과나눔의 백업용 NAS 장치가 해킹되어 유족의 주민번호 등 민감한 개인정보 유출 가능성",
+      "cves": []
+    },
+    {
+      "slug": "australia-woolworths-breach",
+      "title": "호주 울워스 등 대형 기업 연쇄 해킹으로 정보 유출",
+      "category": "침해사고",
+      "summary": "호주 슈퍼마켓 울워스와 우정공사 등 대형 기업들이 잇따라 사이버 공격을 받아 수백만 명의 정보가 유출됨",
+      "cves": []
+    }
+  ],
+  "labels": [
+    {
+      "id": 736681,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 736755,
+      "label": "security",
+      "event_slug": "lg-cns-vdi-breach"
+    },
+    {
+      "id": 736751,
+      "label": "security",
+      "event_slug": "lotte-on-data-breach"
+    },
+    {
+      "id": 736746,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 736678,
+      "label": "security",
+      "event_slug": "us-cyber-command-breach"
+    },
+    {
+      "id": 736178,
+      "label": "security",
+      "event_slug": "australia-woolworths-breach"
+    },
+    {
+      "id": 736177,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 736176,
+      "label": "security",
+      "event_slug": "us-cyber-command-breach"
+    },
+    {
+      "id": 736175,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 737950,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 737407,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 737408,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 737948,
+      "label": "security",
+      "event_slug": "us-cyber-command-breach"
+    },
+    {
+      "id": 737578,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 737889,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 736800,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 737576,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 737612,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 737401,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 737399,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 737396,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 737393,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 737610,
+      "label": "security",
+      "event_slug": "australia-woolworths-breach"
+    },
+    {
+      "id": 738639,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 738636,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 738065,
+      "label": "security",
+      "event_slug": "microsoft-iis-nemesis-vuln"
+    },
+    {
+      "id": 738814,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 738629,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 738064,
+      "label": "security",
+      "event_slug": "fortinet-auth-bypass-vuln"
+    },
+    {
+      "id": 738014,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 739118,
+      "label": "security",
+      "event_slug": "lg-cns-vdi-breach"
+    },
+    {
+      "id": 738013,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 738624,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 738623,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 738621,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 738063,
+      "label": "security",
+      "event_slug": "soongeui-univ-data-breach"
+    },
+    {
+      "id": 738619,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 738618,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 738062,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 738061,
+      "label": "security",
+      "event_slug": "inkross-data-breach"
+    },
+    {
+      "id": 738113,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 738012,
+      "label": "security",
+      "event_slug": "us-cyber-command-breach"
+    },
+    {
+      "id": 738060,
+      "label": "security",
+      "event_slug": "nhn-group-breach"
+    },
+    {
+      "id": 738795,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 738607,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 738059,
+      "label": "security",
+      "event_slug": "nananaum-data-breach"
+    },
+    {
+      "id": 738143,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 738112,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 739095,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 738058,
+      "label": "security",
+      "event_slug": "nhn-group-breach"
+    },
+    {
+      "id": 738111,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 738600,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 738597,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 738110,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 738109,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 738108,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 738011,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 738010,
+      "label": "security",
+      "event_slug": "lg-cns-vdi-breach"
+    },
+    {
+      "id": 738009,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 738008,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 738818,
+      "label": "security",
+      "event_slug": "us-cyber-command-breach"
+    }
+  ]
+}
