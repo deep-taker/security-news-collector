@@ -1,0 +1,360 @@
+{
+  "date": "2026-12-13",
+  "edition": "am",
+  "briefing_path": "briefings/2026-12-13-am.md",
+  "stats": {
+    "candidates": 53,
+    "security": 38,
+    "trend": 11,
+    "pr": 1,
+    "column": 1,
+    "not_security": 2,
+    "events": 11
+  },
+  "events": [
+    {
+      "slug": "pulmuone-data-breach",
+      "title": "풀무원 온라인몰 해킹으로 57만 명 개인정보 및 공동현관 비밀번호 유출",
+      "category": "침해사고",
+      "summary": "풀무원 온라인몰 샵풀무원이 외부 해킹으로 고객 57만 명의 개인정보와 공동현관 비밀번호가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "goodoc-data-breach",
+      "title": "비대면진료 플랫폼 굿닥 해킹으로 580만 건 의료 예약 정보 유출",
+      "category": "침해사고",
+      "summary": "굿닥 해킹으로 64개 의료기관의 환자 예약 정보와 주민등록번호 등 580만 건의 데이터가 다크웹에 공개됨",
+      "cves": []
+    },
+    {
+      "slug": "us-unemployment-ai-cyberattack",
+      "title": "미국 17개 주 실업급여 시스템 AI 기반 사이버 공격으로 마비",
+      "category": "침해사고",
+      "summary": "미국 최소 17개 주의 실업급여 시스템이 AI 기반 사이버 공격을 받아 메릴랜드주가 비상사태를 선포함",
+      "cves": []
+    },
+    {
+      "slug": "gangnam-unni-data-breach",
+      "title": "강남언니, 7월 추가 해킹으로 172만 명 시술 내역 유출 확인",
+      "category": "침해사고",
+      "summary": "미용·성형 플랫폼 강남언니가 9월 사고 외에 7월에도 비정상 외부 접근으로 172만 명의 시술 내역이 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "samsung-cloud-breach",
+      "title": "삼성전자 외주 협력사 통해 클라우드 시스템 해킹 정황 포착",
+      "category": "침해사고",
+      "summary": "삼성전자의 외주 협력사를 통한 클라우드 시스템 해킹으로 업무 문서 수천 건이 유출된 정황이 포착됨",
+      "cves": []
+    },
+    {
+      "slug": "woongjin-thinkbig-breach",
+      "title": "웅진씽크빅 해킹으로 수학 진단평가 응시 이력 및 개인정보 유출",
+      "category": "침해사고",
+      "summary": "웅진씽크빅의 해킹 후속 조사에서 AI스피킹 등 고객 개인정보와 교사 및 임직원 인사정보 5441건이 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "github-internal-repo-breach",
+      "title": "깃허브, 5월 공급망 공격으로 유출된 내부 저장소 4300개로 확인",
+      "category": "침해사고",
+      "summary": "깃허브가 지난 5월 발생한 공급망 공격에 대한 최종 조사 결과 내부 저장소 4300개가 유출된 것으로 확인됨",
+      "cves": []
+    },
+    {
+      "slug": "mustit-data-breach",
+      "title": "명품 플랫폼 머스트잇 API 보안 허점으로 4년 넘게 판매자 주민번호 노출",
+      "category": "침해사고",
+      "summary": "머스트잇이 API 마스킹 누락으로 개인 판매자의 주민등록번호가 4년 6개월간 노출된 사실이 밝혀짐",
+      "cves": []
+    },
+    {
+      "slug": "press-arbitration-commission-breach",
+      "title": "언론중재위원회 전자신청시스템 해킹으로 신분증 사본 등 유출",
+      "category": "침해사고",
+      "summary": "언론중재위원회가 운영체제 취약점을 악용한 해킹으로 분쟁 신청인의 신분증 사본 등 개인정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "passport-systems-auth-bypass-vuln",
+      "title": "6개국 출입국 시스템 인증 결함으로 주요 인사 여권 정보 노출",
+      "category": "취약점",
+      "summary": "나이지리아 등 6개국 출입국 시스템 인증 결함으로 샘 올트먼 등 주요 인사 여권 정보 노출",
+      "cves": []
+    },
+    {
+      "slug": "cu-customer-center-breach",
+      "title": "편의점 CU 고객센터 시스템 해킹으로 개인정보 유출",
+      "category": "침해사고",
+      "summary": "CU를 운영하는 BGF리테일의 고객센터 시스템에 외부 비정상 접근이 발생해 고객 개인정보 497건이 유출됨",
+      "cves": []
+    }
+  ],
+  "labels": [
+    {
+      "id": 753608,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 751271,
+      "label": "security",
+      "event_slug": "samsung-cloud-breach"
+    },
+    {
+      "id": 750789,
+      "label": "security",
+      "event_slug": "passport-systems-auth-bypass-vuln"
+    },
+    {
+      "id": 751264,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 751930,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 751931,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 751921,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 751927,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 751912,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 751906,
+      "label": "security",
+      "event_slug": "cu-customer-center-breach"
+    },
+    {
+      "id": 751905,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 751904,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 753117,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 753116,
+      "label": "security",
+      "event_slug": "us-unemployment-ai-cyberattack"
+    },
+    {
+      "id": 753204,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 752530,
+      "label": "security",
+      "event_slug": "gangnam-unni-data-breach"
+    },
+    {
+      "id": 752529,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 752528,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 752527,
+      "label": "security",
+      "event_slug": "us-unemployment-ai-cyberattack"
+    },
+    {
+      "id": 752526,
+      "label": "security",
+      "event_slug": "us-unemployment-ai-cyberattack"
+    },
+    {
+      "id": 753113,
+      "label": "security",
+      "event_slug": "github-internal-repo-breach"
+    },
+    {
+      "id": 754315,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 754456,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 753779,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 753778,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 754984,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 754983,
+      "label": "security",
+      "event_slug": "woongjin-thinkbig-breach"
+    },
+    {
+      "id": 754933,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 755739,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 755067,
+      "label": "security",
+      "event_slug": "pulmuone-data-breach"
+    },
+    {
+      "id": 754982,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 757279,
+      "label": "security",
+      "event_slug": "pulmuone-data-breach"
+    },
+    {
+      "id": 754932,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 756186,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 756185,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 756817,
+      "label": "security",
+      "event_slug": "us-unemployment-ai-cyberattack"
+    },
+    {
+      "id": 756135,
+      "label": "security",
+      "event_slug": "pulmuone-data-breach"
+    },
+    {
+      "id": 756270,
+      "label": "security",
+      "event_slug": "pulmuone-data-breach"
+    },
+    {
+      "id": 756913,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 756945,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 756943,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 758421,
+      "label": "security",
+      "event_slug": "pulmuone-data-breach"
+    },
+    {
+      "id": 758018,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 758591,
+      "label": "security",
+      "event_slug": "goodoc-data-breach"
+    },
+    {
+      "id": 759219,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 759129,
+      "label": "security",
+      "event_slug": "pulmuone-data-breach"
+    },
+    {
+      "id": 762196,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 762195,
+      "label": "security",
+      "event_slug": "press-arbitration-commission-breach"
+    },
+    {
+      "id": 762194,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 762193,
+      "label": "security",
+      "event_slug": "mustit-data-breach"
+    },
+    {
+      "id": 762192,
+      "label": "security",
+      "event_slug": "pulmuone-data-breach"
+    },
+    {
+      "id": 762191,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 762190,
+      "label": "security",
+      "event_slug": "github-internal-repo-breach"
+    }
+  ]
+}
