@@ -1,0 +1,344 @@
+{
+  "date": "2026-12-14",
+  "edition": "am",
+  "briefing_path": "briefings/2026-12-14-am.md",
+  "stats": {
+    "candidates": 41,
+    "security": 22,
+    "trend": 14,
+    "pr": 4,
+    "column": 1,
+    "not_security": 0,
+    "events": 13
+  },
+  "events": [
+    {
+      "slug": "samsung-securities-password-breach",
+      "title": "삼성증권, 개인정보 유출 사고로 고객 계좌 비밀번호까지 유출",
+      "category": "침해사고",
+      "summary": "삼성증권에서 발생한 개인정보 유출 사고로 고객의 금융거래 핵심 보안정보인 계좌 비밀번호가 외부로 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "daewoo-group-data-breach",
+      "title": "대웅그룹 전산 시스템 외부 비인가 접근으로 개인정보 유출",
+      "category": "침해사고",
+      "summary": "대웅그룹 전산 시스템에서 비인가 접근 정황이 발견되어 임직원 정보 등 개인정보 유출 가능성 조사",
+      "cves": []
+    },
+    {
+      "slug": "us-unemployment-ai-cyberattack",
+      "title": "미국 17개 주 실업급여 시스템 AI 기반 사이버 공격으로 마비",
+      "category": "침해사고",
+      "summary": "미국 최소 17개 주의 실업급여 시스템이 AI 기반 사이버 공격을 받아 메릴랜드주가 비상사태를 선포함",
+      "cves": []
+    },
+    {
+      "slug": "ukaea-cyberattack",
+      "title": "영국원자력청, 사이버 공격 받아 마이크로소프트 서비스 일부 차단",
+      "category": "침해사고",
+      "summary": "영국원자력청이 사이버 공격을 받아 예방 차원에서 마이크로소프트 이메일과 팀즈 등의 서비스를 일시 차단함",
+      "cves": []
+    },
+    {
+      "slug": "mfds-data-breach",
+      "title": "식품의약품안전처 공공데이터 오픈API 통해 개인정보 118건 유출",
+      "category": "침해사고",
+      "summary": "식약처가 의약품 행정처분 정보를 오픈API로 개방하는 과정에서 의료인 등 118명의 개인정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "ivant-itsm-vuln-attack",
+      "title": "이반티 ITSM 만점 위험도 결함 공개 직후 악용 공격 시도 포착",
+      "category": "취약점",
+      "summary": "이반티의 IT 서비스 관리 소프트웨어 보안 업데이트 공개 직후 미끼 서버에서 취약점을 노린 악성 요청이 포착됨",
+      "cves": []
+    },
+    {
+      "slug": "voyagerx-ongeulp-breach",
+      "title": "보이저엑스 온글잎 서비스 현금영수증 발급정보까지 추가 유출",
+      "category": "침해사고",
+      "summary": "인공지능 기업 보이저엑스의 손글씨 글꼴 제작 서비스에서 추가 개인정보와 현금영수증 발급정보 유출이 확인됨",
+      "cves": []
+    },
+    {
+      "slug": "australia-woolworths-breach",
+      "title": "호주 울워스 등 대형 기업 연쇄 해킹으로 정보 유출",
+      "category": "침해사고",
+      "summary": "호주 슈퍼마켓 울워스와 우정공사 등 대형 기업들이 잇따라 사이버 공격을 받아 수백만 명의 정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "ibc-bank-breach",
+      "title": "미국 텍사스 은행, 직원 사칭 해커에게 고객정보 유출 및 금전 협박 당해",
+      "category": "침해사고",
+      "summary": "미국 텍사스 인터내셔널뱅크오브커머스가 직원을 사칭한 해커에게 클라우드 기록과 고객 정보를 탈취당함",
+      "cves": []
+    },
+    {
+      "slug": "microsoft-iis-nemesis-vuln",
+      "title": "마이크로소프트 웹서버 IIS 취약점 악용 대규모 해킹 발생",
+      "category": "취약점",
+      "summary": "마이크로소프트 웹서버와 닷넷 프레임워크 취약점을 AI 모의해킹 도구로 악용한 공격이 전 세계로 확산됨",
+      "cves": [
+        "CVE-2026-142748"
+      ]
+    },
+    {
+      "slug": "optimism-bn254-vuln",
+      "title": "이더리움 레이어2 옵티미즘, BN254 보안 취약점으로 영지식증명 출시 지연",
+      "category": "취약점",
+      "summary": "옵티미즘이 영지식증명 검증에 사용되는 타원곡선 도구에서 취약점이 발견되어 기능 출시 일정이 지연됨",
+      "cves": []
+    },
+    {
+      "slug": "nice-information-service-breach",
+      "title": "나이스정보통신 외부 비정상 접근으로 가맹점 및 임직원 개인정보 유출",
+      "category": "침해사고",
+      "summary": "결제 인프라 기업 나이스정보통신 시스템에 외부 비정상 접근이 발생해 임직원 등 개인정보 4만여 건이 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "greenpeace-meta-m-breach",
+      "title": "그린피스, 수탁업체 메타엠 해킹 사고로 후원자 개인정보 유출",
+      "category": "침해사고",
+      "summary": "위탁업무가 종료된 지 2년이 지난 메타엠의 상담 시스템이 해킹되면서 그린피스 후원자 개인정보가 유출됨",
+      "cves": []
+    }
+  ],
+  "labels": [
+    {
+      "id": 764653,
+      "label": "security",
+      "event_slug": "samsung-securities-password-breach"
+    },
+    {
+      "id": 765318,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 764673,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 765682,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 765677,
+      "label": "security",
+      "event_slug": "daewoo-group-data-breach"
+    },
+    {
+      "id": 766522,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 766518,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 766333,
+      "label": "security",
+      "event_slug": "us-unemployment-ai-cyberattack"
+    },
+    {
+      "id": 766327,
+      "label": "security",
+      "event_slug": "ukaea-cyberattack"
+    },
+    {
+      "id": 767078,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 767040,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 767629,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 767728,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 766990,
+      "label": "security",
+      "event_slug": "mfds-data-breach"
+    },
+    {
+      "id": 769297,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 768283,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 768282,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 768147,
+      "label": "security",
+      "event_slug": "ivant-itsm-vuln-attack"
+    },
+    {
+      "id": 768196,
+      "label": "security",
+      "event_slug": "voyagerx-ongeulp-breach"
+    },
+    {
+      "id": 768146,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 768934,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 768887,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 768966,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 768965,
+      "label": "security",
+      "event_slug": "australia-woolworths-breach"
+    },
+    {
+      "id": 769355,
+      "label": "security",
+      "event_slug": "ibc-bank-breach"
+    },
+    {
+      "id": 769239,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 771790,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 769490,
+      "label": "security",
+      "event_slug": "mfds-data-breach"
+    },
+    {
+      "id": 769354,
+      "label": "security",
+      "event_slug": "mfds-data-breach"
+    },
+    {
+      "id": 770669,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 770670,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 770668,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 772406,
+      "label": "security",
+      "event_slug": "microsoft-iis-nemesis-vuln"
+    },
+    {
+      "id": 771839,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 772397,
+      "label": "security",
+      "event_slug": "optimism-bn254-vuln"
+    },
+    {
+      "id": 773809,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 775028,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 774836,
+      "label": "security",
+      "event_slug": "nice-information-service-breach"
+    },
+    {
+      "id": 774281,
+      "label": "security",
+      "event_slug": "nice-information-service-breach"
+    },
+    {
+      "id": 774280,
+      "label": "security",
+      "event_slug": "greenpeace-meta-m-breach"
+    },
+    {
+      "id": 774279,
+      "label": "security",
+      "event_slug": "microsoft-iis-nemesis-vuln"
+    }
+  ],
+  "security_events": [
+    {
+      "name": "세계 경찰 서밋",
+      "start_date": "2026-12-13",
+      "end_date": null,
+      "place": "두바이",
+      "organizer": null,
+      "url": null,
+      "major": false,
+      "note": null,
+      "article_ids": [
+        765318
+      ]
+    },
+    {
+      "name": "한국정보보호학회 정기총회 및 송년회",
+      "start_date": "2026-12-11",
+      "end_date": null,
+      "place": null,
+      "organizer": "한국정보보호학회",
+      "url": null,
+      "major": true,
+      "note": null,
+      "article_ids": [
+        771790
+      ]
+    }
+  ]
+}
