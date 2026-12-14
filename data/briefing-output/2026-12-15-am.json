@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-15",
+  "edition": "am",
+  "briefing_path": "briefings/2026-12-15-am.md",
+  "stats": {
+    "candidates": 18,
+    "security": 4,
+    "trend": 6,
+    "pr": 6,
+    "column": 0,
+    "not_security": 2,
+    "events": 3
+  },
+  "events": [
+    {
+      "slug": "lg-cns-vdi-breach",
+      "title": "LG CNS 운영 일부 계열사 클라우드PC에서 사이버 침해 의심 정황 포착",
+      "category": "침해사고",
+      "summary": "LG CNS가 VDI 침해사고 조사 과정에서 임직원과 협력사 직원의 개인정보 유출 가능성을 확인",
+      "cves": []
+    },
+    {
+      "slug": "ministry-of-justice-k-eta-breach",
+      "title": "법무부 전자여행허가 홈페이지 해킹으로 외국인 정보 유출",
+      "category": "침해사고",
+      "summary": "법무부 K-ETA 홈페이지가 해킹 공격을 받아 외국인 약 1만 2000명의 개인정보가 유출된 것으로 추정됨",
+      "cves": []
+    },
+    {
+      "slug": "emro-cloud-security-breach",
+      "title": "엠로클라우드 해킹으로 협력사 정보 유출 정황 포착",
+      "category": "침해사고",
+      "summary": "공급망 관리 기업 엠로의 클라우드 구매포털이 해킹을 당해 협력사 정보가 유출되고 서비스가 중단됨",
+      "cves": []
+    }
+  ],
+  "labels": [
+    {
+      "id": 787026,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 786290,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 787019,
+      "label": "security",
+      "event_slug": "lg-cns-vdi-breach"
+    },
+    {
+      "id": 787119,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 787117,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 787017,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 786429,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 787143,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 786289,
+      "label": "security",
+      "event_slug": "emro-cloud-security-breach"
+    },
+    {
+      "id": 787142,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 787673,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 787672,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 788394,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 788164,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 789614,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 789414,
+      "label": "security",
+      "event_slug": "ministry-of-justice-k-eta-breach"
+    },
+    {
+      "id": 789613,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 789413,
+      "label": "trend",
+      "event_slug": null
+    }
+  ]
+}
