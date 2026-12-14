@@ -1,0 +1,616 @@
+{
+  "date": "2026-12-14",
+  "edition": "pm",
+  "briefing_path": "briefings/2026-12-14-pm.md",
+  "stats": {
+    "candidates": 103,
+    "security": 39,
+    "trend": 13,
+    "pr": 35,
+    "column": 2,
+    "not_security": 14,
+    "events": 6
+  },
+  "events": [
+    {
+      "slug": "doj-cyberattack",
+      "title": "본그룹 랜섬웨어 공격으로 주문 및 결제 시스템 장애 발생",
+      "category": "악성코드·랜섬웨어",
+      "summary": "본그룹이 랜섬웨어 공격을 받아 관련 서버가 차단되며 가맹점 주문과 결제에 차질이 생김",
+      "cves": []
+    },
+    {
+      "slug": "daewoo-group-data-breach",
+      "title": "대웅그룹 전산 시스템 외부 비인가 접근으로 개인정보 유출",
+      "category": "침해사고",
+      "summary": "더존비즈온 백업 서버 침해사고로 대성건설과 한국나가세 등에서 개인정보 유출 가능성 제기",
+      "cves": []
+    },
+    {
+      "slug": "lg-cns-vdi-breach",
+      "title": "LG CNS 운영 일부 계열사 클라우드PC에서 사이버 침해 의심 정황 포착",
+      "category": "침해사고",
+      "summary": "LG CNS가 VDI 침해사고 조사 과정에서 일부 구성원 및 협력사 직원의 개인정보 유출 확인",
+      "cves": []
+    },
+    {
+      "slug": "press-arbitration-commission-breach",
+      "title": "언론중재위원회 전자신청시스템 해킹으로 신분증 사본 등 유출",
+      "category": "침해사고",
+      "summary": "언론중재위원회가 운영체제 취약점을 악용한 해킹으로 전자신청시스템 개인정보 유출 우려",
+      "cves": []
+    },
+    {
+      "slug": "daol-investment-securities-breach",
+      "title": "다올투자증권 외부 해킹 시도 탐지로 홈페이지 서비스 일시 중단",
+      "category": "침해사고",
+      "summary": "다올투자증권이 해킹 시도를 탐지해 예방적 차원에서 홈페이지와 연동 서비스를 잠정 중단",
+      "cves": []
+    },
+    {
+      "slug": "nhn-cloud-gpu-driver-breach",
+      "title": "NHN클라우드 광주 리전 해킹으로 인프라 침해",
+      "category": "침해사고",
+      "summary": "NHN클라우드 광주 데이터센터 해킹 여파가 NHN페이코와 기아샵 등 고객사로 확산",
+      "cves": []
+    }
+  ],
+  "labels": [
+    {
+      "id": 783715,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 783955,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 785015,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 782723,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 782722,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 783225,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 783781,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 783779,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 783321,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 782630,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 782629,
+      "label": "security",
+      "event_slug": "daewoo-group-data-breach"
+    },
+    {
+      "id": 782628,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 782627,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 782677,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 783221,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 782626,
+      "label": "security",
+      "event_slug": "lg-cns-vdi-breach"
+    },
+    {
+      "id": 782676,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 782675,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 783320,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 783718,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 782674,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 782673,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 783316,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 783411,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 782672,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 782625,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 782624,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 782623,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 783311,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 782622,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 784592,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 783839,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 783942,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 784468,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 785010,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 783941,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 784467,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 784457,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 784456,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 785012,
+      "label": "security",
+      "event_slug": "doj-cyberattack"
+    },
+    {
+      "id": 784452,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 784451,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 783940,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 785003,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 785009,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 784448,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 783974,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 784447,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 784446,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 783939,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 784539,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 783938,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 784995,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 784445,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 784989,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 783937,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 783838,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 783837,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 784534,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 783936,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 783836,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 783886,
+      "label": "security",
+      "event_slug": "doj-cyberattack"
+    },
+    {
+      "id": 784660,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 785680,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 785059,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 785058,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 785834,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 785882,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 785673,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 785107,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 785879,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 785200,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 785106,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 785197,
+      "label": "security",
+      "event_slug": "press-arbitration-commission-breach"
+    },
+    {
+      "id": 785105,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 785829,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 785828,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 785057,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 785876,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 785056,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 786174,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 785055,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 786171,
+      "label": "security",
+      "event_slug": "daol-investment-securities-breach"
+    },
+    {
+      "id": 785054,
+      "label": "security",
+      "event_slug": "nhn-cloud-gpu-driver-breach"
+    },
+    {
+      "id": 786230,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 786168,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 785822,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 786228,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 785154,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 785155,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 785156,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 785157,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 785158,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 785159,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 785160,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 785161,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 785162,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 785163,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 785821,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 785670,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 785104,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 785901,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 785899,
+      "label": "pr",
+      "event_slug": null
+    }
+  ],
+  "security_events": [
+    {
+      "name": "제15회 정보보호&데이터 보안 컨퍼런스 (ISDP 2027)",
+      "start_date": "2027-02-26",
+      "end_date": null,
+      "place": "서울 삼성동 코엑스",
+      "organizer": "데일리시큐",
+      "url": null,
+      "major": true,
+      "note": "상반기 최대 정보보호 컨퍼런스",
+      "article_ids": [
+        785107
+      ]
+    },
+    {
+      "name": "제14회 대한민국 사이버위협·침해사고대응 인텔리전스 컨퍼런스 (K-CTI 2027)",
+      "start_date": "2027-04-28",
+      "end_date": null,
+      "place": "서울 삼성동 코엑스",
+      "organizer": "데일리시큐",
+      "url": null,
+      "major": true,
+      "note": "사이버위협 및 침해사고대응 인텔리전스 컨퍼런스",
+      "article_ids": [
+        785106
+      ]
+    },
+    {
+      "name": "2027 제로트러스트 & 사이버 회복력 컨퍼런스 (ZTR 2027)",
+      "start_date": "2027-06-15",
+      "end_date": null,
+      "place": "서울 한국과학기술회관",
+      "organizer": "데일리시큐",
+      "url": null,
+      "major": false,
+      "note": "제로트러스트 및 사이버 회복력 관련 보안 기술 소개",
+      "article_ids": [
+        785105
+      ]
+    }
+  ]
+}
