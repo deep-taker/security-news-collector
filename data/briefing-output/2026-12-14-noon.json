@@ -1,0 +1,386 @@
+{
+  "date": "2026-12-14",
+  "edition": "noon",
+  "briefing_path": "briefings/2026-12-14-noon.md",
+  "stats": {
+    "candidates": 68,
+    "security": 30,
+    "trend": 14,
+    "pr": 16,
+    "column": 1,
+    "not_security": 7,
+    "events": 4
+  },
+  "events": [
+    {
+      "slug": "artex-ai-pentest-abuse",
+      "title": "오픈소스 AI 모의해킹 툴 아르텍스 악용 확산",
+      "category": "AI보안",
+      "summary": "AI 기반 침투 테스트 프레임워크 아르텍스가 전 세계 2500대 서버에서 탐지되며 국내에서도 수백 대가 식별됨",
+      "cves": []
+    },
+    {
+      "slug": "larasweet-data-breach",
+      "title": "라라스윗 고객 정보 파일 오발송으로 개인정보 유출",
+      "category": "침해사고",
+      "summary": "고객 문의 응대 과정에서 개인정보 파일이 다른 고객에게 잘못 발송되어 공동현관 비밀번호 등이 노출됨",
+      "cves": []
+    },
+    {
+      "slug": "lg-cns-vdi-breach",
+      "title": "LG CNS 운영 일부 계열사 클라우드PC에서 사이버 침해 의심 정황 포착",
+      "category": "침해사고",
+      "summary": "사이버 침해 사고를 조사하는 과정에서 임직원 이름과 사번, 가상PC 식별 정보의 유출 가능성이 확인됨",
+      "cves": []
+    },
+    {
+      "slug": "ms-azure-storage-outage",
+      "title": "마이크로소프트 애저 글로벌 스토리지 장애로 국내 리전 영향",
+      "category": "기타",
+      "summary": "마이크로소프트 클라우드 애저의 스토리지 인프라 장애로 국내 서울·부산 리전의 주요 서비스가 영향권에 진입함",
+      "cves": []
+    }
+  ],
+  "labels": [
+    {
+      "id": 781300,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 780167,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 780166,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 779077,
+      "label": "security",
+      "event_slug": "artex-ai-pentest-abuse"
+    },
+    {
+      "id": 780162,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 780827,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 781425,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 780821,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 780820,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 780817,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 780816,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 780321,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 780898,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 781527,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 781424,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 780808,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 781423,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 782037,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 781477,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 781476,
+      "label": "security",
+      "event_slug": "larasweet-data-breach"
+    },
+    {
+      "id": 782532,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 782537,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 782536,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 781526,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 782030,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 782534,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 781525,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 782029,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 782226,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 782225,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 782224,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 782221,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 781524,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 782023,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 782524,
+      "label": "security",
+      "event_slug": "lg-cns-vdi-breach"
+    },
+    {
+      "id": 782020,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 782018,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 782573,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 781523,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 781522,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 781475,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 781422,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 782158,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 782570,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 781474,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 782568,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 781521,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 781473,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 781520,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 782154,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 782153,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 781472,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 781421,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 781471,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 781420,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 781519,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 781419,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 781418,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 781470,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 781518,
+      "label": "security",
+      "event_slug": "ms-azure-storage-outage"
+    },
+    {
+      "id": 781469,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 782562,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 782013,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 782012,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 782011,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 782009,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 782233,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 781468,
+      "label": "pr",
+      "event_slug": null
+    }
+  ]
+}
