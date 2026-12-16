@@ -1,0 +1,332 @@
+{
+  "date": "2026-12-16",
+  "edition": "noon",
+  "briefing_path": "briefings/2026-12-16-noon.md",
+  "stats": {
+    "candidates": 55,
+    "security": 18,
+    "trend": 20,
+    "pr": 7,
+    "column": 2,
+    "not_security": 8,
+    "events": 5
+  },
+  "events": [
+    {
+      "slug": "cj-logistics-one-chatbot-breach",
+      "title": "CJ대한통운 챗봇 서비스 오네 개인정보 유출 확인",
+      "category": "침해사고",
+      "summary": "CJ대한통운 챗봇 서비스 오네의 서버 로그 분석 과정에서 이름과 주소 등 개인정보 유출 확인",
+      "cves": []
+    },
+    {
+      "slug": "trend-micro-iis-breach",
+      "title": "트렌드마이크로 일본 서버 해킹으로 파트너 포털 정보 유출",
+      "category": "침해사고",
+      "summary": "트렌드마이크로의 일본 IIS 웹서버가 취약점 공격을 받아 협력사 파트너 포털 로그인 정보 유출",
+      "cves": []
+    },
+    {
+      "slug": "microsoft-iis-nemesis-vuln",
+      "title": "마이크로소프트 웹서버 IIS 취약점 악용 대규모 해킹 발생",
+      "category": "취약점",
+      "summary": "MS 웹서버 소프트웨어 취약점을 악용한 해킹으로 미국 주요 연방기관과 글로벌 기업들이 피해를 입음",
+      "cves": [
+        "CVE-2026-142748",
+        "CVE-2026-XXXXXX",
+        "CVE-2026-105519"
+      ]
+    },
+    {
+      "slug": "incheon-airport-security-erp-breach",
+      "title": "인천국제공항보안 ERP 시스템 랜섬웨어 감염으로 개인정보 유출 우려",
+      "category": "침해사고",
+      "summary": "위탁 운영 중인 인천국제공항보안의 ERP 서버가 랜섬웨어에 감염되어 개인정보 유출 가능성 제기",
+      "cves": []
+    },
+    {
+      "slug": "saltware-fitcloud-breach",
+      "title": "솔트웨어 핏클라우드 해킹으로 고객사 AWS 계정 접근 및 정보 유출",
+      "category": "침해사고",
+      "summary": "솔트웨어 핏클라우드가 해킹을 당해 일부 고객사 AWS 계정에 비인가 접근이 발생하고 담당자 정보 유출",
+      "cves": []
+    }
+  ],
+  "labels": [
+    {
+      "id": 809822,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 809218,
+      "label": "security",
+      "event_slug": "cj-logistics-one-chatbot-breach"
+    },
+    {
+      "id": 809217,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 810004,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 810005,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 810006,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 809742,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 810003,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 810501,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 809956,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 810499,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 809903,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 809955,
+      "label": "security",
+      "event_slug": "saltware-fitcloud-breach"
+    },
+    {
+      "id": 809954,
+      "label": "security",
+      "event_slug": "cj-logistics-one-chatbot-breach"
+    },
+    {
+      "id": 811074,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 811008,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 809953,
+      "label": "security",
+      "event_slug": "trend-micro-iis-breach"
+    },
+    {
+      "id": 810493,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 810491,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 809952,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 810737,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 810002,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 811073,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 809902,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 810598,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 810728,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 812315,
+      "label": "security",
+      "event_slug": "trend-micro-iis-breach"
+    },
+    {
+      "id": 811130,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 812235,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 811749,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 811129,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 811747,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 811128,
+      "label": "security",
+      "event_slug": "trend-micro-iis-breach"
+    },
+    {
+      "id": 811742,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 811732,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 811727,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 811175,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 811719,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 812196,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 811713,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 812255,
+      "label": "security",
+      "event_slug": "microsoft-iis-nemesis-vuln"
+    },
+    {
+      "id": 812314,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 811709,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 812313,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 812195,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 811707,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 811703,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 811701,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 811842,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 812199,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 811127,
+      "label": "security",
+      "event_slug": "incheon-airport-security-erp-breach"
+    },
+    {
+      "id": 811228,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 811126,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 812189,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 811125,
+      "label": "column",
+      "event_slug": null
+    }
+  ]
+}
