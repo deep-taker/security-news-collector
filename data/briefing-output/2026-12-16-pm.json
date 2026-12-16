@@ -1,0 +1,492 @@
+{
+  "date": "2026-12-16",
+  "edition": "pm",
+  "briefing_path": "briefings/2026-12-16-pm.md",
+  "stats": {
+    "candidates": 86,
+    "security": 49,
+    "trend": 11,
+    "pr": 21,
+    "column": 0,
+    "not_security": 5,
+    "events": 6
+  },
+  "events": [
+    {
+      "slug": "smilegate-data-breach",
+      "title": "스마일게이트 외부 비인가 접근으로 입점사 및 회원 개인정보 유출",
+      "category": "침해사고",
+      "summary": "스마일게이트 내부 시스템에 외부 비인가 접근이 발생해 스토브 입점사와 회원 등 개인정보 6953건이 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "oracle-db-preauth-rce-vuln",
+      "title": "오라클 데이터베이스 24년 만에 인증 없는 원격코드실행 제로데이 취약점 발견",
+      "category": "취약점",
+      "summary": "티오리 AI 보안 플랫폼 연구팀이 오라클 DB에서 24년간 잠복해 온 9.8점 치약점 오라클24셸을 발견함",
+      "cves": [
+        "CVE-2026-127507"
+      ]
+    },
+    {
+      "slug": "financial-supervisory-service-digital-finance-security-office",
+      "title": "금융감독원, 금융권 해킹 대응 위한 전담 조직 디지털금융보안국 신설",
+      "category": "정책·제도",
+      "summary": "금감원이 AI 악용 해킹과 정보유출 사고 대응을 위해 조직개편을 단행하고 디지털금융보안국을 신설함",
+      "cves": []
+    },
+    {
+      "slug": "nice-information-service-breach",
+      "title": "나이스정보통신 외부 비정상 접근으로 가맹점 및 임직원 개인정보 유출",
+      "category": "침해사고",
+      "summary": "나이스정보통신 시스템에서 비정상 접근이 발생해 7개 지자체 지역화폐 카드정보 유출이 의심됨",
+      "cves": []
+    },
+    {
+      "slug": "financial-security-institute-sme-finance-support",
+      "title": "금융보안원, 보안 취약한 중소금융사 380곳 대상 24시간 보안관제 지원",
+      "category": "정책·제도",
+      "summary": "금융보안원이 보안 인력과 예산이 부족한 중소금융사 380곳을 대상으로 24시간 관제와 취약점 점검을 지원함",
+      "cves": []
+    },
+    {
+      "slug": "kaspersky-preinstalled-android-malware",
+      "title": "제조 및 유통 과정에서 악성코드 사전 설치된 안드로이드 기기 급증",
+      "category": "악성코드·랜섬웨어",
+      "summary": "카스퍼스키는 출고 단계에서 펌웨어에 악성코드가 사전 설치된 안드로이드 기기 탐지 건수가 2배 이상 늘었다고 밝힘",
+      "cves": []
+    }
+  ],
+  "labels": [
+    {
+      "id": 814697,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 813422,
+      "label": "security",
+      "event_slug": "financial-security-institute-sme-finance-support"
+    },
+    {
+      "id": 812943,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 812348,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 812940,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 812937,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 813025,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 813547,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 813588,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 812407,
+      "label": "security",
+      "event_slug": "nice-information-service-breach"
+    },
+    {
+      "id": 812406,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 812405,
+      "label": "security",
+      "event_slug": "financial-security-institute-sme-finance-support"
+    },
+    {
+      "id": 812404,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 812403,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 812402,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 812401,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 813587,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 812400,
+      "label": "security",
+      "event_slug": "kaspersky-preinstalled-android-malware"
+    },
+    {
+      "id": 812913,
+      "label": "security",
+      "event_slug": "financial-security-institute-sme-finance-support"
+    },
+    {
+      "id": 812399,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 812398,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 812911,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 813634,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 814401,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 813686,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 814245,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 814244,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 814243,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 814231,
+      "label": "security",
+      "event_slug": "oracle-db-preauth-rce-vuln"
+    },
+    {
+      "id": 814708,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 814225,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 814717,
+      "label": "security",
+      "event_slug": "smilegate-data-breach"
+    },
+    {
+      "id": 813685,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 813586,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 813585,
+      "label": "security",
+      "event_slug": "financial-security-institute-sme-finance-support"
+    },
+    {
+      "id": 814442,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 814223,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 814768,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 813684,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 813683,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 814355,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 813584,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 814701,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 813633,
+      "label": "security",
+      "event_slug": "smilegate-data-breach"
+    },
+    {
+      "id": 814435,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 814764,
+      "label": "security",
+      "event_slug": "oracle-db-preauth-rce-vuln"
+    },
+    {
+      "id": 814205,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 813632,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 813682,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 814763,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 813583,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 814434,
+      "label": "security",
+      "event_slug": "financial-supervisory-service-digital-finance-security-office"
+    },
+    {
+      "id": 814762,
+      "label": "security",
+      "event_slug": "financial-supervisory-service-digital-finance-security-office"
+    },
+    {
+      "id": 815995,
+      "label": "security",
+      "event_slug": "oracle-db-preauth-rce-vuln"
+    },
+    {
+      "id": 814182,
+      "label": "security",
+      "event_slug": "smilegate-data-breach"
+    },
+    {
+      "id": 813582,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 814828,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 815991,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 815479,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 815682,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 814827,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 814873,
+      "label": "security",
+      "event_slug": "oracle-db-preauth-rce-vuln"
+    },
+    {
+      "id": 816030,
+      "label": "security",
+      "event_slug": "smilegate-data-breach"
+    },
+    {
+      "id": 814872,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 814826,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 815987,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 814825,
+      "label": "security",
+      "event_slug": "smilegate-data-breach"
+    },
+    {
+      "id": 815675,
+      "label": "security",
+      "event_slug": "smilegate-data-breach"
+    },
+    {
+      "id": 814969,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 814968,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 814824,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 814924,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 815455,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 815662,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 815656,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 814963,
+      "label": "security",
+      "event_slug": "smilegate-data-breach"
+    },
+    {
+      "id": 814962,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 815979,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 814923,
+      "label": "security",
+      "event_slug": "kaspersky-preinstalled-android-malware"
+    },
+    {
+      "id": 815960,
+      "label": "security",
+      "event_slug": "smilegate-data-breach"
+    },
+    {
+      "id": 814823,
+      "label": "security",
+      "event_slug": "kaspersky-preinstalled-android-malware"
+    },
+    {
+      "id": 814822,
+      "label": "security",
+      "event_slug": "oracle-db-preauth-rce-vuln"
+    },
+    {
+      "id": 814922,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 815697,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 815691,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 815556,
+      "label": "security",
+      "event_slug": null
+    }
+  ]
+}
