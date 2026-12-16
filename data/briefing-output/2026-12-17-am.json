@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-17",
+  "edition": "am",
+  "briefing_path": "briefings/2026-12-17-am.md",
+  "stats": {
+    "candidates": 15,
+    "security": 8,
+    "trend": 0,
+    "pr": 4,
+    "column": 0,
+    "not_security": 3,
+    "events": 8
+  },
+  "events": [
+    {
+      "slug": "metlife-group-insurance-breach",
+      "title": "메트라이프 미국 단체보험 포털 데이터 노출 발생",
+      "category": "침해사고",
+      "summary": "글로벌 보험사 메트라이프의 미국 단체보험 포털에서 데이터 노출 보안 사고 발생",
+      "cves": []
+    },
+    {
+      "slug": "doj-cyberattack",
+      "title": "본그룹 랜섬웨어 공격으로 주문 및 결제 시스템 장애 발생",
+      "category": "악성코드·랜섬웨어",
+      "summary": "본아이에프가 랜섬웨어 공격을 받아 고객과 임직원의 개인정보 유출 우려가 제기됨",
+      "cves": []
+    },
+    {
+      "slug": "ms-365-hostile-harbor-phishing",
+      "title": "마이크로소프트 365 노린 신종 피싱 도구 호스타일 하버 발견",
+      "category": "악성코드·랜섬웨어",
+      "summary": "비밀번호를 변경해도 재접속이 가능한 마이크로소프트 365 이용자 대상 피싱 도구 확인",
+      "cves": []
+    },
+    {
+      "slug": "logistics-company-data-sale-darkweb",
+      "title": "다크웹에 국내 대형 물류기업 배송정보 판매 게시물 등장",
+      "category": "침해사고",
+      "summary": "해외 해킹 포럼에 국내 대형 물류기업의 배송 데이터 1천만 건을 판매한다는 글이 게시됨",
+      "cves": []
+    },
+    {
+      "slug": "smilegate-data-breach",
+      "title": "스마일게이트 외부 비인가 접근으로 입점사 및 회원 개인정보 유출",
+      "category": "침해사고",
+      "summary": "스마일게이트 내부 시스템에 외부 비인가 접근이 발생해 스토브 입점사와 회원 등 개인정보 유출",
+      "cves": []
+    },
+    {
+      "slug": "university-data-breach-pipc",
+      "title": "대학 개인정보 유출 사고 잇따라 개인정보위 보호 체계 강화",
+      "category": "개인정보",
+      "summary": "대학 내 학생 및 교직원 개인정보 유출 사고가 지속됨에 따라 개인정보위가 관계기관과 대책 마련",
+      "cves": []
+    },
+    {
+      "slug": "oracle-db-preauth-rce-vuln",
+      "title": "오라클 데이터베이스 24년 만에 인증 없는 원격코드실행 제로데이 취약점 발견",
+      "category": "취약점",
+      "summary": "국내 보안기업 티오리가 오라클 DB에서 수십 년간 잠복해 온 고위험 취약점을 발견함",
+      "cves": [
+        "CVE-2026-127507"
+      ]
+    },
+    {
+      "slug": "uk-pm-ai-cyberattack-warning",
+      "title": "영국 총리, AI 활용 사이버 공격으로 인한 금융 인출 마비 경고",
+      "category": "AI보안",
+      "summary": "AI를 악용한 해킹 위협이 급증함에 따라 영국 총리가 대국민 금융 서비스 마비 사태 경고",
+      "cves": []
+    }
+  ],
+  "labels": [
+    {
+      "id": 816083,
+      "label": "security",
+      "event_slug": "metlife-group-insurance-breach"
+    },
+    {
+      "id": 817313,
+      "label": "security",
+      "event_slug": "doj-cyberattack"
+    },
+    {
+      "id": 816082,
+      "label": "security",
+      "event_slug": "ms-365-hostile-harbor-phishing"
+    },
+    {
+      "id": 816132,
+      "label": "security",
+      "event_slug": "logistics-company-data-sale-darkweb"
+    },
+    {
+      "id": 816182,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 816228,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 817309,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 816840,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 816899,
+      "label": "security",
+      "event_slug": "smilegate-data-breach"
+    },
+    {
+      "id": 816227,
+      "label": "security",
+      "event_slug": "university-data-breach-pipc"
+    },
+    {
+      "id": 816754,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 816217,
+      "label": "security",
+      "event_slug": "oracle-db-preauth-rce-vuln"
+    },
+    {
+      "id": 816970,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 816967,
+      "label": "security",
+      "event_slug": "uk-pm-ai-cyberattack-warning"
+    },
+    {
+      "id": 817462,
+      "label": "pr",
+      "event_slug": null
+    }
+  ]
+}
