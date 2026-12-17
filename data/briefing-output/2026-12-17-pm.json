@@ -1,0 +1,566 @@
+{
+  "date": "2026-12-17",
+  "edition": "pm",
+  "briefing_path": "briefings/2026-12-17-pm.md",
+  "stats": {
+    "candidates": 98,
+    "security": 55,
+    "trend": 5,
+    "pr": 19,
+    "column": 3,
+    "not_security": 16,
+    "events": 8
+  },
+  "events": [
+    {
+      "slug": "woori-bank-data-breach",
+      "title": "우리은행 제휴서비스 신청 시스템 해킹으로 개인정보 1만4000여건 유출",
+      "category": "침해사고",
+      "summary": "우리은행의 외부 제휴서비스 신청 시스템이 외부 해킹을 받아 임직원 및 신청인 개인정보 1만4175건이 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "sc-jeil-bank-data-breach",
+      "title": "SC제일은행 인터넷뱅킹 부가서비스 해킹으로 고객 정보 236명 유출",
+      "category": "침해사고",
+      "summary": "SC제일은행의 인터넷뱅킹 부가서비스에서 비정상 조회 시도가 발생해 고객 236명의 계좌번호 등 개인정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "tmoney-mobility-data-breach",
+      "title": "티머니모빌리티 PG 관리자 시스템 해킹으로 결제내역 8만6000여건 유출",
+      "category": "침해사고",
+      "summary": "티머니모빌리티의 전자지급결제대행 관리자 시스템이 외부 비인가 접근을 받아 결제내역과 가맹점 정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "getsmart-data-breach",
+      "title": "기업 교육 플랫폼 겟스마트, 외부 클라우드 접근 키 유출로 회원정보 탈취당해",
+      "category": "침해사고",
+      "summary": "기업 교육 플랫폼 겟스마트의 관리자 영역에 비정상 접근이 발생해 임직원 등 개인정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "qanda-data-breach",
+      "title": "AI 학습 플랫폼 콴다 해킹으로 회원 개인정보 및 AI 대화 내용 유출",
+      "category": "침해사고",
+      "summary": "AI 학습 플랫폼 콴다가 해킹 공격을 받아 회원 9490명의 개인정보와 AI 튜터 대화 내용 등이 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "cisco-seg-rce-vuln",
+      "title": "시스코 시큐어 이메일 게이트웨이 원격 코드 실행 취약점 악용",
+      "category": "취약점",
+      "summary": "시스코 방화벽의 가상사설망 기능에서 최고 위험도의 치명적 결함이 발견되어 실제 공격에 악용된 것으로 확인됨",
+      "cves": [
+        "CVE-2026-131524"
+      ]
+    },
+    {
+      "slug": "nice-information-service-breach",
+      "title": "나이스정보통신 외부 비정상 접근으로 가맹점 및 임직원 개인정보 유출",
+      "category": "침해사고",
+      "summary": "나이스정보통신 시스템에서 비정상 접근이 발생해 7개 지자체 지역화폐 카드정보 유출이 의심됨",
+      "cves": []
+    },
+    {
+      "slug": "australia-woolworths-breach",
+      "title": "호주 울워스 등 대형 기업 연쇄 해킹으로 정보 유출",
+      "category": "침해사고",
+      "summary": "호주 슈퍼마켓 울워스와 우정공사 등 대형 기업들이 잇따라 사이버 공격을 받아 수백만 명의 정보가 유출됨",
+      "cves": []
+    }
+  ],
+  "labels": [
+    {
+      "id": 829662,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 827425,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 828447,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 827328,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 827462,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 827377,
+      "label": "security",
+      "event_slug": "nice-information-service-breach"
+    },
+    {
+      "id": 828087,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 827327,
+      "label": "security",
+      "event_slug": "cisco-seg-rce-vuln"
+    },
+    {
+      "id": 827948,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 827943,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 827326,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 827938,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 827936,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 828152,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 827376,
+      "label": "security",
+      "event_slug": "nice-information-service-breach"
+    },
+    {
+      "id": 827325,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 827424,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 828041,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 827375,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 828040,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 827374,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 827324,
+      "label": "security",
+      "event_slug": "australia-woolworths-breach"
+    },
+    {
+      "id": 829675,
+      "label": "security",
+      "event_slug": "woori-bank-data-breach"
+    },
+    {
+      "id": 829732,
+      "label": "security",
+      "event_slug": "woori-bank-data-breach"
+    },
+    {
+      "id": 829674,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 828624,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 829367,
+      "label": "security",
+      "event_slug": "woori-bank-data-breach"
+    },
+    {
+      "id": 828623,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 829671,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 829730,
+      "label": "security",
+      "event_slug": "sc-jeil-bank-data-breach"
+    },
+    {
+      "id": 829672,
+      "label": "security",
+      "event_slug": "sc-jeil-bank-data-breach"
+    },
+    {
+      "id": 829248,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 829729,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 828622,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 829170,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 828566,
+      "label": "security",
+      "event_slug": "sc-jeil-bank-data-breach"
+    },
+    {
+      "id": 829728,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 828621,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 829168,
+      "label": "security",
+      "event_slug": "woori-bank-data-breach"
+    },
+    {
+      "id": 828620,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 829167,
+      "label": "security",
+      "event_slug": "sc-jeil-bank-data-breach"
+    },
+    {
+      "id": 828564,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 828565,
+      "label": "security",
+      "event_slug": "woori-bank-data-breach"
+    },
+    {
+      "id": 829778,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 828619,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 829308,
+      "label": "security",
+      "event_slug": "woori-bank-data-breach"
+    },
+    {
+      "id": 828618,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 829777,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 829658,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 829776,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 829307,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 828617,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 829161,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 829155,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 829154,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 828616,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 829653,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 828615,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 828614,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 828613,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 828612,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 829140,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 829345,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 828563,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 829775,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 829380,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 828562,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 829295,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 831027,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 830554,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 831024,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 830665,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 830528,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 830607,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 829813,
+      "label": "security",
+      "event_slug": "getsmart-data-breach"
+    },
+    {
+      "id": 830604,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 829911,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 831019,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 830655,
+      "label": "security",
+      "event_slug": "tmoney-mobility-data-breach"
+    },
+    {
+      "id": 830476,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 830477,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 830550,
+      "label": "security",
+      "event_slug": "tmoney-mobility-data-breach"
+    },
+    {
+      "id": 830465,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 830462,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 830689,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 830958,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 829910,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 829812,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 829909,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 830457,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 830446,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 830445,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 829811,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 829810,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 829809,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 830953,
+      "label": "security",
+      "event_slug": "woori-bank-data-breach"
+    },
+    {
+      "id": 830429,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 829859,
+      "label": "security",
+      "event_slug": "qanda-data-breach"
+    }
+  ]
+}
