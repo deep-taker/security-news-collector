@@ -1,0 +1,336 @@
+{
+  "date": "2026-12-17",
+  "edition": "noon",
+  "briefing_path": "briefings/2026-12-17-noon.md",
+  "stats": {
+    "candidates": 55,
+    "security": 15,
+    "trend": 26,
+    "pr": 8,
+    "column": 1,
+    "not_security": 5,
+    "events": 6
+  },
+  "events": [
+    {
+      "slug": "doj-cyberattack",
+      "title": "본그룹 랜섬웨어 공격으로 주문 및 결제 시스템 장애 발생",
+      "category": "침해사고",
+      "summary": "미국 법무부가 마이크로소프트 취약점을 악용한 사이버 공격을 받아 비상 통신망 등 구형 시스템 운영을 중단함",
+      "cves": []
+    },
+    {
+      "slug": "ai-cyberattack-finance-warning",
+      "title": "영국 총리 및 중앙은행, AI 활용 사이버 공격으로 인한 금융 인출 마비 위험 경고",
+      "category": "AI보안",
+      "summary": "AI를 악용한 해킹 위협이 급증함에 따라 영국 총리와 각국 중앙은행이 대국민 금융 서비스 마비 사태를 경고함",
+      "cves": []
+    },
+    {
+      "slug": "australia-ai-cyberattack-breach",
+      "title": "호주 대형 소매업체 울워스 등 AI 사이버 공격으로 수천만 명 정보 유출",
+      "category": "침해사고",
+      "summary": "호주가 AI를 앞세운 사이버 공격을 받아 울워스 등 주요 기업에서 대규모 개인정보가 유출되고 서비스가 마비됨",
+      "cves": []
+    },
+    {
+      "slug": "mfds-data-breach",
+      "title": "식품의약품안전처 공공데이터 오픈API 통해 개인정보 118건 유출",
+      "category": "침해사고",
+      "summary": "식약처가 행정처분 정보를 오픈API로 제공하는 과정에서 의료인 등의 개인정보와 기업 내부 정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "gwangan-enc-breach",
+      "title": "광안이앤씨 외부 해킹 공격으로 주민등록번호 및 계좌번호 등 개인정보 유출",
+      "category": "침해사고",
+      "summary": "전기·정보통신 공사업체 광안이앤씨가 해킹을 당해 임직원 및 고객의 민감한 개인정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "getsmart-data-breach",
+      "title": "기업 교육 플랫폼 겟스마트, 외부 클라우드 접근 키 유출로 회원정보 탈취당해",
+      "category": "침해사고",
+      "summary": "기업 교육 플랫폼 겟스마트가 외부 클라우드 관리 서비스의 보안 사고로 유출된 접근 키를 악용한 해킹을 당함",
+      "cves": []
+    }
+  ],
+  "labels": [
+    {
+      "id": 824748,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 824429,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 824330,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 824817,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 824742,
+      "label": "security",
+      "event_slug": "australia-ai-cyberattack-breach"
+    },
+    {
+      "id": 824740,
+      "label": "security",
+      "event_slug": "doj-cyberattack"
+    },
+    {
+      "id": 824209,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 826062,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 825445,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 826061,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 825443,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 824917,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 825634,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 824916,
+      "label": "security",
+      "event_slug": "getsmart-data-breach"
+    },
+    {
+      "id": 825938,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 825633,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 825434,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 825432,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 825429,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 825428,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 825427,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 825628,
+      "label": "security",
+      "event_slug": "australia-ai-cyberattack-breach"
+    },
+    {
+      "id": 825423,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 824915,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 826766,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 826150,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 826959,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 826958,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 827237,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 826956,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 826101,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 826149,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 826148,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 827244,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 827240,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 826197,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 827230,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 826736,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 827279,
+      "label": "security",
+      "event_slug": "mfds-data-breach"
+    },
+    {
+      "id": 826100,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 826147,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 826900,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 826099,
+      "label": "security",
+      "event_slug": "doj-cyberattack"
+    },
+    {
+      "id": 826728,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 826726,
+      "label": "trend",
+      "event_slug": null,
+      "line": "암호화폐 보험사들이 양자컴퓨팅 위협에 대응하기 위해 기업의 양자내성 암호 전환 계획을 심사 항목으로 반영하기 시작했다"
+    },
+    {
+      "id": 826196,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 826717,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 826711,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 826710,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 826708,
+      "label": "security",
+      "event_slug": "ai-cyberattack-finance-warning"
+    },
+    {
+      "id": 826098,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 826097,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 826146,
+      "label": "security",
+      "event_slug": "gwangan-enc-breach"
+    },
+    {
+      "id": 826096,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 827268,
+      "label": "trend",
+      "event_slug": null
+    }
+  ]
+}
