@@ -1,0 +1,468 @@
+{
+  "date": "2026-12-18",
+  "edition": "pm",
+  "briefing_path": "briefings/2026-12-18-pm.md",
+  "stats": {
+    "candidates": 83,
+    "security": 47,
+    "trend": 14,
+    "pr": 16,
+    "column": 2,
+    "not_security": 4,
+    "events": 5
+  },
+  "events": [
+    {
+      "slug": "government-cybersecurity-comprehensive-measures",
+      "title": "정부, AI 해킹 대응 및 과징금 강화 등 사이버보안 종합대책 발표",
+      "category": "정책·제도",
+      "summary": "정부가 AI 기반 방어체계를 구축하고 해킹 범죄 법정형 상향 및 증거 은닉 기업에 과징금을 부과함",
+      "cves": []
+    },
+    {
+      "slug": "mobirix-data-breach",
+      "title": "모바일 게임 개발사 모비릭스 외부 해킹으로 개인정보 유출",
+      "category": "침해사고",
+      "summary": "모비릭스가 외부 해킹 공격을 받아 임직원 및 게임 이용자의 개인정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "sangsangin-plus-savings-bank-breach",
+      "title": "상상인플러스저축은행 해킹으로 통장 비밀번호 등 개인정보 추가 유출",
+      "category": "침해사고",
+      "summary": "상상인플러스저축은행에서 발생한 해킹 사고 조사 결과 계좌번호와 4자리 통장 비밀번호까지 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "psk-holding-qilin-ransomware",
+      "title": "랜섬웨어 조직 킬린, 국내 반도체 장비기업 피에스케이홀딩스 해킹 주장",
+      "category": "악성코드·랜섬웨어",
+      "summary": "랜섬웨어 조직 킬린이 국내 반도체 장비기업 피에스케이홀딩스를 해킹했다고 주장하며 데이터 공개를 예고함",
+      "cves": []
+    },
+    {
+      "slug": "tmoney-mobility-data-breach",
+      "title": "티머니모빌리티 PG 관리자 시스템 해킹으로 결제내역 8만6000여건 유출",
+      "category": "침해사고",
+      "summary": "티머니모빌리티의 내부 PG 관리자웹이 해킹되어 결제내역과 가맹점·임직원 정보가 유출됨",
+      "cves": []
+    }
+  ],
+  "labels": [
+    {
+      "id": 845852,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 844571,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 844573,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 842628,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 842227,
+      "label": "security",
+      "event_slug": "government-cybersecurity-comprehensive-measures"
+    },
+    {
+      "id": 842578,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 842262,
+      "label": "security",
+      "event_slug": "mobirix-data-breach"
+    },
+    {
+      "id": 842577,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 842627,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 842576,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 842626,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 842625,
+      "label": "security",
+      "event_slug": "government-cybersecurity-comprehensive-measures"
+    },
+    {
+      "id": 842575,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 842574,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 842573,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 843291,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 842226,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 842572,
+      "label": "security",
+      "event_slug": "sangsangin-plus-savings-bank-breach"
+    },
+    {
+      "id": 843289,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 842624,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 843401,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 842623,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 842571,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 842622,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 843123,
+      "label": "security",
+      "event_slug": "government-cybersecurity-comprehensive-measures"
+    },
+    {
+      "id": 842621,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 843119,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 842290,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 844623,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 843506,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 844622,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 843505,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 844261,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 844577,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 844260,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 843457,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 844067,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 843456,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 844206,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 844562,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 845869,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 844058,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 843504,
+      "label": "security",
+      "event_slug": "sangsangin-plus-savings-bank-breach"
+    },
+    {
+      "id": 844619,
+      "label": "security",
+      "event_slug": "sangsangin-plus-savings-bank-breach"
+    },
+    {
+      "id": 844618,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 844617,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 844203,
+      "label": "security",
+      "event_slug": "government-cybersecurity-comprehensive-measures"
+    },
+    {
+      "id": 844665,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 843503,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 844047,
+      "label": "security",
+      "event_slug": "sangsangin-plus-savings-bank-breach"
+    },
+    {
+      "id": 843455,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 843454,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 844553,
+      "label": "security",
+      "event_slug": "sangsangin-plus-savings-bank-breach"
+    },
+    {
+      "id": 844149,
+      "label": "security",
+      "event_slug": "government-cybersecurity-comprehensive-measures"
+    },
+    {
+      "id": 843502,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 843453,
+      "label": "security",
+      "event_slug": "tmoney-mobility-data-breach"
+    },
+    {
+      "id": 843452,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 843451,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 843501,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 843551,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 845872,
+      "label": "security",
+      "event_slug": "government-cybersecurity-comprehensive-measures"
+    },
+    {
+      "id": 845312,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 845502,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 844676,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 845795,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 845498,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 845394,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 845297,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 845794,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 845497,
+      "label": "security",
+      "event_slug": "sangsangin-plus-savings-bank-breach"
+    },
+    {
+      "id": 844775,
+      "label": "security",
+      "event_slug": "sangsangin-plus-savings-bank-breach"
+    },
+    {
+      "id": 844726,
+      "label": "security",
+      "event_slug": "psk-holding-qilin-ransomware"
+    },
+    {
+      "id": 845791,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 845493,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 845492,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 844675,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 845444,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 845491,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 845489,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 845439,
+      "label": "security",
+      "event_slug": "sangsangin-plus-savings-bank-breach"
+    },
+    {
+      "id": 845851,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 845517,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 844725,
+      "label": "security",
+      "event_slug": null
+    }
+  ]
+}
