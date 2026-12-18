@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-19",
+  "edition": "am",
+  "briefing_path": "briefings/2026-12-19-am.md",
+  "stats": {
+    "candidates": 18,
+    "security": 7,
+    "trend": 3,
+    "pr": 6,
+    "column": 1,
+    "not_security": 1,
+    "events": 5
+  },
+  "events": [
+    {
+      "slug": "booking-com-data-leak",
+      "title": "부킹닷컴, 외부 업체 보안 침해로 이용자 신분증 정보 노출",
+      "category": "침해사고",
+      "summary": "숙박 예약 서비스 부킹닷컴이 신원 확인을 위탁한 외부 업체의 보안 침해로 이용자의 신분증 정보가 노출됨",
+      "cves": []
+    },
+    {
+      "slug": "gov-ai-lab-hack",
+      "title": "행정안전부 AI 정부 실험실 해킹으로 공공 개발과제 유출",
+      "category": "침해사고",
+      "summary": "행안부가 시범 운영 중인 AI 정부 실험실의 공공 깃랩 저장소가 해킹을 당해 개발과제 69개가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "kyunghee-univ-data-breach",
+      "title": "경희대학교 포털 및 인포21 시스템 비정상 접근으로 개인정보 유출",
+      "category": "침해사고",
+      "summary": "경희대 포털과 인포21 시스템에 외부인이 비정상적으로 접근해 주민등록번호를 포함한 개인정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "dongsung-pharm-breach",
+      "title": "동성제약 랜섬웨어 감염 조사 중 8개월 전 개인정보 유출 확인",
+      "category": "침해사고",
+      "summary": "동성제약이 사내 파일서버 랜섬웨어 감염 조사를 진행하던 중 과거 외부 접속으로 인한 개인정보 유출을 추가로 파악함",
+      "cves": []
+    },
+    {
+      "slug": "savings-bank-fed-ad-system-breach",
+      "title": "저축은행중앙회 광고심의시스템 해킹으로 임직원 개인정보 유출",
+      "category": "침해사고",
+      "summary": "저축은행중앙회의 광고심의시스템이 해킹 공격을 받아 회원사 저축은행 임직원들의 개인정보가 유출됨",
+      "cves": []
+    }
+  ],
+  "labels": [
+    {
+      "id": 847088,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 845914,
+      "label": "security",
+      "event_slug": "booking-com-data-leak"
+    },
+    {
+      "id": 846015,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 845913,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 846014,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 846741,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 845912,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 847094,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 846013,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 846012,
+      "label": "security",
+      "event_slug": "gov-ai-lab-hack"
+    },
+    {
+      "id": 847969,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 847917,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 847967,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 847966,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 847203,
+      "label": "security",
+      "event_slug": "kyunghee-univ-data-breach"
+    },
+    {
+      "id": 848980,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 849633,
+      "label": "security",
+      "event_slug": "dongsung-pharm-breach"
+    },
+    {
+      "id": 852129,
+      "label": "security",
+      "event_slug": "savings-bank-fed-ad-system-breach"
+    }
+  ]
+}
