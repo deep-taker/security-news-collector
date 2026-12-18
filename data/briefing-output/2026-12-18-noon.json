@@ -1,0 +1,406 @@
+{
+  "date": "2026-12-18",
+  "edition": "noon",
+  "briefing_path": "briefings/2026-12-18-noon.md",
+  "stats": {
+    "candidates": 64,
+    "security": 26,
+    "trend": 15,
+    "pr": 13,
+    "column": 0,
+    "not_security": 10,
+    "events": 7
+  },
+  "events": [
+    {
+      "slug": "financial-supervisory-service-digital-finance-security-office",
+      "title": "금융감독원, 금융권 해킹 대응 위한 전담 조직 디지털금융보안국 신설",
+      "category": "정책·제도",
+      "summary": "금융위원회가 잇따른 은행권 해킹 사고와 관련해 5대 금융지주와 은행을 소집해 보안 대책을 점검함",
+      "cves": []
+    },
+    {
+      "slug": "barracuda-esg-rce-vuln",
+      "title": "바라쿠다 이메일 보안 장비 취약점 실제 악용",
+      "category": "취약점",
+      "summary": "바라쿠다 이메일 보안 장비에서 관리자 권한 획득이 가능한 취약점이 발견되어 실제 악용됨",
+      "cves": [
+        "CVE-2026-15"
+      ]
+    },
+    {
+      "slug": "php-mod-php-rce-vuln",
+      "title": "PHP 아파치 연동 모듈 치명적 취약점 수정",
+      "category": "취약점",
+      "summary": "PHP 프로젝트가 아파치 연동 모듈에서 웹서버 권한으로 코드 실행이 가능한 치명적 취약점 2건을 수정함",
+      "cves": [
+        "CVE-2026-151113"
+      ]
+    },
+    {
+      "slug": "government-cybersecurity-comprehensive-measures",
+      "title": "정부, AI 해킹 대응 및 과징금 강화 등 사이버보안 종합대책 발표",
+      "category": "정책·제도",
+      "summary": "정부가 AI 기반 방어체계를 구축하고 해킹 범죄 법정형 상향 및 증거 은닉 기업에 과징금을 부과함",
+      "cves": []
+    },
+    {
+      "slug": "kt-cloud-internal-system-breach",
+      "title": "KT클라우드 내부 시스템 권한 없는 이용자 정보 조회 정황 포착",
+      "category": "침해사고",
+      "summary": "KT클라우드 운영 내부 시스템에서 접근 권한이 없는 이용자가 내부 정보를 조회한 정황이 포착됨",
+      "cves": []
+    },
+    {
+      "slug": "mobirix-data-breach",
+      "title": "모바일 게임 개발사 모비릭스 외부 해킹으로 개인정보 유출",
+      "category": "침해사고",
+      "summary": "모비릭스가 외부 해킹 공격을 받아 임직원 및 게임 이용자의 개인정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "likey-mixpanel-data-breach",
+      "title": "콘텐츠 플랫폼 라이키 위탁 서비스 해킹으로 이용자 개인정보 유출",
+      "category": "침해사고",
+      "summary": "콘텐츠 플랫폼 라이키가 데이터 분석 위탁 서비스의 해킹 여파로 이용자 개인정보가 유출됨",
+      "cves": []
+    }
+  ],
+  "labels": [
+    {
+      "id": 839759,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 839161,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 839160,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 839756,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 839158,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 839751,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 839749,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 839157,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 839744,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 839745,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 840411,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 840408,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 840397,
+      "label": "security",
+      "event_slug": "financial-supervisory-service-digital-finance-security-office"
+    },
+    {
+      "id": 839855,
+      "label": "security",
+      "event_slug": "mobirix-data-breach"
+    },
+    {
+      "id": 839854,
+      "label": "security",
+      "event_slug": "likey-mixpanel-data-breach"
+    },
+    {
+      "id": 840945,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 840390,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 840386,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 842144,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 840382,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 841011,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 839853,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 841656,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 841655,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 842157,
+      "label": "security",
+      "event_slug": "government-cybersecurity-comprehensive-measures"
+    },
+    {
+      "id": 841110,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 842147,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 841837,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 842187,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 842136,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 841651,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 841640,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 841637,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 842134,
+      "label": "security",
+      "event_slug": "financial-supervisory-service-digital-finance-security-office"
+    },
+    {
+      "id": 842133,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 842124,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 842183,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 842182,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 842180,
+      "label": "security",
+      "event_slug": "government-cybersecurity-comprehensive-measures"
+    },
+    {
+      "id": 841621,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 842179,
+      "label": "security",
+      "event_slug": "financial-supervisory-service-digital-finance-security-office"
+    },
+    {
+      "id": 841619,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 841109,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 841757,
+      "label": "security",
+      "event_slug": "financial-supervisory-service-digital-finance-security-office"
+    },
+    {
+      "id": 841814,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 841108,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 841810,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 842108,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 842109,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 842216,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 842170,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 841805,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 841804,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 841010,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 841009,
+      "label": "security",
+      "event_slug": "government-cybersecurity-comprehensive-measures"
+    },
+    {
+      "id": 841801,
+      "label": "security",
+      "event_slug": "government-cybersecurity-comprehensive-measures"
+    },
+    {
+      "id": 842168,
+      "label": "security",
+      "event_slug": "kt-cloud-internal-system-breach"
+    },
+    {
+      "id": 841596,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 841595,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 841754,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 841594,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 841059,
+      "label": "security",
+      "event_slug": "barracuda-esg-rce-vuln"
+    },
+    {
+      "id": 841058,
+      "label": "security",
+      "event_slug": "php-mod-php-rce-vuln"
+    },
+    {
+      "id": 841008,
+      "label": "security",
+      "event_slug": null
+    }
+  ],
+  "security_events": [
+    {
+      "name": "2026 정보보호 인재양성 교육사업 성과공유회",
+      "start_date": "2026-12-18",
+      "end_date": null,
+      "place": "소피텔 앰배서더 서울",
+      "organizer": "과학기술정보통신부·한국인터넷진흥원·한국정보보호산업협회",
+      "url": null,
+      "major": true,
+      "note": "정보보호 교육 수료생과 산업계 전문가 등 150여명 참석",
+      "article_ids": [
+        841108
+      ]
+    }
+  ]
+}
