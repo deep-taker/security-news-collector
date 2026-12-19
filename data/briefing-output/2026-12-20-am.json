@@ -1,0 +1,305 @@
+{
+  "date": "2026-12-20",
+  "edition": "am",
+  "briefing_path": "briefings/2026-12-20-am.md",
+  "stats": {
+    "candidates": 49,
+    "security": 29,
+    "trend": 9,
+    "pr": 4,
+    "column": 2,
+    "not_security": 5,
+    "events": 6
+  },
+  "events": [
+    {
+      "slug": "hancom-with-data-breach",
+      "title": "한컴위드 홈페이지 및 백업 서버 해킹으로 개인정보 유출",
+      "category": "침해사고",
+      "summary": "한컴위드가 외부 해킹으로 이메일 백업 서버와 홈페이지에서 개인정보 2만 6000여 건이 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "kwater-data-breach",
+      "title": "한국수자원공사 전산시스템 해킹으로 임직원 및 고객 정보 유출",
+      "category": "침해사고",
+      "summary": "한국수자원공사의 전자조달과 인사 등 전산시스템 해킹으로 1만 5000여 명의 개인정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "teps-data-breach",
+      "title": "서울대 텝스 홈페이지 해킹으로 회원 개인정보 유출",
+      "category": "침해사고",
+      "summary": "서울대 텝스(TEPS) 관리위원회의 홈페이지가 해킹 공격을 받아 회원 개인정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "nh-mall-data-breach",
+      "title": "농협몰 외부 해킹으로 결제정보 포함한 고객 개인정보 유출",
+      "category": "침해사고",
+      "summary": "농협몰이 외부 해킹을 당해 고객 기본정보와 신용카드 번호, 계좌번호 등이 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "hd-hyundai-heavy-cmmc-cert",
+      "title": "HD현대중공업, 국내 조선업계 최초 미 방산 사이버 보안인증 획득",
+      "category": "국방·방산",
+      "summary": "HD현대중공업이 미 전쟁부로부터 방산 공급망 정보보호 역량을 평가하는 CMMC 레벨2 제3자 인증을 획득함",
+      "cves": []
+    },
+    {
+      "slug": "savings-bank-fed-ad-system-breach",
+      "title": "저축은행중앙회 광고심의시스템 해킹으로 임직원 개인정보 유출",
+      "category": "침해사고",
+      "summary": "저축은행중앙회의 광고심의시스템이 해킹 공격을 받아 회원사 저축은행 임직원들의 개인정보가 유출됨",
+      "cves": []
+    }
+  ],
+  "labels": [
+    {
+      "id": 855616,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 854421,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 854414,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 854413,
+      "label": "security",
+      "event_slug": "hd-hyundai-heavy-cmmc-cert"
+    },
+    {
+      "id": 854409,
+      "label": "security",
+      "event_slug": "savings-bank-fed-ad-system-breach"
+    },
+    {
+      "id": 855619,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 854408,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 854460,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 856892,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 856428,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 858160,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 856426,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 858159,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 855790,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 855789,
+      "label": "security",
+      "event_slug": "hancom-with-data-breach"
+    },
+    {
+      "id": 857604,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 857049,
+      "label": "security",
+      "event_slug": "teps-data-breach"
+    },
+    {
+      "id": 860455,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 857489,
+      "label": "security",
+      "event_slug": "kwater-data-breach"
+    },
+    {
+      "id": 857000,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 856999,
+      "label": "security",
+      "event_slug": "nh-mall-data-breach"
+    },
+    {
+      "id": 858207,
+      "label": "security",
+      "event_slug": "teps-data-breach"
+    },
+    {
+      "id": 858158,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 858157,
+      "label": "security",
+      "event_slug": "teps-data-breach"
+    },
+    {
+      "id": 858976,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 860157,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 860574,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 860155,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 859417,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 859416,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 860153,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 861305,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 860706,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 861153,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 860573,
+      "label": "security",
+      "event_slug": "hancom-with-data-breach"
+    },
+    {
+      "id": 861152,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 860623,
+      "label": "security",
+      "event_slug": "kwater-data-breach"
+    },
+    {
+      "id": 861255,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 861825,
+      "label": "security",
+      "event_slug": "kwater-data-breach"
+    },
+    {
+      "id": 862424,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 862421,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 862318,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 863032,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 863031,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 863030,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 863029,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 863028,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 863027,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 863026,
+      "label": "security",
+      "event_slug": null
+    }
+  ]
+}
