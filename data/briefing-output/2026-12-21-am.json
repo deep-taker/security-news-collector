@@ -1,0 +1,290 @@
+{
+  "date": "2026-12-21",
+  "edition": "am",
+  "briefing_path": "briefings/2026-12-21-am.md",
+  "stats": {
+    "candidates": 46,
+    "security": 28,
+    "trend": 9,
+    "pr": 1,
+    "column": 1,
+    "not_security": 7,
+    "events": 6
+  },
+  "events": [
+    {
+      "slug": "kwater-data-breach",
+      "title": "한국수자원공사 전산시스템 해킹으로 임직원 및 고객 정보 유출",
+      "category": "침해사고",
+      "summary": "한국수자원공사와 한국수력원자력 등 공기업 전산시스템이 해킹을 당해 임직원 및 고객 개인정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "woongjin-thinkbig-data-breach",
+      "title": "웅진씽크빅 추가 해킹 확인으로 주민번호 및 계좌정보 유출 범위 확대",
+      "category": "침해사고",
+      "summary": "웅진씽크빅의 해킹 피해 조사가 확대되면서 10개 추가 시스템에서 암호화된 주민번호와 계좌정보 등이 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "junohair-data-breach",
+      "title": "준오헤어 외부 불법 접근으로 고객 개인정보 및 주문 내역 유출",
+      "category": "침해사고",
+      "summary": "미용실 프랜차이즈 준오헤어가 외부 불법 접근을 받아 고객 이름, 연락처와 상품 주문 및 배송지 정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "hancom-with-data-breach",
+      "title": "한컴위드 홈페이지 및 백업 서버 해킹으로 개인정보 유출",
+      "category": "침해사고",
+      "summary": "한컴위드가 외부 해킹으로 이메일 백업 서버와 홈페이지에서 개인정보 2만 6000여 건이 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "nh-mall-data-breach",
+      "title": "농협몰 외부 해킹으로 결제정보 포함한 고객 개인정보 유출",
+      "category": "침해사고",
+      "summary": "농협몰이 외부 해킹을 당해 고객 기본정보와 신용카드 번호, 계좌번호 등이 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "government-cybersecurity-comprehensive-measures",
+      "title": "정부, AI 해킹 대응 및 과징금 강화 등 사이버보안 종합대책 발표",
+      "category": "정책·제도",
+      "summary": "정부가 AI 기반 방어체계를 구축하고 해킹 범죄 법정형 상향 및 증거 은닉 기업에 과징금을 부과함",
+      "cves": []
+    }
+  ],
+  "labels": [
+    {
+      "id": 868833,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 868900,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 868897,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 873606,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 870944,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 871292,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 870831,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 870878,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 871352,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 872164,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 872032,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 872163,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 871485,
+      "label": "security",
+      "event_slug": "government-cybersecurity-comprehensive-measures"
+    },
+    {
+      "id": 871405,
+      "label": "security",
+      "event_slug": "hancom-with-data-breach"
+    },
+    {
+      "id": 872031,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 871404,
+      "label": "security",
+      "event_slug": "woongjin-thinkbig-data-breach"
+    },
+    {
+      "id": 871403,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 871402,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 872612,
+      "label": "security",
+      "event_slug": "nh-mall-data-breach"
+    },
+    {
+      "id": 873312,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 872611,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 873309,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 873258,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 872610,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 872609,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 872608,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 872607,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 872656,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 872606,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 872605,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 874902,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 873728,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 873727,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 874843,
+      "label": "security",
+      "event_slug": "woongjin-thinkbig-data-breach"
+    },
+    {
+      "id": 873726,
+      "label": "security",
+      "event_slug": "woongjin-thinkbig-data-breach"
+    },
+    {
+      "id": 873826,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 876050,
+      "label": "security",
+      "event_slug": "junohair-data-breach"
+    },
+    {
+      "id": 876110,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 875589,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 876831,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 876142,
+      "label": "security",
+      "event_slug": "kwater-data-breach"
+    },
+    {
+      "id": 877230,
+      "label": "security",
+      "event_slug": "junohair-data-breach"
+    },
+    {
+      "id": 877350,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 877942,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 877941,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 877939,
+      "label": "security",
+      "event_slug": null
+    }
+  ]
+}
