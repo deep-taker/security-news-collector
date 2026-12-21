@@ -1,0 +1,568 @@
+{
+  "date": "2026-12-21",
+  "edition": "pm",
+  "briefing_path": "briefings/2026-12-21-pm.md",
+  "stats": {
+    "candidates": 103,
+    "security": 40,
+    "trend": 13,
+    "pr": 38,
+    "column": 4,
+    "not_security": 8,
+    "events": 5
+  },
+  "events": [
+    {
+      "slug": "tourvis-data-breach",
+      "title": "여행 플랫폼 투어비스 보안 취약점 악용으로 고객 개인정보 유출",
+      "category": "침해사고",
+      "summary": "여행 플랫폼 투어비스가 외부 공격자의 보안 취약점 악용으로 로그인 확인이 우회되며 고객 개인정보 6개 항목이 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "hyundai-sec-data-breach",
+      "title": "현대차증권 모바일 홈페이지 해킹으로 고객 개인정보 유출",
+      "category": "침해사고",
+      "summary": "현대차증권 모바일 홈페이지의 비로그인 조회 서비스를 노린 외부 해킹으로 고객 1만 9225명의 개인정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "hankook-com-data-breach",
+      "title": "한경닷컴 통합회원 관리 시스템 비정상 접근으로 개인정보 유출",
+      "category": "침해사고",
+      "summary": "한경닷컴의 통합회원 관리 시스템에 대한 비정상 접근이 발생해 회원 아이디와 인증용 주소 등 개인정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "gov-public-sector-cpo-meeting",
+      "title": "개인정보위, 공공부문 유출 신고 급증에 따라 50개 중앙행정기관 CPO 회의 개최",
+      "category": "정책·제도",
+      "summary": "개인정보보호위원회가 공공부문 유출 사고 증가와 AI 해킹 우려에 대응하기 위해 중앙행정기관 CPO 정책협의회를 개최함",
+      "cves": []
+    },
+    {
+      "slug": "ai-cyberattack-ministry-tf",
+      "title": "산업부·과기정통부, AI 해킹 대응 위한 사이버침해 기술유출 대응 TF 출범",
+      "category": "정책·제도",
+      "summary": "정부가 AI 해킹과 고도화된 사이버 위협으로부터 국가핵심기술을 보호하기 위해 민관 합동 대응 TF를 출범함",
+      "cves": []
+    }
+  ],
+  "labels": [
+    {
+      "id": 888081,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 889333,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 886750,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 887966,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 886761,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 886768,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 886400,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 885724,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 886451,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 885803,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 886449,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 886259,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 886258,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 886250,
+      "label": "security",
+      "event_slug": "gov-public-sector-cpo-meeting"
+    },
+    {
+      "id": 886884,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 888004,
+      "label": "security",
+      "event_slug": "gov-public-sector-cpo-meeting"
+    },
+    {
+      "id": 885801,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 886883,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 886352,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 886882,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 885766,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 886881,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 885765,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 886350,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 885764,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 885723,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 885763,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 885722,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 885721,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 885720,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 885719,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 885718,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 885717,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 885716,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 888065,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 885715,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 885714,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 885713,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 886928,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 887479,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 888064,
+      "label": "security",
+      "event_slug": "gov-public-sector-cpo-meeting"
+    },
+    {
+      "id": 886927,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 886880,
+      "label": "security",
+      "event_slug": "tourvis-data-breach"
+    },
+    {
+      "id": 886879,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 886878,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 887476,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 887468,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 886877,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 887467,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 886876,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 887465,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 887646,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 886926,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 887463,
+      "label": "security",
+      "event_slug": "hyundai-sec-data-breach"
+    },
+    {
+      "id": 886925,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 889238,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 888063,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 886924,
+      "label": "security",
+      "event_slug": "ai-cyberattack-ministry-tf"
+    },
+    {
+      "id": 887640,
+      "label": "security",
+      "event_slug": "hankook-com-data-breach"
+    },
+    {
+      "id": 887456,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 887948,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 887949,
+      "label": "security",
+      "event_slug": "hyundai-sec-data-breach"
+    },
+    {
+      "id": 886923,
+      "label": "security",
+      "event_slug": "gov-public-sector-cpo-meeting"
+    },
+    {
+      "id": 887455,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 887454,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 888003,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 887939,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 887675,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 887432,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 886875,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 887431,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 888062,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 886874,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 886873,
+      "label": "security",
+      "event_slug": "hyundai-sec-data-breach"
+    },
+    {
+      "id": 887668,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 888855,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 889219,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 888854,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 888102,
+      "label": "security",
+      "event_slug": "gov-public-sector-cpo-meeting"
+    },
+    {
+      "id": 888148,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 889308,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 889309,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 888786,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 888887,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 888785,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 889256,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 888883,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 888784,
+      "label": "security",
+      "event_slug": "ai-cyberattack-ministry-tf"
+    },
+    {
+      "id": 889254,
+      "label": "security",
+      "event_slug": "hyundai-sec-data-breach"
+    },
+    {
+      "id": 888690,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 888682,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 888101,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 888204,
+      "label": "security",
+      "event_slug": "hankook-com-data-breach"
+    },
+    {
+      "id": 889249,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 888100,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 888680,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 889307,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 888913,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 889306,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 888202,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 888099,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 888098,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 888912,
+      "label": "trend",
+      "event_slug": null
+    }
+  ]
+}
