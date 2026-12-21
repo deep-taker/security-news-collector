@@ -1,0 +1,245 @@
+{
+  "date": "2026-12-21",
+  "edition": "noon",
+  "briefing_path": "briefings/2026-12-21-noon.md",
+  "stats": {
+    "candidates": 44,
+    "security": 16,
+    "trend": 13,
+    "pr": 10,
+    "column": 2,
+    "not_security": 3,
+    "events": 1
+  },
+  "events": [
+    {
+      "slug": "kwater-data-breach",
+      "title": "한국수자원공사 전산시스템 해킹으로 임직원 및 고객 정보 유출",
+      "category": "침해사고",
+      "summary": "한수원과 한수원 등 공공기관이 외부 해킹으로 임직원 등 대규모 개인정보가 유출됨",
+      "cves": []
+    }
+  ],
+  "labels": [
+    {
+      "id": 883219,
+      "label": "security",
+      "event_slug": "kwater-data-breach"
+    },
+    {
+      "id": 883215,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 883216,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 882801,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 883864,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 884344,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 883272,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 884342,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 883861,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 883858,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 883857,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 883856,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 883855,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 883854,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 883323,
+      "label": "security",
+      "event_slug": "kwater-data-breach"
+    },
+    {
+      "id": 883852,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 883938,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 883844,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 883843,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 884073,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 883322,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 884071,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 885628,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 885548,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 885557,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 885259,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 885556,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 885553,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 885546,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 885042,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 885037,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 885539,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 885209,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 885584,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 885205,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 885582,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 885013,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 885008,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 885007,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 884460,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 885245,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 884459,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 884510,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 884509,
+      "label": "pr",
+      "event_slug": null
+    }
+  ]
+}
