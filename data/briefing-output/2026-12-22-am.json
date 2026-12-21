@@ -1,0 +1,318 @@
+{
+  "date": "2026-12-22",
+  "edition": "am",
+  "briefing_path": "briefings/2026-12-22-am.md",
+  "stats": {
+    "candidates": 46,
+    "security": 10,
+    "trend": 6,
+    "pr": 21,
+    "column": 1,
+    "not_security": 8,
+    "events": 10
+  },
+  "events": [
+    {
+      "slug": "kwater-data-breach",
+      "title": "한국수자원공사 전산시스템 해킹으로 임직원 및 고객 정보 유출",
+      "category": "침해사고",
+      "summary": "한국전력 해킹범이 다크웹을 통해 한국수자원공사의 내부 데이터 20만여 개를 탈취했다고 주장함",
+      "cves": []
+    },
+    {
+      "slug": "google-gemini-chat-title-vuln",
+      "title": "구글 제미나이 로그인 없이 타인 채팅 제목 노출 결함",
+      "category": "취약점",
+      "summary": "구글 제미나이에서 인증 절차 없이 다른 사용자의 대화 제목이 실시간으로 노출되는 보안 결함이 발견됨",
+      "cves": []
+    },
+    {
+      "slug": "nowneob-data-breach",
+      "title": "여행 플랫폼 노는법 해킹으로 주민번호 등 개인정보 유출",
+      "category": "침해사고",
+      "summary": "여행 플랫폼 노는법이 외부 해킹으로 주민번호와 환불계좌 등 고객 개인정보를 유출당함",
+      "cves": []
+    },
+    {
+      "slug": "between-data-breach",
+      "title": "커플 앱 비트윈 해킹으로 이용자 개인정보 유출",
+      "category": "침해사고",
+      "summary": "커플 전용 앱 비트윈의 데이터 저장소가 해킹을 당해 계정 상태와 구매 관련 정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "upstage-data-breach",
+      "title": "업스테이지 개발자 포털 해킹으로 개인정보 유출",
+      "category": "침해사고",
+      "summary": "업스테이지 개발자 포털 콘솔이 해킹을 당해 이용자 약 1퍼센트의 개인정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "hostingkr-data-breach",
+      "title": "메가존 호스팅케이알 해킹으로 도메인 관리자 정보 유출",
+      "category": "침해사고",
+      "summary": "메가존 호스팅케이알이 외부 해킹을 받아 도메인 소유자 및 관리자 일부 고객의 정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "eurostar-data-breach",
+      "title": "유럽 고속철도 유로스타 공급업체 해킹으로 승객 정보 노출",
+      "category": "침해사고",
+      "summary": "유로스타의 외부 공급업체 시스템이 해킹당해 승객 개인정보와 예약 정보가 노출될 가능성이 제기됨",
+      "cves": []
+    },
+    {
+      "slug": "amazon-data-leak-claim",
+      "title": "해커 조직 N0n의 아마존 관련 데이터 탈취 주장",
+      "category": "침해사고",
+      "summary": "해커 조직 N0n이 아마존 관련 1억 건 이상의 데이터를 탈취했다고 주장했으나 사측은 침해 증거가 없다고 부인함",
+      "cves": []
+    },
+    {
+      "slug": "vshell-backdoor-attack",
+      "title": "네트워크 장비 취약점 악용 VShell 백도어 공격 확산",
+      "category": "악성코드·랜섬웨어",
+      "summary": "인터넷에 노출된 네트워크 장비의 보안 취약점을 악용해 VShell 백도어를 설치하는 공격이 5개국에서 관측됨",
+      "cves": []
+    },
+    {
+      "slug": "emperador-ransomware-attacks",
+      "title": "랜섬웨어 조직 엠페라도르의 글로벌 기업 연쇄 공격",
+      "category": "악성코드·랜섬웨어",
+      "summary": "랜섬웨어 조직 엠페라도르가 정상 윈도우 드라이버를 악용해 보안 제품을 무력화하고 글로벌 기업들을 공격함",
+      "cves": []
+    }
+  ],
+  "labels": [
+    {
+      "id": 890500,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 890003,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 890149,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 890148,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 890147,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 889344,
+      "label": "security",
+      "event_slug": "kwater-data-breach"
+    },
+    {
+      "id": 889343,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 890200,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 890145,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 889500,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 890097,
+      "label": "security",
+      "event_slug": "google-gemini-chat-title-vuln"
+    },
+    {
+      "id": 890144,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 890494,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 889342,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 889498,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 889341,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 889441,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 889442,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 889443,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 889444,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 889445,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 889446,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 889447,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 889448,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 889449,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 889450,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 889451,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 889452,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 889453,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 889454,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 889455,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 889484,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 889482,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 889480,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 889479,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 890670,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 890669,
+      "label": "security",
+      "event_slug": "nowneob-data-breach"
+    },
+    {
+      "id": 890668,
+      "label": "security",
+      "event_slug": "between-data-breach"
+    },
+    {
+      "id": 892750,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 891498,
+      "label": "security",
+      "event_slug": "upstage-data-breach"
+    },
+    {
+      "id": 891244,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 894458,
+      "label": "security",
+      "event_slug": "hostingkr-data-breach"
+    },
+    {
+      "id": 894457,
+      "label": "security",
+      "event_slug": "eurostar-data-breach"
+    },
+    {
+      "id": 894456,
+      "label": "security",
+      "event_slug": "amazon-data-leak-claim"
+    },
+    {
+      "id": 894455,
+      "label": "security",
+      "event_slug": "vshell-backdoor-attack"
+    },
+    {
+      "id": 894454,
+      "label": "security",
+      "event_slug": "emperador-ransomware-attacks"
+    }
+  ]
+}
