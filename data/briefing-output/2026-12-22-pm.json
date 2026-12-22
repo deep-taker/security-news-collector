@@ -1,0 +1,548 @@
+{
+  "date": "2026-12-22",
+  "edition": "pm",
+  "briefing_path": "briefings/2026-12-22-pm.md",
+  "stats": {
+    "candidates": 96,
+    "security": 43,
+    "trend": 20,
+    "pr": 26,
+    "column": 4,
+    "not_security": 3,
+    "events": 5
+  },
+  "events": [
+    {
+      "slug": "upstage-data-breach",
+      "title": "업스테이지 개발자 포털 해킹으로 개인정보 유출",
+      "category": "침해사고",
+      "summary": "업스테이지 콘솔이 해킹을 당해 이용자의 이메일과 결제 정보 등이 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "junohair-data-breach",
+      "title": "준오헤어 외부 불법 접근으로 고객 개인정보 및 주문 내역 유출",
+      "category": "침해사고",
+      "summary": "미용실 프랜차이즈 준오헤어가 외부 불법 접근을 받아 고객 이름, 연락처와 상품 주문 및 배송지 정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "gov-public-sector-cpo-meeting",
+      "title": "개인정보위, 공공부문 유출 신고 급증에 따라 50개 중앙행정기관 CPO 회의 개최",
+      "category": "정책·제도",
+      "summary": "개인정보보호위원회가 공공부문 유출 사고 증가와 AI 해킹 우려에 대응하기 위해 중앙행정기관 CPO 정책협의회를 개최함",
+      "cves": []
+    },
+    {
+      "slug": "hyundai-sec-data-breach",
+      "title": "현대차증권 모바일 홈페이지 해킹으로 고객 개인정보 유출",
+      "category": "침해사고",
+      "summary": "현대차증권 모바일 홈페이지의 비로그인 조회 서비스를 노린 외부 해킹으로 고객 1만 9225명의 개인정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "ai-cyberattack-finance-warning",
+      "title": "영국 총리 및 중앙은행, AI 활용 사이버 공격으로 인한 금융 인출 마비 위험 경고",
+      "category": "AI보안",
+      "summary": "AI를 악용한 해킹 위협이 급증함에 따라 영국 총리와 각국 중앙은행이 대국민 금융 서비스 마비 사태를 경고함",
+      "cves": []
+    }
+  ],
+  "labels": [
+    {
+      "id": 902904,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 900639,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 901241,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 901703,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 900598,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 901160,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 900597,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 901157,
+      "label": "security",
+      "event_slug": "ai-cyberattack-finance-warning"
+    },
+    {
+      "id": 900596,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 901239,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 900675,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 900595,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 901143,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 900594,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 901142,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 901141,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 900638,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 900593,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 900592,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 900674,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 900540,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 900636,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 900637,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 901139,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 900591,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 900590,
+      "label": "security",
+      "event_slug": "junohair-data-breach"
+    },
+    {
+      "id": 901373,
+      "label": "security",
+      "event_slug": "gov-public-sector-cpo-meeting"
+    },
+    {
+      "id": 900589,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 900588,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 901371,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 900587,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 901367,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 900586,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 900539,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 900538,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 901236,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 901368,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 900537,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 900536,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 901765,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 902583,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 902542,
+      "label": "security",
+      "event_slug": "upstage-data-breach"
+    },
+    {
+      "id": 901862,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 901815,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 901764,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 902406,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 902407,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 902405,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 902403,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 902396,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 902487,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 901763,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 902627,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 902380,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 902954,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 904167,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 901762,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 901814,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 901861,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 902951,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 902615,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 901813,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 901761,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 902484,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 901812,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 901811,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 903059,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 903011,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 903682,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 903759,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 903819,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 903881,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 904183,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 904180,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 903058,
+      "label": "security",
+      "event_slug": "hyundai-sec-data-breach"
+    },
+    {
+      "id": 904234,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 903870,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 904232,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 903109,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 903108,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 903672,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 904228,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 903859,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 903010,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 904166,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 904226,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 903009,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 903008,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 903670,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 903647,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 903857,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 904159,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 903645,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 903642,
+      "label": "security",
+      "event_slug": "upstage-data-breach"
+    },
+    {
+      "id": 903753,
+      "label": "security",
+      "event_slug": "upstage-data-breach"
+    },
+    {
+      "id": 903752,
+      "label": "security",
+      "event_slug": null
+    }
+  ],
+  "security_events": [
+    {
+      "name": "제1회 2026 인공지능 안전 주간",
+      "start_date": "2026-12-22",
+      "end_date": "2026-12-23",
+      "place": "그랜드 인터컨티넨탈 서울 파르나스 오키드홀",
+      "organizer": "과학기술정보통신부",
+      "url": null,
+      "major": true,
+      "note": null,
+      "article_ids": [
+        900536
+      ]
+    }
+  ]
+}
