@@ -1,0 +1,342 @@
+{
+  "date": "2026-12-22",
+  "edition": "noon",
+  "briefing_path": "briefings/2026-12-22-noon.md",
+  "stats": {
+    "candidates": 57,
+    "security": 20,
+    "trend": 16,
+    "pr": 13,
+    "column": 0,
+    "not_security": 8,
+    "events": 3
+  },
+  "events": [
+    {
+      "slug": "nemesis-iis-vuln-attacks",
+      "title": "네메스IIS 취약점 악용 국내 기업·기관 해킹 피해 확산",
+      "category": "취약점",
+      "summary": "한미약품 등 국내 20여 개 기업과 기관에서 네메스IIS 취약점을 악용한 자격증명 탈취와 악성코드 배포 정황이 포착됨",
+      "cves": [
+        "CVE-2026-142748",
+        "CVE-2026-105519"
+      ]
+    },
+    {
+      "slug": "coinbase-vendor-data-breach",
+      "title": "코인베이스 외부 신원 확인 업체 해킹으로 고객 개인정보 유출",
+      "category": "침해사고",
+      "summary": "암호화폐 거래소 코인베이스의 외부 신원 확인 협력사 오텐틱스가 해킹당해 고객의 신분증 사진과 개인정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "upstage-data-breach",
+      "title": "업스테이지 개발자 포털 해킹으로 개인정보 유출",
+      "category": "침해사고",
+      "summary": "업스테이지 콘솔이 해킹을 당해 이용자의 이메일과 결제 정보 등이 유출됨",
+      "cves": []
+    }
+  ],
+  "labels": [
+    {
+      "id": 898013,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 897431,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 898011,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 897429,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 897426,
+      "label": "security",
+      "event_slug": "coinbase-vendor-data-breach"
+    },
+    {
+      "id": 897423,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 897534,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 898101,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 898725,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 899323,
+      "label": "security",
+      "event_slug": "nemesis-iis-vuln-attacks"
+    },
+    {
+      "id": 899208,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 898710,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 899201,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 898152,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 900444,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 898932,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 898151,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 900456,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 898695,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 899199,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 898694,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 899963,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 899322,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 899426,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 900446,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 899959,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 900129,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 899321,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 899320,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 899954,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 899952,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 899371,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 899950,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 899948,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 899936,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 899934,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 900065,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 899933,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 900419,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 900421,
+      "label": "security",
+      "event_slug": "upstage-data-breach"
+    },
+    {
+      "id": 900165,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 899931,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 899928,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 899926,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 899924,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 899425,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 899922,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 899424,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 900160,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 899423,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 899422,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 899919,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 899421,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 900476,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 899370,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 899420,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 900146,
+      "label": "security",
+      "event_slug": null
+    }
+  ],
+  "security_events": [
+    {
+      "name": "2026 AI 안전 주간",
+      "start_date": "2026-12-22",
+      "end_date": "2026-12-23",
+      "place": "그랜드 인터컨티넨탈 서울 파르나스",
+      "organizer": "과학기술정보통신부",
+      "url": null,
+      "major": true,
+      "note": "AI 안전에 대한 국민 이해 제고 및 사회적 공감대 형성",
+      "article_ids": [
+        899950
+      ]
+    }
+  ]
+}
