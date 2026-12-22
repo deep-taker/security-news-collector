@@ -1,0 +1,184 @@
+{
+  "date": "2026-12-23",
+  "edition": "am",
+  "briefing_path": "briefings/2026-12-23-am.md",
+  "stats": {
+    "candidates": 22,
+    "security": 14,
+    "trend": 5,
+    "pr": 0,
+    "column": 0,
+    "not_security": 3,
+    "events": 8
+  },
+  "events": [
+    {
+      "slug": "gov-public-sector-cpo-meeting",
+      "title": "개인정보위, 공공부문 유출 신고 급증에 따라 50개 중앙행정기관 CPO 회의 개최",
+      "category": "정책·제도",
+      "summary": "개인정보보호위원회가 주요 기업과 공공기관 CPO를 만나 선제적 보호체계 구축과 20개 보안조치를 당부함",
+      "cves": []
+    },
+    {
+      "slug": "upstage-data-breach",
+      "title": "업스테이지 개발자 포털 해킹으로 개인정보 유출",
+      "category": "침해사고",
+      "summary": "AI 전문기업 업스테이지의 개발자 콘솔 서비스가 외부 해킹으로 침해되어 일부 이용자의 정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "sectanine-data-breach",
+      "title": "SPC 섹타나인 가맹점 관리자 계정 침해 조사 중 금융정보 추가 유출 확인",
+      "category": "침해사고",
+      "summary": "섹타나인 가맹점 계정 침해 사고 조사 결과 주민등록번호와 계좌 및 카드 정보 등 추가 유출이 확인됨",
+      "cves": []
+    },
+    {
+      "slug": "rolex-data-breach",
+      "title": "스위스 롤렉스 본사 IT 시스템 해킹으로 국내 고객 개인정보 유출",
+      "category": "침해사고",
+      "summary": "명품 시계 브랜드 롤렉스의 스위스 본사 시스템이 외부 해킹을 당해 국내 고객의 개인정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "ardian-data-breach",
+      "title": "프랑스 사모펀드 아디안 해킹으로 한국 고객 개인정보 유출 가능성 제기",
+      "category": "침해사고",
+      "summary": "글로벌 사모펀드 아디안의 CRM 시스템이 외부 해킹을 받아 한국 고객 정보도 유출될 우려가 제기됨",
+      "cves": []
+    },
+    {
+      "slug": "study-in-korea-data-breach",
+      "title": "국립국제교육원 한국유학종합시스템 해킹으로 회원 개인정보 유출",
+      "category": "침해사고",
+      "summary": "국립국제교육원이 운영하는 한국유학종합시스템이 외부 해킹 공격을 받아 회원 개인정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "mypool-data-breach",
+      "title": "외국어 학습 플랫폼 마이풀 해킹으로 비밀번호 및 로그인 토큰 유출",
+      "category": "침해사고",
+      "summary": "외국어 학습 플랫폼 마이풀이 외부 해킹을 당해 회원 비밀번호와 학습 기록 등 개인정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "hyundai-sec-data-breach",
+      "title": "현대차증권 모바일 홈페이지 해킹으로 고객 개인정보 유출",
+      "category": "침해사고",
+      "summary": "현대차증권 모바일 홈페이지의 비로그인 조회 서비스를 노린 외부 해킹으로 고객 1만 9225명의 개인정보가 유출됨",
+      "cves": []
+    }
+  ],
+  "labels": [
+    {
+      "id": 905107,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 905058,
+      "label": "security",
+      "event_slug": "gov-public-sector-cpo-meeting"
+    },
+    {
+      "id": 905057,
+      "label": "security",
+      "event_slug": "hyundai-sec-data-breach"
+    },
+    {
+      "id": 904280,
+      "label": "security",
+      "event_slug": "gov-public-sector-cpo-meeting"
+    },
+    {
+      "id": 904279,
+      "label": "security",
+      "event_slug": "rolex-data-breach"
+    },
+    {
+      "id": 905103,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 905102,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 904380,
+      "label": "security",
+      "event_slug": "gov-public-sector-cpo-meeting"
+    },
+    {
+      "id": 905053,
+      "label": "security",
+      "event_slug": "upstage-data-breach"
+    },
+    {
+      "id": 905618,
+      "label": "security",
+      "event_slug": "study-in-korea-data-breach"
+    },
+    {
+      "id": 905617,
+      "label": "security",
+      "event_slug": "rolex-data-breach"
+    },
+    {
+      "id": 905616,
+      "label": "security",
+      "event_slug": "ardian-data-breach"
+    },
+    {
+      "id": 905615,
+      "label": "security",
+      "event_slug": "upstage-data-breach"
+    },
+    {
+      "id": 905614,
+      "label": "security",
+      "event_slug": "sectanine-data-breach"
+    },
+    {
+      "id": 906195,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 906450,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 905613,
+      "label": "security",
+      "event_slug": "gov-public-sector-cpo-meeting"
+    },
+    {
+      "id": 906192,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 908712,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 908711,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 909413,
+      "label": "security",
+      "event_slug": "mypool-data-breach"
+    },
+    {
+      "id": 909412,
+      "label": "security",
+      "event_slug": "mypool-data-breach"
+    }
+  ]
+}
