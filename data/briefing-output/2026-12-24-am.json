@@ -1,0 +1,184 @@
+{
+  "date": "2026-12-24",
+  "edition": "am",
+  "briefing_path": "briefings/2026-12-24-am.md",
+  "stats": {
+    "candidates": 29,
+    "security": 13,
+    "trend": 8,
+    "pr": 4,
+    "column": 2,
+    "not_security": 2,
+    "events": 3
+  },
+  "events": [
+    {
+      "slug": "kt-cloud-bizoffice-breach",
+      "title": "KT클라우드 그룹웨어 비즈오피스 해킹으로 개인정보 유출",
+      "category": "침해사고",
+      "summary": "KT클라우드의 기업용 그룹웨어 비즈오피스가 비정상 접근을 당해 개인정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "koces-data-breach",
+      "title": "한국신용카드결제 정산 시스템 해킹으로 개인신용정보 유출",
+      "category": "침해사고",
+      "summary": "한국신용카드결제가 외부 공격을 받아 고객의 개인신용정보와 위탁 의료기관 환자 정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "gov-public-institution-relocation-security",
+      "title": "제2차 공공기관 지방이전 계획에 따른 전산실 및 보안관제 이관 보안 우려 제기",
+      "category": "정책·제도",
+      "summary": "정부의 제2차 공공기관 지방이전 계획 추진 과정에서 전산실과 보안관제 이관 및 보안성 검토 절차를 둘러싼 보안 우려가 제기됨",
+      "cves": []
+    }
+  ],
+  "labels": [
+    {
+      "id": 921959,
+      "label": "security",
+      "event_slug": "kt-cloud-bizoffice-breach"
+    },
+    {
+      "id": 919272,
+      "label": "security",
+      "event_slug": "gov-public-institution-relocation-security"
+    },
+    {
+      "id": 919271,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 920429,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 919270,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 920029,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 919409,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 920432,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 919916,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 920077,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 919903,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 919898,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 921407,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 921186,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 921405,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 920603,
+      "label": "security",
+      "event_slug": "koces-data-breach"
+    },
+    {
+      "id": 921185,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 920602,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 921183,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 921181,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 921180,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 922681,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 922460,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 922459,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 922458,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 923938,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 923690,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 925660,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 926662,
+      "label": "security",
+      "event_slug": null
+    }
+  ]
+}
