@@ -1,0 +1,379 @@
+{
+  "date": "2026-12-23",
+  "edition": "pm",
+  "briefing_path": "briefings/2026-12-23-pm.md",
+  "stats": {
+    "candidates": 68,
+    "security": 27,
+    "trend": 11,
+    "pr": 24,
+    "column": 1,
+    "not_security": 5,
+    "events": 3
+  },
+  "events": [
+    {
+      "slug": "gunra-ransomware-career",
+      "title": "랜섬웨어 조직 건라, 국내 HR 기업 커리어넷 해킹 주장",
+      "category": "악성코드·랜섬웨어",
+      "summary": "랜섬웨어 조직 건라가 국내 HR 전문기업 커리어넷을 해킹해 50GB 규모의 데이터를 유출했다고 주장함",
+      "cves": []
+    },
+    {
+      "slug": "koces-data-breach",
+      "title": "한국신용카드결제 정산 시스템 해킹으로 개인신용정보 유출",
+      "category": "침해사고",
+      "summary": "한국신용카드결제 가맹점 정산 시스템이 외부 공격을 받아 신용카드번호 등 개인신용정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "kt-cloud-bizoffice-breach",
+      "title": "KT클라우드 그룹웨어 비즈오피스 해킹으로 개인정보 유출",
+      "category": "침해사고",
+      "summary": "KT클라우드 비즈오피스 서비스가 SQL 인젝션 공격을 받아 고객 이메일 등 개인정보가 유출됨",
+      "cves": []
+    }
+  ],
+  "labels": [
+    {
+      "id": 919250,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 915533,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 915592,
+      "label": "security",
+      "event_slug": "gunra-ransomware-career"
+    },
+    {
+      "id": 916156,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 916151,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 915591,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 916149,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 916146,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 915590,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 915668,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 915632,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 915589,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 915588,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 915587,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 915586,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 915585,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 915532,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 916140,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 915584,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 915665,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 915583,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 915582,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 916764,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 916235,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 917587,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 917484,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 916763,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 917402,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 916762,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 916761,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 916760,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 916759,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 917579,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 917387,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 916810,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 917945,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 916896,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 916809,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 918817,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 918815,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 918631,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 919182,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 919242,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 919243,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 919241,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 918007,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 919240,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 918621,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 919239,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 919238,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 919135,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 919237,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 919236,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 919123,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 918006,
+      "label": "security",
+      "event_slug": "koces-data-breach"
+    },
+    {
+      "id": 919235,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 918057,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 918056,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 918055,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 918005,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 918054,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 918764,
+      "label": "security",
+      "event_slug": "kt-cloud-bizoffice-breach"
+    },
+    {
+      "id": 918004,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 918595,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 918710,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 918761,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 918760,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 919234,
+      "label": "pr",
+      "event_slug": null
+    }
+  ]
+}
