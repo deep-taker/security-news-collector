@@ -1,0 +1,399 @@
+{
+  "date": "2026-12-24",
+  "edition": "pm",
+  "briefing_path": "briefings/2026-12-24-pm.md",
+  "stats": {
+    "candidates": 65,
+    "security": 40,
+    "trend": 9,
+    "pr": 12,
+    "column": 2,
+    "not_security": 2,
+    "events": 4
+  },
+  "events": [
+    {
+      "slug": "bank-federation-data-breach",
+      "title": "은행연합회 대출모집인 조회 시스템 해킹",
+      "category": "침해사고",
+      "summary": "은행연합회가 외부 해킹으로 대출모집인 5만9000여명의 개인정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "qanda-data-breach",
+      "title": "AI 학습 플랫폼 콴다 해킹으로 회원 개인정보 및 AI 대화 내용 유출",
+      "category": "침해사고",
+      "summary": "AI 학습 플랫폼 콴다 운영사인 매스프레소에서 추가 해킹으로 11만여명의 개인정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "dell-international-data-breach",
+      "title": "델인터내셔널 개인정보 유출",
+      "category": "침해사고",
+      "summary": "해킹으로 개인정보가 유출된 델인터내셔널에 과징금 6억3400만원 부과",
+      "cves": []
+    },
+    {
+      "slug": "watcha-data-breach",
+      "title": "왓챠 개인정보 유출",
+      "category": "침해사고",
+      "summary": "왓챠에서 외부 공격으로 선물하기 정보 및 계정 정보 유출",
+      "cves": []
+    }
+  ],
+  "labels": [
+    {
+      "id": 931613,
+      "label": "security",
+      "event_slug": "bank-federation-data-breach"
+    },
+    {
+      "id": 931596,
+      "label": "security",
+      "event_slug": "dell-international-data-breach"
+    },
+    {
+      "id": 930983,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 930419,
+      "label": "security",
+      "event_slug": "watcha-data-breach"
+    },
+    {
+      "id": 930982,
+      "label": "security",
+      "event_slug": "bank-federation-data-breach"
+    },
+    {
+      "id": 931476,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 930418,
+      "label": "security",
+      "event_slug": "bank-federation-data-breach"
+    },
+    {
+      "id": 930517,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 931473,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 930417,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 931073,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 931127,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 931174,
+      "label": "security",
+      "event_slug": "dell-international-data-breach"
+    },
+    {
+      "id": 931595,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 931594,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 931634,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 931121,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 932389,
+      "label": "security",
+      "event_slug": "bank-federation-data-breach"
+    },
+    {
+      "id": 932802,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 931687,
+      "label": "security",
+      "event_slug": "bank-federation-data-breach"
+    },
+    {
+      "id": 931633,
+      "label": "security",
+      "event_slug": "qanda-data-breach"
+    },
+    {
+      "id": 932743,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 931632,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 931686,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 931631,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 931730,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 932741,
+      "label": "security",
+      "event_slug": "bank-federation-data-breach"
+    },
+    {
+      "id": 931630,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 932801,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 931685,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 932335,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 931684,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 931683,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 931682,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 934051,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 931681,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 931680,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 932865,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 933984,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 933635,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 932917,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 933634,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 932916,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 932915,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 932914,
+      "label": "security",
+      "event_slug": "dell-international-data-breach"
+    },
+    {
+      "id": 933633,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 932913,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 933675,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 932864,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 933632,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 933577,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 933473,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 932912,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 933576,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 933674,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 932863,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 932862,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 932861,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 932911,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 934043,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 933460,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 933459,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 933623,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 933451,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 933974,
+      "label": "security",
+      "event_slug": null
+    }
+  ],
+  "security_events": [
+    {
+      "name": "아르텍스 실전 교육",
+      "start_date": "2027-01-07",
+      "end_date": null,
+      "place": null,
+      "organizer": "스텔스몰",
+      "url": null,
+      "major": false,
+      "note": null,
+      "article_ids": [
+        931680
+      ]
+    },
+    {
+      "name": "AI 시대, 시민안전과 과학치안의 미래 전략 세미나",
+      "start_date": "2026-12-24",
+      "end_date": null,
+      "place": "대구약령시 한방의료체험타운 6층 세미나실",
+      "organizer": "한국행정학회 공공안전행정연구회",
+      "url": null,
+      "major": false,
+      "note": null,
+      "article_ids": [
+        932863
+      ]
+    }
+  ]
+}
