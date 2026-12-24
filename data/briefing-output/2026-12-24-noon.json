@@ -1,0 +1,299 @@
+{
+  "date": "2026-12-24",
+  "edition": "noon",
+  "briefing_path": "briefings/2026-12-24-noon.md",
+  "stats": {
+    "candidates": 52,
+    "security": 21,
+    "trend": 15,
+    "pr": 9,
+    "column": 2,
+    "not_security": 5,
+    "events": 3
+  },
+  "events": [
+    {
+      "slug": "dell-international-data-breach",
+      "title": "델인터내셔널 개인정보 유출",
+      "category": "침해사고",
+      "summary": "해킹으로 1만 6420명의 개인정보가 유출된 델인터내셔널에 과징금 6억 3400만 원 부과",
+      "cves": []
+    },
+    {
+      "slug": "watcha-data-breach",
+      "title": "왓챠 개인정보 유출",
+      "category": "침해사고",
+      "summary": "왓챠에서 외부 공격으로 선물하기 정보 및 계정 정보 유출",
+      "cves": []
+    },
+    {
+      "slug": "homeplus-data-breach",
+      "title": "홈플러스 임직원 개인정보 유출",
+      "category": "침해사고",
+      "summary": "사내 정보시스템 해킹으로 임직원 약 8700명의 개인정보 유출",
+      "cves": []
+    }
+  ],
+  "labels": [
+    {
+      "id": 927925,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 927923,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 927910,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 927912,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 927339,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 927338,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 927337,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 927336,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 927335,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 927333,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 929172,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 928557,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 928054,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 928555,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 928554,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 930316,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 928004,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 929048,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 929112,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 929309,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 929259,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 930020,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 929845,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 929215,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 929214,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 930367,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 930011,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 930365,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 930364,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 929213,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 929945,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 930362,
+      "label": "security",
+      "event_slug": "dell-international-data-breach"
+    },
+    {
+      "id": 929833,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 929832,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 930003,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 929824,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 929212,
+      "label": "security",
+      "event_slug": "homeplus-data-breach"
+    },
+    {
+      "id": 929211,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 930000,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 929997,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 929818,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 930304,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 929811,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 930305,
+      "label": "security",
+      "event_slug": "watcha-data-breach"
+    },
+    {
+      "id": 929810,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 929210,
+      "label": "security",
+      "event_slug": "dell-international-data-breach"
+    },
+    {
+      "id": 930039,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 929802,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 929800,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 929209,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 930026,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 929790,
+      "label": "trend",
+      "event_slug": null
+    }
+  ]
+}
