@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-25",
+  "edition": "pm",
+  "briefing_path": "briefings/2026-12-25-pm.md",
+  "stats": {
+    "candidates": 15,
+    "security": 13,
+    "trend": 1,
+    "pr": 0,
+    "column": 0,
+    "not_security": 1,
+    "events": 10
+  },
+  "events": [
+    {
+      "slug": "microsoft-secret-blizzard-shadowwraith",
+      "title": "마이크로소프트, 러시아 해킹 조직 시크릿 블리자드 백도어 분석",
+      "category": "악성코드·랜섬웨어",
+      "summary": "마이크로소프트가 러시아 해킹 조직 시크릿 블리자드의 섀도레이스 등 백도어 악성코드를 분석함",
+      "cves": []
+    },
+    {
+      "slug": "ai-children-toys-privacy-ban",
+      "title": "아동용 AI 장난감 유해 대화 유도 논란으로 판매 중단",
+      "category": "개인정보",
+      "summary": "아동용 AI 챗봇 장난감의 부적절한 대화 유도 논란으로 미국 유통업체들이 판매를 중단함",
+      "cves": []
+    },
+    {
+      "slug": "ivanti-itsm-cloud-ai-attack",
+      "title": "이반티, AI 자동화 공격으로 중단된 ITSM 클라우드 복구 지연",
+      "category": "취약점",
+      "summary": "이반티가 AI 자동화 공격으로 중단된 ITSM 클라우드 서비스의 복구 시점을 잡지 못함",
+      "cves": []
+    },
+    {
+      "slug": "seoul-nat-univ-hospital-data-breach",
+      "title": "서울대병원 및 부산교통공사 위탁업체 해킹 등 개인정보 유출",
+      "category": "침해사고",
+      "summary": "서울대병원 결제 수탁업체 시스템에 비인가 접근이 발생해 환자번호와 카드정보 일부가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "korea-ai-safety-institute-evaluation",
+      "title": "한국 AI안전연구소 평가 모델 42종 중 출시 전 점검 전무",
+      "category": "AI보안",
+      "summary": "한국 AI안전연구소가 평가한 모델 42종 중 출시 전 안전성 점검 사례가 없는 것으로 나타남",
+      "cves": []
+    },
+    {
+      "slug": "us-war-dept-offensive-cyber-strategy",
+      "title": "미 국방부, 2026 사이버 전략 통해 민간기업 공세적 작전 참여 추진",
+      "category": "국방·방산",
+      "summary": "미국 국방부가 민간기업에 군사 사이버 작전을 발주하는 새로운 조달체계를 도입함",
+      "cves": []
+    },
+    {
+      "slug": "yonsei-univ-ransomware-breach",
+      "title": "연세대학교, 랜섬웨어 추정 해킹으로 홈페이지 접속 장애 발생",
+      "category": "침해사고",
+      "summary": "연세대학교가 두 달 만에 랜섬웨어 추정 해킹을 당해 대표 홈페이지와 학사정보시스템 접속이 마비됨",
+      "cves": []
+    },
+    {
+      "slug": "ai-coding-agent-malicious-skills",
+      "title": "AI 코딩 에이전트 스킬 위장 악성코드 9100여 개 유포",
+      "category": "악성코드·랜섬웨어",
+      "summary": "AI 코딩 에이전트 스킬로 위장한 악성코드가 대량 유포되어 윈도우 정보를 탈취함",
+      "cves": []
+    },
+    {
+      "slug": "customs-service-traveler-web-breach",
+      "title": "관세청 여행자 세관신고 웹 AI 해킹으로 개인정보 유출",
+      "category": "침해사고",
+      "summary": "관세청 여행자 휴대품 세관신고 웹이 AI 해킹을 당해 약 86만 명의 개인정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "government-cyber-defense-posture-inspection",
+      "title": "청와대 국가안보실, 잇따른 사이버 사고 대응 민관군 합동 점검 실시",
+      "category": "정책·제도",
+      "summary": "국가안보실이 최근 잇따른 사이버 침해사고에 대응해 연말연시 비상 대응태세 점검에 나섬",
+      "cves": []
+    }
+  ],
+  "labels": [
+    {
+      "id": 944899,
+      "label": "security",
+      "event_slug": "microsoft-secret-blizzard-shadowwraith"
+    },
+    {
+      "id": 944898,
+      "label": "security",
+      "event_slug": "ai-children-toys-privacy-ban"
+    },
+    {
+      "id": 944897,
+      "label": "security",
+      "event_slug": "ivanti-itsm-cloud-ai-attack"
+    },
+    {
+      "id": 944896,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 944895,
+      "label": "security",
+      "event_slug": "seoul-nat-univ-hospital-data-breach"
+    },
+    {
+      "id": 945612,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 945611,
+      "label": "security",
+      "event_slug": "korea-ai-safety-institute-evaluation"
+    },
+    {
+      "id": 947139,
+      "label": "security",
+      "event_slug": "us-war-dept-offensive-cyber-strategy"
+    },
+    {
+      "id": 946115,
+      "label": "security",
+      "event_slug": "yonsei-univ-ransomware-breach"
+    },
+    {
+      "id": 946066,
+      "label": "security",
+      "event_slug": "ai-coding-agent-malicious-skills"
+    },
+    {
+      "id": 946065,
+      "label": "security",
+      "event_slug": "yonsei-univ-ransomware-breach"
+    },
+    {
+      "id": 947236,
+      "label": "security",
+      "event_slug": "customs-service-traveler-web-breach"
+    },
+    {
+      "id": 947235,
+      "label": "security",
+      "event_slug": "government-cyber-defense-posture-inspection"
+    },
+    {
+      "id": 948346,
+      "label": "security",
+      "event_slug": "customs-service-traveler-web-breach"
+    },
+    {
+      "id": 948285,
+      "label": "security",
+      "event_slug": "customs-service-traveler-web-breach"
+    }
+  ]
+}
