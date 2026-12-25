@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-25",
+  "edition": "noon",
+  "briefing_path": "briefings/2026-12-25-noon.md",
+  "stats": {
+    "candidates": 10,
+    "security": 5,
+    "trend": 4,
+    "pr": 0,
+    "column": 0,
+    "not_security": 1,
+    "events": 1
+  },
+  "events": [
+    {
+      "slug": "meta-smart-glasses-ban-netherlands",
+      "title": "네덜란드 법원, 사생활 침해를 이유로 메타 AI 스마트 안경 판매 금지 명령",
+      "category": "개인정보",
+      "summary": "네덜란드 암스테르담 지방법원이 사생활 침해 우려를 들어 메타의 카메라 내장형 스마트 안경 판매 금지 가처분 결정",
+      "cves": []
+    }
+  ],
+  "labels": [
+    {
+      "id": 942436,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 942491,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 942432,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 942030,
+      "label": "security",
+      "event_slug": "meta-smart-glasses-ban-netherlands"
+    },
+    {
+      "id": 941916,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 942029,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 943254,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 943607,
+      "label": "security",
+      "event_slug": "meta-smart-glasses-ban-netherlands"
+    },
+    {
+      "id": 943335,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 944260,
+      "label": "trend",
+      "event_slug": null
+    }
+  ]
+}
