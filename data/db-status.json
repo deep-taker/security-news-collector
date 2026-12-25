@@ -1,12 +1,12 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "db_size_mb": 87.8,
  "limit_mb": 500,
  "warn": false,
  "retention": {
   "deleted_runs": 0,
-  "db_size_bytes": 92034739,
-  "articles_total": 43518,
+  "db_size_bytes": 92108467,
+  "articles_total": 43681,
   "deleted_articles": 0
  }
 }
