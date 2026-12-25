@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-26",
+  "edition": "am",
+  "briefing_path": "briefings/2026-12-26-am.md",
+  "stats": {
+    "candidates": 14,
+    "security": 11,
+    "trend": 2,
+    "pr": 0,
+    "column": 0,
+    "not_security": 1,
+    "events": 5
+  },
+  "events": [
+    {
+      "slug": "naver-cloud-data-breach",
+      "title": "네이버클라우드 공공 클라우드 서비스 해킹으로 관리자 정보 유출",
+      "category": "침해사고",
+      "summary": "네이버클라우드 공공기관용 쿠버네티스 서비스가 외부 공격을 받아 일부 관리자 정보가 유출되어 KISA가 조사 중임",
+      "cves": []
+    },
+    {
+      "slug": "australia-gov-online-service-suspend",
+      "title": "호주 정부, 연말연시 AI 해커 공격 대비 온라인 서비스 중단",
+      "category": "기타",
+      "summary": "호주 정부가 AI 해커의 연말연시 공백 노린 사이버공격에 대응해 주요 행정 온라인 서비스를 선제적으로 중단함",
+      "cves": []
+    },
+    {
+      "slug": "customs-service-traveler-web-breach",
+      "title": "관세청 여행자 세관신고 웹 AI 해킹으로 개인정보 유출",
+      "category": "침해사고",
+      "summary": "관세청 여행자 휴대품 세관신고 웹이 AI 해킹을 당해 약 86만 명의 개인정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "digicert-cart-theft-code",
+      "title": "인증서 발급업체 디지서트 장바구니에 카드 탈취 코드 삽입",
+      "category": "악성코드·랜섬웨어",
+      "summary": "카드 탈취 조직이 디지서트 온라인 장바구니 번역 서비스 설정 파일에 카드 정보를 빼돌리는 스크립트 코드를 심음",
+      "cves": []
+    },
+    {
+      "slug": "us-war-dept-offensive-cyber-strategy",
+      "title": "미 국방부, 2026 사이버 전략 통해 민간기업 공세적 작전 참여 추진",
+      "category": "국방·방산",
+      "summary": "미국 국방부가 민간기업에 군사 사이버 작전을 발주하는 새로운 조달체계를 도입함",
+      "cves": []
+    }
+  ],
+  "labels": [
+    {
+      "id": 948942,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 949055,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 948455,
+      "label": "security",
+      "event_slug": "naver-cloud-data-breach"
+    },
+    {
+      "id": 949453,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 950841,
+      "label": "security",
+      "event_slug": "australia-gov-online-service-suspend"
+    },
+    {
+      "id": 950351,
+      "label": "security",
+      "event_slug": "naver-cloud-data-breach"
+    },
+    {
+      "id": 950350,
+      "label": "security",
+      "event_slug": "naver-cloud-data-breach"
+    },
+    {
+      "id": 951487,
+      "label": "security",
+      "event_slug": "customs-service-traveler-web-breach"
+    },
+    {
+      "id": 951277,
+      "label": "security",
+      "event_slug": "naver-cloud-data-breach"
+    },
+    {
+      "id": 950742,
+      "label": "security",
+      "event_slug": "digicert-cart-theft-code"
+    },
+    {
+      "id": 950741,
+      "label": "security",
+      "event_slug": "naver-cloud-data-breach"
+    },
+    {
+      "id": 952008,
+      "label": "security",
+      "event_slug": "naver-cloud-data-breach"
+    },
+    {
+      "id": 955268,
+      "label": "security",
+      "event_slug": "naver-cloud-data-breach"
+    },
+    {
+      "id": 955267,
+      "label": "security",
+      "event_slug": "us-war-dept-offensive-cyber-strategy"
+    }
+  ]
+}
