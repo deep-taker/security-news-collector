@@ -1,0 +1,333 @@
+{
+  "date": "2026-12-27",
+  "edition": "am",
+  "briefing_path": "briefings/2026-12-27-am.md",
+  "stats": {
+    "candidates": 35,
+    "security": 26,
+    "trend": 6,
+    "pr": 0,
+    "column": 0,
+    "not_security": 3,
+    "events": 20
+  },
+  "events": [
+    {
+      "slug": "naver-cloud-data-breach",
+      "title": "네이버클라우드 공공 클라우드 서비스 해킹으로 관리자 정보 유출",
+      "category": "침해사고",
+      "summary": "네이버클라우드 공공기관용 쿠버네티스 서비스가 외부 공격을 받아 일부 관리자 정보가 유출되어 KISA가 조사 중임",
+      "cves": []
+    },
+    {
+      "slug": "customs-service-traveler-web-breach",
+      "title": "관세청 여행자 세관신고 웹 AI 해킹으로 개인정보 유출",
+      "category": "침해사고",
+      "summary": "관세청 여행자 휴대품 세관신고 웹이 AI 해킹을 당해 약 86만 명의 개인정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "italy-nexi-data-breach",
+      "title": "이탈리아 결제 업체 넥시 해킹으로 카드 정보 및 보안코드 유출",
+      "category": "침해사고",
+      "summary": "이탈리아 결제 업체 넥시가 해킹을 당해 카드 정보와 일부 보안코드 등 거래 데이터가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "japan-quantum-encryption-shift",
+      "title": "일본 정부, 2031년까지 핵심 정부 시스템 내양자암호 전환 추진",
+      "category": "정책·제도",
+      "summary": "일본 정부가 양자컴퓨터 해독 우려에 대응해 핵심 정부 정보시스템을 2031년까지 내양자암호로 전환하기로 함",
+      "cves": []
+    },
+    {
+      "slug": "jungwon-univ-data-breach",
+      "title": "중원대학교 학사 데이터베이스 외부 해킹으로 개인정보 유출 추정",
+      "category": "침해사고",
+      "summary": "중원대학교 학사 데이터베이스가 외부 해킹 공격을 받아 개인정보 유출이 추정되어 대학 측이 긴급 대응 중임",
+      "cves": []
+    },
+    {
+      "slug": "japan-golf-assoc-data-breach",
+      "title": "일본골프협회 서버 사이버 공격으로 선수 개인정보 유출",
+      "category": "침해사고",
+      "summary": "일본골프협회 서버가 사이버 공격을 받아 골프 선수 1만2400명의 개인정보와 계좌 정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "gist-ai-platform-breach",
+      "title": "광주과학기술원 AI 플랫폼 해킹으로 이용자 개인정보 유출",
+      "category": "침해사고",
+      "summary": "광주과학기술원 슈퍼컴퓨팅센터 AI 플랫폼이 해킹되어 이용자 329명의 정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "japan-white-hat-hackers-wish",
+      "title": "일본 정부, AI 기반 방어 위한 화이트해커 조직 WISH 창설",
+      "category": "정책·제도",
+      "summary": "일본 정부가 AI 기반 방어와 취약점 선제 대응을 위해 140명 규모의 화이트해커 조직 WISH를 창설함",
+      "cves": []
+    },
+    {
+      "slug": "north-korea-ai-cybercrime",
+      "title": "북한 연계 해커 조직, AI를 범죄 전반에 악용해 가상화폐 탈취",
+      "category": "AI보안",
+      "summary": "북한 연계 해커 조직이 피해자 유인부터 데이터 분석까지 범행 전반에 미국산 AI를 활용해 가상화폐를 탈취함",
+      "cves": []
+    },
+    {
+      "slug": "dk-techin-data-breach",
+      "title": "디케이테크인 스마트민원행정 및 마을방송 관리자 시스템 해킹",
+      "category": "침해사고",
+      "summary": "카카오 자회사 디케이테크인의 관리자 시스템이 해킹을 당해 개인정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "university-ransomware-alert",
+      "title": "교육부, 대학 잇단 해킹 피해에 따라 악성 해외 IP 차단 등 긴급 보안권고",
+      "category": "정책·제도",
+      "summary": "교육부가 연세대와 경희대 등 국내 대학을 겨냥한 랜섬웨어와 웹셸 공격에 대응해 긴급 보안권고를 내림",
+      "cves": []
+    },
+    {
+      "slug": "najuda-school-data-breach",
+      "title": "주식교육 플랫폼 나주다 스쿨 취약점 악용으로 개인정보 유출",
+      "category": "침해사고",
+      "summary": "주식교육 플랫폼 나주다 스쿨 홈페이지 취약점이 악용되어 회원 7017명의 개인정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "mott-adb-botnet",
+      "title": "안드로이드 TV박스 원격 점검 기능 악용 MOTT.ADB 봇넷 포착",
+      "category": "악성코드·랜섬웨어",
+      "summary": "안드로이드 TV박스와 모바일 기기의 원격 점검 기능을 악용해 디도스 공격을 노리는 봇넷이 발견됨",
+      "cves": []
+    },
+    {
+      "slug": "japan-digital-agency-breach",
+      "title": "일본 마이나포털 전자민원 시스템 침해로 개인정보 유출 가능성",
+      "category": "침해사고",
+      "summary": "일본 마이나포털 전자민원 시스템에 무단 접근이 발생해 미제출 신청서 등 약 30만 명의 정보가 유출될 가능성이 제기됨",
+      "cves": []
+    },
+    {
+      "slug": "temurin-download-url-tamper",
+      "title": "테무린 17 리눅스용 다운로드 주소 변조 사고 발생",
+      "category": "취약점",
+      "summary": "오픈소스 자바 개발도구 테무린 17 리눅스용 다운로드 주소가 잠시 변조되었으나 공식 배포 파일은 안전함",
+      "cves": []
+    },
+    {
+      "slug": "adminer-pre-login-rce-vuln",
+      "title": "데이터베이스 관리도구 어드미너 로그인 전 코드 실행 취약점 수정",
+      "category": "취약점",
+      "summary": "데이터베이스 관리도구 어드미너에서 인증 없이 코드가 실행되는 CVSS 9.8 취약점이 수정됨",
+      "cves": []
+    },
+    {
+      "slug": "sumitomo-life-vitality-breach",
+      "title": "일본 스미토모생명 위탁 시스템 침해로 회원 정보 유출 및 포인트 무단 교환",
+      "category": "침해사고",
+      "summary": "일본 스미토모생명 바이탈리티 사이트가 침해를 받아 회원 정보 유출과 포인트 무단 교환 피해가 발생함",
+      "cves": []
+    },
+    {
+      "slug": "casio-yotpo-vendor-breach",
+      "title": "카시오 상품 후기 위탁사 서버 침해로 고객정보 유출",
+      "category": "침해사고",
+      "summary": "카시오의 상품 후기 위탁사 서버가 침해를 당해 글로벌 온라인몰 고객정보 135만여 건이 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "canada-gov-cyber-threat-forecast",
+      "title": "캐나다 정부, 자율형 AI 해킹과 핵심 인프라 침투 위협 경고",
+      "category": "정책·제도",
+      "summary": "캐나다 정부가 향후 사이버 위협 전망 보고서를 통해 자율형 AI 해킹과 인프라 침투 위험성을 경고함",
+      "cves": []
+    },
+    {
+      "slug": "us-war-dept-offensive-cyber-strategy",
+      "title": "미 국방부, 2026 사이버 전략 통해 민간기업 공세적 작전 참여 추진",
+      "category": "국방·방산",
+      "summary": "미국 국방부가 AI와 머신러닝을 군사 사이버 작전 전반에 적용하고 방어 자동화와 민간 협력을 추진함",
+      "cves": []
+    }
+  ],
+  "labels": [
+    {
+      "id": 956493,
+      "label": "security",
+      "event_slug": "naver-cloud-data-breach"
+    },
+    {
+      "id": 956491,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 957176,
+      "label": "security",
+      "event_slug": "customs-service-traveler-web-breach"
+    },
+    {
+      "id": 956644,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 957077,
+      "label": "security",
+      "event_slug": "italy-nexi-data-breach"
+    },
+    {
+      "id": 957697,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 957073,
+      "label": "security",
+      "event_slug": "japan-quantum-encryption-shift"
+    },
+    {
+      "id": 957696,
+      "label": "security",
+      "event_slug": "jungwon-univ-data-breach"
+    },
+    {
+      "id": 958422,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 958225,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 957695,
+      "label": "security",
+      "event_slug": "japan-golf-assoc-data-breach"
+    },
+    {
+      "id": 957745,
+      "label": "security",
+      "event_slug": "gist-ai-platform-breach"
+    },
+    {
+      "id": 959568,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 959598,
+      "label": "security",
+      "event_slug": "japan-white-hat-hackers-wish"
+    },
+    {
+      "id": 958892,
+      "label": "security",
+      "event_slug": "naver-cloud-data-breach"
+    },
+    {
+      "id": 958842,
+      "label": "security",
+      "event_slug": "us-war-dept-offensive-cyber-strategy"
+    },
+    {
+      "id": 960039,
+      "label": "security",
+      "event_slug": "naver-cloud-data-breach"
+    },
+    {
+      "id": 959989,
+      "label": "security",
+      "event_slug": "gist-ai-platform-breach"
+    },
+    {
+      "id": 961133,
+      "label": "security",
+      "event_slug": "north-korea-ai-cybercrime"
+    },
+    {
+      "id": 962332,
+      "label": "security",
+      "event_slug": "dk-techin-data-breach"
+    },
+    {
+      "id": 962331,
+      "label": "security",
+      "event_slug": "university-ransomware-alert"
+    },
+    {
+      "id": 962330,
+      "label": "security",
+      "event_slug": "jungwon-univ-data-breach"
+    },
+    {
+      "id": 962329,
+      "label": "security",
+      "event_slug": "najuda-school-data-breach"
+    },
+    {
+      "id": 962328,
+      "label": "security",
+      "event_slug": "mott-adb-botnet"
+    },
+    {
+      "id": 963478,
+      "label": "security",
+      "event_slug": "japan-digital-agency-breach"
+    },
+    {
+      "id": 963477,
+      "label": "security",
+      "event_slug": "temurin-download-url-tamper"
+    },
+    {
+      "id": 963476,
+      "label": "security",
+      "event_slug": "adminer-pre-login-rce-vuln"
+    },
+    {
+      "id": 964049,
+      "label": "security",
+      "event_slug": "north-korea-ai-cybercrime"
+    },
+    {
+      "id": 963475,
+      "label": "security",
+      "event_slug": "sumitomo-life-vitality-breach"
+    },
+    {
+      "id": 963474,
+      "label": "security",
+      "event_slug": "casio-yotpo-vendor-breach"
+    },
+    {
+      "id": 963473,
+      "label": "security",
+      "event_slug": "canada-gov-cyber-threat-forecast"
+    },
+    {
+      "id": 964177,
+      "label": "security",
+      "event_slug": "us-war-dept-offensive-cyber-strategy"
+    },
+    {
+      "id": 964620,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 964619,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 964618,
+      "label": "trend",
+      "event_slug": null
+    }
+  ]
+}
