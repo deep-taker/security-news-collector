@@ -1,0 +1,474 @@
+{
+  "date": "2026-12-28",
+  "edition": "am",
+  "briefing_path": "briefings/2026-12-28-am.md",
+  "stats": {
+    "candidates": 59,
+    "security": 53,
+    "trend": 6,
+    "pr": 0,
+    "column": 0,
+    "not_security": 0,
+    "events": 23
+  },
+  "events": [
+    {
+      "slug": "naver-cloud-data-breach",
+      "title": "네이버클라우드 공공 클라우드 서비스 해킹으로 관리자 정보 유출",
+      "category": "침해사고",
+      "summary": "네이버클라우드 공공기관용 쿠버네티스 서비스가 외부 공격을 받아 일부 관리자 정보가 유출되어 KISA가 조사 중임",
+      "cves": []
+    },
+    {
+      "slug": "canada-gov-cyber-threat-forecast",
+      "title": "캐나다 정부, 자율형 AI 해킹과 핵심 인프라 침투 위협 경고",
+      "category": "정책·제도",
+      "summary": "캐나다 정부가 향후 사이버 위협 전망 보고서를 통해 자율형 AI 해킹과 인프라 침투 위험성을 경고함",
+      "cves": []
+    },
+    {
+      "slug": "casio-yotpo-vendor-breach",
+      "title": "카시오 상품 후기 위탁사 서버 침해로 고객정보 유출",
+      "category": "침해사고",
+      "summary": "카시오의 상품 후기 위탁사 서버가 침해를 당해 글로벌 온라인몰 고객정보 135만여 건이 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "temurin-download-url-tamper",
+      "title": "테무린 17 리눅스용 다운로드 주소 변조 사고 발생",
+      "category": "취약점",
+      "summary": "오픈소스 자바 개발도구 테무린 17 리눅스용 다운로드 주소가 잠시 변조되었으나 공식 배포 파일은 안전함",
+      "cves": []
+    },
+    {
+      "slug": "university-ransomware-alert",
+      "title": "교육부, 대학 잇단 해킹 피해에 따라 악성 해외 IP 차단 등 긴급 보안권고",
+      "category": "정책·제도",
+      "summary": "교육부가 연세대와 경희대 등 국내 대학을 겨냥한 랜섬웨어와 웹셸 공격에 대응해 긴급 보안권고를 내림",
+      "cves": []
+    },
+    {
+      "slug": "north-korea-ai-cybercrime",
+      "title": "북한 연계 해커 조직, AI를 범죄 전반에 악용해 가상화폐 탈취",
+      "category": "AI보안",
+      "summary": "북한 연계 해커 조직이 피해자 유인부터 데이터 분석까지 범행 전반에 미국산 AI를 활용해 가상화폐를 탈취함",
+      "cves": []
+    },
+    {
+      "slug": "japan-quantum-encryption-shift",
+      "title": "일본 정부, 2031년까지 핵심 정부 시스템 내양자암호 전환 추진",
+      "category": "정책·제도",
+      "summary": "일본 정부가 양자컴퓨터 해독 우려에 대응해 핵심 정부 정보시스템을 2031년까지 내양자암호로 전환하기로 함",
+      "cves": []
+    },
+    {
+      "slug": "us-war-dept-offensive-cyber-strategy",
+      "title": "미 국방부, 2026 사이버 전략 통해 민간기업 공세적 작전 참여 추진",
+      "category": "국방·방산",
+      "summary": "미국 국방부가 AI와 머신러닝을 군사 사이버 작전 전반에 적용하고 방어 자동화와 민간 협력을 추진함",
+      "cves": []
+    },
+    {
+      "slug": "coinbase-vendor-data-breach",
+      "title": "코인베이스 외부 신원 확인 업체 해킹으로 고객 개인정보 유출",
+      "category": "침해사고",
+      "summary": "암호화폐 거래소 코인베이스의 외부 신원 확인 협력사 오텐틱스가 해킹당해 고객의 신분증 사진과 개인정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "samsung-vendor-data-breach",
+      "title": "삼성전자 협력사 해킹으로 개인정보 유출 및 개보위 조사",
+      "category": "침해사고",
+      "summary": "삼성전자 협력사 해킹으로 클라우드 시스템에 저장된 개인정보 1625개가 유출되어 개보위 조사 착수",
+      "cves": []
+    },
+    {
+      "slug": "yonsei-univ-ransomware-breach",
+      "title": "연세대학교, 랜섬웨어 추정 해킹으로 홈페이지 접속 장애 발생",
+      "category": "침해사고",
+      "summary": "연세대학교가 두 달 만에 랜섬웨어 추정 해킹을 당해 대표 홈페이지와 학사정보시스템 접속이 마비됨",
+      "cves": []
+    },
+    {
+      "slug": "orion-data-breach",
+      "title": "오리온 협력사 포털 해킹으로 개인정보 유출",
+      "category": "침해사고",
+      "summary": "오리온 상생협력포털시스템이 외부 침입을 받아 주민번호 등 개인정보 2440건이 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "busan-transport-app-breach",
+      "title": "부산도시철도 앱 개인정보 유출 의심",
+      "category": "침해사고",
+      "summary": "부산도시철도 모바일 앱에서 외부 불법적 접근으로 인한 개인정보 유출 의심 정황이 확인됨",
+      "cves": []
+    },
+    {
+      "slug": "goodoc-data-breach",
+      "title": "의료 플랫폼 굿닥 다크웹 데이터 탈취 주장",
+      "category": "침해사고",
+      "summary": "과거 해킹 피해를 겪었던 의료 플랫폼 굿닥이 다크웹에 다시 등장해 데이터 탈취 주장이 제기됨",
+      "cves": []
+    },
+    {
+      "slug": "hilokal-data-breach",
+      "title": "하이로컬 해킹으로 메시지 및 페이팔 계정 유출",
+      "category": "침해사고",
+      "summary": "언어교류 플랫폼 하이로컬이 해킹당해 회원 메시지와 페이팔 계정 정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "toss-nightfall-breach",
+      "title": "미국 보안업체 나이트폴 해킹으로 토스 임직원 정보 유출",
+      "category": "침해사고",
+      "summary": "미국 보안기업 나이트폴 해킹 여파로 토스 계열사와 제휴사 임직원 개인정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "sky-labs-data-breach",
+      "title": "웨어러블 의료기기 기업 스카이랩스 환자 리포트 유출",
+      "category": "침해사고",
+      "summary": "의료기기 기업 스카이랩스가 외부 비정상 접근으로 환자 리포트 343건을 유출당함",
+      "cves": []
+    },
+    {
+      "slug": "woongjin-data-breach",
+      "title": "웅진 지주사 및 ERP 고객지원 서버 개인정보 유출",
+      "category": "침해사고",
+      "summary": "웅진 지주사 임직원 정보 유출에 이어 ERP 고객지원 서버 악성코드 감염이 확인됨",
+      "cves": []
+    },
+    {
+      "slug": "tmaxsoft-data-breach",
+      "title": "티맥스소프트 및 관계사 시스템 비인가 DB 조회",
+      "category": "침해사고",
+      "summary": "티맥스소프트와 관계사 시스템에서 비인가 조회로 사번과 비밀번호 등 개인정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "tourvis-data-breach",
+      "title": "여행 플랫폼 투어비스 보안 취약점 악용으로 고객 개인정보 유출",
+      "category": "침해사고",
+      "summary": "여행 플랫폼 투어비스가 외부 공격자의 보안 취약점 악용으로 로그인 확인이 우회되며 고객 개인정보 6개 항목이 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "redis-dev-system-unauthorized-access",
+      "title": "레디스, 개발 시스템 노출 인증정보로 무단 접속 발생",
+      "category": "침해사고",
+      "summary": "레디스가 개발 시스템 침해 당시 노출된 인증정보가 실제 무단 접속에 사용된 것을 확인하고 차단함",
+      "cves": []
+    },
+    {
+      "slug": "government-cybersecurity-comprehensive-measures",
+      "title": "정부, AI 해킹 대응 및 과징금 강화 등 사이버보안 종합대책 발표",
+      "category": "정책·제도",
+      "summary": "정부가 AI 기반 방어체계를 구축하고 해킹 범죄 법정형 상향 및 증거 은닉 기업에 과징금을 부과함",
+      "cves": []
+    },
+    {
+      "slug": "ai-children-toys-privacy-ban",
+      "title": "아동용 AI 장난감 유해 대화 유도 논란으로 판매 중단",
+      "category": "개인정보",
+      "summary": "아동용 AI 챗봇 장난감의 부적절한 대화 유도 논란으로 미국 유통업체들이 판매를 중단함",
+      "cves": []
+    }
+  ],
+  "labels": [
+    {
+      "id": 970152,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 970156,
+      "label": "security",
+      "event_slug": "government-cybersecurity-comprehensive-measures"
+    },
+    {
+      "id": 970219,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 969264,
+      "label": "security",
+      "event_slug": "north-korea-ai-cybercrime"
+    },
+    {
+      "id": 970215,
+      "label": "security",
+      "event_slug": "university-ransomware-alert"
+    },
+    {
+      "id": 970805,
+      "label": "security",
+      "event_slug": "coinbase-vendor-data-breach"
+    },
+    {
+      "id": 970804,
+      "label": "security",
+      "event_slug": "us-war-dept-offensive-cyber-strategy"
+    },
+    {
+      "id": 970802,
+      "label": "security",
+      "event_slug": "north-korea-ai-cybercrime"
+    },
+    {
+      "id": 972143,
+      "label": "security",
+      "event_slug": "orion-data-breach"
+    },
+    {
+      "id": 972493,
+      "label": "security",
+      "event_slug": "north-korea-ai-cybercrime"
+    },
+    {
+      "id": 971411,
+      "label": "security",
+      "event_slug": "north-korea-ai-cybercrime"
+    },
+    {
+      "id": 971410,
+      "label": "security",
+      "event_slug": "canada-gov-cyber-threat-forecast"
+    },
+    {
+      "id": 972492,
+      "label": "security",
+      "event_slug": "government-cybersecurity-comprehensive-measures"
+    },
+    {
+      "id": 971459,
+      "label": "security",
+      "event_slug": "yonsei-univ-ransomware-breach"
+    },
+    {
+      "id": 972491,
+      "label": "security",
+      "event_slug": "coinbase-vendor-data-breach"
+    },
+    {
+      "id": 972031,
+      "label": "security",
+      "event_slug": "ai-children-toys-privacy-ban"
+    },
+    {
+      "id": 971409,
+      "label": "security",
+      "event_slug": "busan-transport-app-breach"
+    },
+    {
+      "id": 971408,
+      "label": "security",
+      "event_slug": "orion-data-breach"
+    },
+    {
+      "id": 972164,
+      "label": "security",
+      "event_slug": "yonsei-univ-ransomware-breach"
+    },
+    {
+      "id": 972433,
+      "label": "security",
+      "event_slug": "orion-data-breach"
+    },
+    {
+      "id": 971458,
+      "label": "security",
+      "event_slug": "goodoc-data-breach"
+    },
+    {
+      "id": 971508,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 971544,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 972601,
+      "label": "security",
+      "event_slug": "hilokal-data-breach"
+    },
+    {
+      "id": 972651,
+      "label": "security",
+      "event_slug": "naver-cloud-data-breach"
+    },
+    {
+      "id": 973578,
+      "label": "security",
+      "event_slug": "yonsei-univ-ransomware-breach"
+    },
+    {
+      "id": 972686,
+      "label": "security",
+      "event_slug": "coinbase-vendor-data-breach"
+    },
+    {
+      "id": 973308,
+      "label": "security",
+      "event_slug": "canada-gov-cyber-threat-forecast"
+    },
+    {
+      "id": 973638,
+      "label": "security",
+      "event_slug": "yonsei-univ-ransomware-breach"
+    },
+    {
+      "id": 974793,
+      "label": "security",
+      "event_slug": "orion-data-breach"
+    },
+    {
+      "id": 973699,
+      "label": "security",
+      "event_slug": "naver-cloud-data-breach"
+    },
+    {
+      "id": 973838,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 975894,
+      "label": "security",
+      "event_slug": "toss-nightfall-breach"
+    },
+    {
+      "id": 974243,
+      "label": "security",
+      "event_slug": "japan-quantum-encryption-shift"
+    },
+    {
+      "id": 975893,
+      "label": "security",
+      "event_slug": "temurin-download-url-tamper"
+    },
+    {
+      "id": 973698,
+      "label": "security",
+      "event_slug": "toss-nightfall-breach"
+    },
+    {
+      "id": 973748,
+      "label": "security",
+      "event_slug": "toss-nightfall-breach"
+    },
+    {
+      "id": 975495,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 974991,
+      "label": "security",
+      "event_slug": "naver-cloud-data-breach"
+    },
+    {
+      "id": 974905,
+      "label": "security",
+      "event_slug": "redis-dev-system-unauthorized-access"
+    },
+    {
+      "id": 974853,
+      "label": "security",
+      "event_slug": "yonsei-univ-ransomware-breach"
+    },
+    {
+      "id": 974904,
+      "label": "security",
+      "event_slug": "woongjin-data-breach"
+    },
+    {
+      "id": 975542,
+      "label": "security",
+      "event_slug": "naver-cloud-data-breach"
+    },
+    {
+      "id": 974903,
+      "label": "security",
+      "event_slug": "orion-data-breach"
+    },
+    {
+      "id": 976063,
+      "label": "security",
+      "event_slug": "north-korea-ai-cybercrime"
+    },
+    {
+      "id": 976062,
+      "label": "security",
+      "event_slug": "casio-yotpo-vendor-breach"
+    },
+    {
+      "id": 976061,
+      "label": "security",
+      "event_slug": "sky-labs-data-breach"
+    },
+    {
+      "id": 976011,
+      "label": "security",
+      "event_slug": "samsung-vendor-data-breach"
+    },
+    {
+      "id": 977223,
+      "label": "security",
+      "event_slug": "tourvis-data-breach"
+    },
+    {
+      "id": 977222,
+      "label": "security",
+      "event_slug": "naver-cloud-data-breach"
+    },
+    {
+      "id": 977221,
+      "label": "security",
+      "event_slug": "tourvis-data-breach"
+    },
+    {
+      "id": 977306,
+      "label": "security",
+      "event_slug": "us-war-dept-offensive-cyber-strategy"
+    },
+    {
+      "id": 977722,
+      "label": "security",
+      "event_slug": "toss-nightfall-breach"
+    },
+    {
+      "id": 977944,
+      "label": "security",
+      "event_slug": "toss-nightfall-breach"
+    },
+    {
+      "id": 979377,
+      "label": "security",
+      "event_slug": "naver-cloud-data-breach"
+    },
+    {
+      "id": 978386,
+      "label": "security",
+      "event_slug": "tourvis-data-breach"
+    },
+    {
+      "id": 978385,
+      "label": "security",
+      "event_slug": "tmaxsoft-data-breach"
+    },
+    {
+      "id": 979107,
+      "label": "security",
+      "event_slug": "samsung-vendor-data-breach"
+    },
+    {
+      "id": 978384,
+      "label": "security",
+      "event_slug": "tmaxsoft-data-breach"
+    }
+  ]
+}
