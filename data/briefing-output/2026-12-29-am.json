@@ -1,0 +1,284 @@
+{
+  "date": "2026-12-29",
+  "edition": "am",
+  "briefing_path": "briefings/2026-12-29-am.md",
+  "stats": {
+    "candidates": 35,
+    "security": 26,
+    "trend": 4,
+    "pr": 1,
+    "column": 1,
+    "not_security": 3,
+    "events": 13
+  },
+  "events": [
+    {
+      "slug": "lg-uplus-server-discard-investigation",
+      "title": "경찰, LG유플러스 해킹 의심 서버 폐기 의혹 최종 법리 검토",
+      "category": "침해사고",
+      "summary": "경찰이 LG유플러스의 해킹 의심 서버 폐기 의혹과 관련해 최종 법리 검토에 착수함",
+      "cves": []
+    },
+    {
+      "slug": "gc-green-cross-data-breach",
+      "title": "GC녹십자 신약 개발 및 제조공정 기술자료 해킹 유출 주장",
+      "category": "침해사고",
+      "summary": "GC녹십자가 사이버 공격으로 내부 업무 문서가 일부 유출되었으나 핵심 기술 유출은 없다고 밝힘",
+      "cves": []
+    },
+    {
+      "slug": "naver-cloud-data-breach",
+      "title": "네이버클라우드 공공 클라우드 서비스 해킹으로 관리자 정보 유출",
+      "category": "침해사고",
+      "summary": "네이버클라우드 공공 클라우드 서비스 해킹으로 마인드로직 등 대학 AI 플랫폼 공급망으로 피해 확산",
+      "cves": []
+    },
+    {
+      "slug": "japan-jetro-vendor-breach",
+      "title": "일본무역진흥기구 위탁업체 해킹으로 6300여 개 기업 정보 유출",
+      "category": "침해사고",
+      "summary": "일본무역진흥기구 위탁업체 서버가 해킹당해 2만9천여 명의 개인정보와 6300여 개 기업 경영정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "anacron-backdoor-found",
+      "title": "우분투 및 데비안 예약 작업 도구 아나크론에서 백도어 발견",
+      "category": "취약점",
+      "summary": "우분투와 데비안의 정기 작업 도구 아나크론에서 최고 관리자 권한을 탈취할 수 있는 백도어가 발견됨",
+      "cves": []
+    },
+    {
+      "slug": "crediteisezon-data-breach",
+      "title": "일본 카드사 크레디세존 모니터링 시스템 침해로 인증 토큰 유출",
+      "category": "침해사고",
+      "summary": "일본 카드사 크레디세존의 내부 모니터링 시스템 침해로 인증 토큰 등 5900여 건이 노출됨",
+      "cves": []
+    },
+    {
+      "slug": "dongwon-fnb-call-center-breach",
+      "title": "동원F&B 콜센터 위탁업체 서버 해킹으로 고객 전화번호 유출",
+      "category": "침해사고",
+      "summary": "동원F&B의 콜센터 위탁업체 매트릭스클라우드 서버가 해킹당해 고객 전화번호 5168건이 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "kakao-cloud-data-breach",
+      "title": "카카오클라우드 관리자 계정 탈취 및 개인정보 유출",
+      "category": "침해사고",
+      "summary": "카카오클라우드가 외부 비정상 접근으로 관리자 계정이 탈취되며 이용자 개인정보와 인증정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "kyobo-sec-data-breach",
+      "title": "교보증권 홈페이지 비로그인 조회 서비스 해킹으로 개인정보 유출",
+      "category": "침해사고",
+      "summary": "교보증권 홈페이지 비로그인 조회 서비스에 외부 IP가 반복 접속해 고객과 임직원 992명의 개인정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "elandmall-chatbot-breach",
+      "title": "이랜드몰 고객 문의 챗봇 시스템 비인가 접근으로 개인정보 유출 우려",
+      "category": "침해사고",
+      "summary": "이랜드몰 고객 문의용 챗봇 시스템에 외부 비인가 접근이 발생해 회원 개인정보 유출 가능성이 제기됨",
+      "cves": []
+    },
+    {
+      "slug": "getsmart-data-breach",
+      "title": "교육 플랫폼 겟스마트 해킹으로 사번과 직급 등 개인정보 유출",
+      "category": "침해사고",
+      "summary": "GS25 등 100여 개 기업이 이용하는 교육 플랫폼 겟스마트 해킹으로 사번과 직급 등 개인정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "lg-cns-data-breach",
+      "title": "LG CNS 및 위탁 서비스 외부 침해로 개인정보 유출",
+      "category": "침해사고",
+      "summary": "LG CNS의 기업용 서비스 기술지원 시스템에 외부 불법 접근이 발생해 투썸플레이스 등 다수 고객사 임직원 정보 유출",
+      "cves": []
+    },
+    {
+      "slug": "save-the-children-data-breach",
+      "title": "세이브더칠드런 부모 교육 사이트 개인정보 유출 정황 발생",
+      "category": "침해사고",
+      "summary": "세이브더칠드런이 운영하는 부모 교육 프로그램 홈페이지에서 외부 무단 접근과 파일 전송 정황이 확인됨",
+      "cves": []
+    }
+  ],
+  "labels": [
+    {
+      "id": 991144,
+      "label": "security",
+      "event_slug": "lg-uplus-server-discard-investigation"
+    },
+    {
+      "id": 990743,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 990121,
+      "label": "security",
+      "event_slug": "gc-green-cross-data-breach"
+    },
+    {
+      "id": 989984,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 990043,
+      "label": "security",
+      "event_slug": "naver-cloud-data-breach"
+    },
+    {
+      "id": 990082,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 990787,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 990042,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 990785,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 990041,
+      "label": "security",
+      "event_slug": "japan-jetro-vendor-breach"
+    },
+    {
+      "id": 990738,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 990040,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 990039,
+      "label": "security",
+      "event_slug": "anacron-backdoor-found"
+    },
+    {
+      "id": 990038,
+      "label": "security",
+      "event_slug": "crediteisezon-data-breach"
+    },
+    {
+      "id": 990037,
+      "label": "security",
+      "event_slug": "dongwon-fnb-call-center-breach"
+    },
+    {
+      "id": 990736,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 990784,
+      "label": "security",
+      "event_slug": "kakao-cloud-data-breach"
+    },
+    {
+      "id": 990036,
+      "label": "security",
+      "event_slug": "kyobo-sec-data-breach"
+    },
+    {
+      "id": 990735,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 992266,
+      "label": "security",
+      "event_slug": "getsmart-data-breach"
+    },
+    {
+      "id": 989983,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 989982,
+      "label": "security",
+      "event_slug": "elandmall-chatbot-breach"
+    },
+    {
+      "id": 990733,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 990035,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 990034,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 990033,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 990556,
+      "label": "security",
+      "event_slug": "kyobo-sec-data-breach"
+    },
+    {
+      "id": 990032,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 991258,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 991257,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 991747,
+      "label": "security",
+      "event_slug": "kakao-cloud-data-breach"
+    },
+    {
+      "id": 991994,
+      "label": "security",
+      "event_slug": "lg-cns-data-breach"
+    },
+    {
+      "id": 993549,
+      "label": "security",
+      "event_slug": "dongwon-fnb-call-center-breach"
+    },
+    {
+      "id": 993695,
+      "label": "security",
+      "event_slug": "dongwon-fnb-call-center-breach"
+    },
+    {
+      "id": 994804,
+      "label": "security",
+      "event_slug": "save-the-children-data-breach"
+    }
+  ]
+}
