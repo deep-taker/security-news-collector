@@ -1,0 +1,600 @@
+{
+  "date": "2026-12-28",
+  "edition": "pm",
+  "briefing_path": "briefings/2026-12-28-pm.md",
+  "stats": {
+    "candidates": 101,
+    "security": 48,
+    "trend": 20,
+    "pr": 23,
+    "column": 4,
+    "not_security": 6,
+    "events": 11
+  },
+  "events": [
+    {
+      "slug": "kyobo-sec-data-breach",
+      "title": "교보증권 홈페이지 비로그인 조회 서비스 해킹으로 개인정보 유출",
+      "category": "침해사고",
+      "summary": "교보증권 홈페이지 비로그인 조회 서비스에 외부 IP가 반복 접속해 고객과 임직원 992명의 개인정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "webzen-global-data-breach",
+      "title": "웹젠 모바일 및 PC 글로벌 게임 서비스 개인정보 유출",
+      "category": "침해사고",
+      "summary": "웹젠의 뮤 모나크와 뮤 온라인 글로벌 서비스에서 외부 침입으로 계정 정보와 IP 주소 등 개인정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "kpn-smart-rpa-breach",
+      "title": "한국결제네트웍스 스마트RPA 시스템 해킹으로 거래정보 유출",
+      "category": "침해사고",
+      "summary": "한국결제네트웍스 가맹점 중계 시스템이 외부 해킹을 받아 카드번호와 유효기간 등 거래정보 35만여 건이 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "gc-green-cross-data-breach",
+      "title": "GC녹십자 신약 개발 및 제조공정 기술자료 해킹 유출 주장",
+      "category": "침해사고",
+      "summary": "랜섬웨어 조직 인크랜섬이 GC녹십자 내부 문서 1.72TB 규모를 탈취했다고 주장하며 관련 파일을 공개함",
+      "cves": []
+    },
+    {
+      "slug": "friendly-ai-data-breach",
+      "title": "프렌들리AI 오픈소스 취약점 악용으로 고객 정보 유출",
+      "category": "침해사고",
+      "summary": "프렌들리AI가 외부 오픈소스 소프트웨어 취약점을 악용한 해킹으로 고객 생성형 AI 플랫폼 정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "cu-school-data-breach",
+      "title": "편의점 CU 점포 관리 앱 서버 외부 침입으로 개인정보 유출",
+      "category": "침해사고",
+      "summary": "편의점 CU의 점포 관리 앱 CU스쿨 서버에 외부 침입이 발생해 점주와 근무자 4만 8000여 명의 개인정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "dongwon-fnb-call-center-breach",
+      "title": "동원F&B 콜센터 위탁업체 서버 해킹으로 고객 전화번호 유출",
+      "category": "침해사고",
+      "summary": "동원F&B의 콜센터 대행사 서버에 외부 공격자가 침입해 고객 전화번호 5168개가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "toss-nightfall-breach",
+      "title": "미국 보안업체 나이트폴 해킹으로 토스 임직원 정보 유출",
+      "category": "침해사고",
+      "summary": "미국 보안기업 나이트폴 해킹 여파로 토스 계열사와 제휴사 임직원 개인정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "yonsei-univ-ransomware-breach",
+      "title": "연세대학교, 랜섬웨어 추정 해킹으로 홈페이지 접속 장애 발생",
+      "category": "침해사고",
+      "summary": "연세대학교가 두 달 만에 랜섬웨어 추정 해킹을 당해 대표 홈페이지와 학사정보시스템 접속이 마비됨",
+      "cves": []
+    },
+    {
+      "slug": "lg-cns-data-breach",
+      "title": "LG CNS 및 위탁 서비스 외부 침해로 개인정보 유출",
+      "category": "침해사고",
+      "summary": "LG CNS의 기업용 서비스 기술지원 시스템에 외부 불법 접근이 발생해 투썸플레이스 등 다수 고객사 임직원 정보 유출",
+      "cves": []
+    },
+    {
+      "slug": "coinbase-vendor-data-breach",
+      "title": "코인베이스 외부 신원 확인 업체 해킹으로 고객 개인정보 유출",
+      "category": "침해사고",
+      "summary": "암호화폐 거래소 코인베이스의 외부 신원 확인 협력사 오텐틱스가 해킹당해 고객의 신분증 사진과 개인정보가 유출됨",
+      "cves": []
+    }
+  ],
+  "labels": [
+    {
+      "id": 989964,
+      "label": "security",
+      "event_slug": "kyobo-sec-data-breach"
+    },
+    {
+      "id": 987418,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 987541,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 987540,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 986932,
+      "label": "security",
+      "event_slug": "webzen-global-data-breach"
+    },
+    {
+      "id": 986496,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 987122,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 987070,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 987069,
+      "label": "security",
+      "event_slug": "toss-nightfall-breach"
+    },
+    {
+      "id": 987419,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 986927,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 987020,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 986493,
+      "label": "security",
+      "event_slug": "webzen-global-data-breach"
+    },
+    {
+      "id": 986492,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 986490,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 986915,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 986391,
+      "label": "security",
+      "event_slug": "yonsei-univ-ransomware-breach"
+    },
+    {
+      "id": 986390,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 986439,
+      "label": "security",
+      "event_slug": "kpn-smart-rpa-breach"
+    },
+    {
+      "id": 986389,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 987584,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 987583,
+      "label": "security",
+      "event_slug": "gc-green-cross-data-breach"
+    },
+    {
+      "id": 988219,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 988161,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 988218,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 988645,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 987630,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 988142,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 988739,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 987629,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 987582,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 987581,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 987580,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 988738,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 987628,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 988127,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 988318,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 988316,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 988125,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 988682,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 988313,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 987627,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 987626,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 988215,
+      "label": "security",
+      "event_slug": "friendly-ai-data-breach"
+    },
+    {
+      "id": 987625,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 988122,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 987579,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 988681,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 987578,
+      "label": "security",
+      "event_slug": "kyobo-sec-data-breach"
+    },
+    {
+      "id": 987577,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 988353,
+      "label": "security",
+      "event_slug": "cu-school-data-breach"
+    },
+    {
+      "id": 988120,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 988350,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 988109,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 988108,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 988107,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 988103,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 987576,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 987575,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 988782,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 988101,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 988613,
+      "label": "security",
+      "event_slug": "cu-school-data-breach"
+    },
+    {
+      "id": 988100,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 988781,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 989950,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 989483,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 988780,
+      "label": "security",
+      "event_slug": "lg-cns-data-breach"
+    },
+    {
+      "id": 989426,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 988778,
+      "label": "security",
+      "event_slug": "coinbase-vendor-data-breach"
+    },
+    {
+      "id": 988779,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 989946,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 989947,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 989948,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 989949,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 988829,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 989325,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 989324,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 988879,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 989318,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 988828,
+      "label": "security",
+      "event_slug": "gc-green-cross-data-breach"
+    },
+    {
+      "id": 989522,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 989896,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 988777,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 988827,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 989892,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 989945,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 988826,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 988825,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 989558,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 988776,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 989556,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 989823,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 988775,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 989886,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 988774,
+      "label": "security",
+      "event_slug": "cu-school-data-breach"
+    },
+    {
+      "id": 989554,
+      "label": "security",
+      "event_slug": "dongwon-fnb-call-center-breach"
+    },
+    {
+      "id": 988773,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 988824,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 988823,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 989820,
+      "label": "security",
+      "event_slug": "dongwon-fnb-call-center-breach"
+    },
+    {
+      "id": 989557,
+      "label": "security",
+      "event_slug": null
+    }
+  ]
+}
