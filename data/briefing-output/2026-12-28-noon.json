@@ -1,0 +1,387 @@
+{
+  "date": "2026-12-28",
+  "edition": "noon",
+  "briefing_path": "briefings/2026-12-28-noon.md",
+  "stats": {
+    "candidates": 68,
+    "security": 42,
+    "trend": 4,
+    "pr": 14,
+    "column": 2,
+    "not_security": 6,
+    "events": 4
+  },
+  "events": [
+    {
+      "slug": "lg-cns-data-breach",
+      "title": "LG CNS 및 위탁 서비스 외부 침해로 개인정보 유출",
+      "category": "침해사고",
+      "summary": "LG CNS의 기업용 서비스 기술지원 시스템에 외부 불법 접근이 발생해 투썸플레이스 등 다수 고객사 임직원 정보 유출",
+      "cves": []
+    },
+    {
+      "slug": "gc-green-cross-data-breach",
+      "title": "GC녹십자 신약 개발 및 제조공정 기술자료 해킹 유출 주장",
+      "category": "침해사고",
+      "summary": "랜섬웨어 조직 INC 랜섬이 GC녹십자의 신약 개발 및 의약품 제조공정 기술자료 등 1.72TB 규모 데이터를 탈취했다고 주장",
+      "cves": []
+    },
+    {
+      "slug": "fss-crypto-exchange-hacking-hotline",
+      "title": "금융감독원, 가상자산 거래소 해킹 협박 대응 긴급 보고 핫라인 구축",
+      "category": "정책·제도",
+      "summary": "금융감독원이 가상자산 거래소를 향한 잇따른 해킹 협박에 대응하기 위해 침해사고 예방용 긴급 핫라인을 구축함",
+      "cves": []
+    },
+    {
+      "slug": "north-korea-ai-cybercrime",
+      "title": "북한 연계 해커 조직, AI를 범죄 전반에 악용해 가상화폐 탈취",
+      "category": "AI보안",
+      "summary": "북한 연계 해커 조직이 피해자 유인부터 데이터 분석까지 범행 전반에 미국산 AI를 활용해 가상화폐를 탈취함",
+      "cves": []
+    }
+  ],
+  "labels": [
+    {
+      "id": 982977,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 984011,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 982976,
+      "label": "security",
+      "event_slug": "lg-cns-data-breach"
+    },
+    {
+      "id": 983055,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 984008,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 983950,
+      "label": "security",
+      "event_slug": "north-korea-ai-cybercrime"
+    },
+    {
+      "id": 982975,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 983949,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 982974,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 982973,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 982972,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 983453,
+      "label": "security",
+      "event_slug": "lg-cns-data-breach"
+    },
+    {
+      "id": 982971,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 982970,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 983945,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 984630,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 984631,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 985162,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 984115,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 984065,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 984841,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 984617,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 984613,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 984611,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 984838,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 984835,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 984608,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 985324,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 984601,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 985815,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 985812,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 986311,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 986026,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 985323,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 985271,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 985806,
+      "label": "security",
+      "event_slug": "lg-cns-data-breach"
+    },
+    {
+      "id": 985322,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 985987,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 986307,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 985321,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 985983,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 986304,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 985982,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 986306,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 985803,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 985797,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 985972,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 985971,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 985270,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 985967,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 986293,
+      "label": "security",
+      "event_slug": null,
+      "line": "게임사 웹젠의 뮤 모나크와 뮤 온라인 글로벌 서비스에서 잇따라 개인정보 유출 사고가 발생했다."
+    },
+    {
+      "id": 985269,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 986024,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 985362,
+      "label": "security",
+      "event_slug": "fss-crypto-exchange-hacking-hotline"
+    },
+    {
+      "id": 985320,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 985319,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 986277,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 986337,
+      "label": "security",
+      "event_slug": "lg-cns-data-breach"
+    },
+    {
+      "id": 986017,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 986016,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 985360,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 986332,
+      "label": "security",
+      "event_slug": "gc-green-cross-data-breach"
+    },
+    {
+      "id": 985219,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 985776,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 986010,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 986331,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 986330,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 985771,
+      "label": "security",
+      "event_slug": null
+    }
+  ]
+}
