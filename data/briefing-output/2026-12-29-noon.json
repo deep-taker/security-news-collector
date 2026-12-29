@@ -1,0 +1,298 @@
+{
+  "date": "2026-12-29",
+  "edition": "noon",
+  "briefing_path": "briefings/2026-12-29-noon.md",
+  "stats": {
+    "candidates": 49,
+    "security": 21,
+    "trend": 13,
+    "pr": 9,
+    "column": 3,
+    "not_security": 3,
+    "events": 5
+  },
+  "events": [
+    {
+      "slug": "kakao-cloud-data-breach",
+      "title": "카카오클라우드 관리자 계정 탈취 및 개인정보 유출",
+      "category": "침해사고",
+      "summary": "카카오클라우드가 외부 비정상 접근으로 관리자 계정이 탈취되며 이용자 개인정보와 인증정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "getsmart-data-breach",
+      "title": "교육 플랫폼 겟스마트 해킹으로 사번과 직급 등 개인정보 유출",
+      "category": "침해사고",
+      "summary": "GS25 등 100여 개 기업이 이용하는 교육 플랫폼 겟스마트 해킹으로 사번과 직급 등 개인정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "dongwon-fnb-call-center-breach",
+      "title": "동원F&B 콜센터 위탁업체 서버 해킹으로 고객 전화번호 유출",
+      "category": "침해사고",
+      "summary": "동원F&B의 콜센터 위탁업체 매트릭스클라우드 서버가 해킹당해 고객 전화번호 5168건이 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "kyobo-sec-data-breach",
+      "title": "교보증권 홈페이지 비로그인 조회 서비스 해킹으로 개인정보 유출",
+      "category": "침해사고",
+      "summary": "교보증권 홈페이지 비로그인 조회 서비스에 외부 IP가 반복 접속해 고객과 임직원 992명의 개인정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "north-korea-ai-cybercrime",
+      "title": "북한 연계 해커 조직, AI를 범죄 전반에 악용해 가상화폐 탈취",
+      "category": "AI보안",
+      "summary": "북한 연계 해커 조직이 피해자 유인부터 데이터 분석까지 범행 전반에 미국산 AI를 활용해 가상화폐를 탈취함",
+      "cves": []
+    }
+  ],
+  "labels": [
+    {
+      "id": 1000592,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 999556,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 998151,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 997238,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 998219,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 998216,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 998409,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 998833,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 998834,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 998835,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 998324,
+      "label": "security",
+      "event_slug": "kakao-cloud-data-breach"
+    },
+    {
+      "id": 998827,
+      "label": "security",
+      "event_slug": "north-korea-ai-cybercrime"
+    },
+    {
+      "id": 998818,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 998273,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 999370,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 998323,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 998815,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 998322,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 999368,
+      "label": "security",
+      "event_slug": "kakao-cloud-data-breach"
+    },
+    {
+      "id": 999305,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 998809,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 998272,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 999532,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1000593,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 999531,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 999530,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 1000210,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 1000209,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 999529,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 999432,
+      "label": "security",
+      "event_slug": "dongwon-fnb-call-center-breach"
+    },
+    {
+      "id": 1000568,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 1000225,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 999431,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 999430,
+      "label": "security",
+      "event_slug": "getsmart-data-breach"
+    },
+    {
+      "id": 999528,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 999527,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 999429,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 999428,
+      "label": "security",
+      "event_slug": "dongwon-fnb-call-center-breach"
+    },
+    {
+      "id": 1000566,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 1000196,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 1000554,
+      "label": "security",
+      "event_slug": "kyobo-sec-data-breach"
+    },
+    {
+      "id": 1000553,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 999575,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 999992,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 1000546,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 999478,
+      "label": "security",
+      "event_slug": "kakao-cloud-data-breach"
+    },
+    {
+      "id": 1000135,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 999477,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 999427,
+      "label": "security",
+      "event_slug": "kakao-cloud-data-breach"
+    }
+  ]
+}
