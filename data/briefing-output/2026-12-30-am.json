@@ -1,0 +1,413 @@
+{
+  "date": "2026-12-30",
+  "edition": "am",
+  "briefing_path": "briefings/2026-12-30-am.md",
+  "stats": {
+    "candidates": 55,
+    "security": 27,
+    "trend": 2,
+    "pr": 16,
+    "column": 4,
+    "not_security": 6,
+    "events": 15
+  },
+  "events": [
+    {
+      "slug": "mattrix-cloud-breach",
+      "title": "콜센터 솔루션 업체 매트릭스클라우드 서버 해킹으로 고객 정보 유출",
+      "category": "침해사고",
+      "summary": "콜센터 위탁업체 매트릭스클라우드 서버 해킹으로 동원F&B, 오뚜기에 이어 팔도와 매일유업 등 고객 정보 유출 발생",
+      "cves": []
+    },
+    {
+      "slug": "anthropic-claude-desktop-privacy-issue",
+      "title": "앤트로픽, 클로드 데스크톱 앱의 PC 정보 수집 논란에 테스트 중단",
+      "category": "개인정보",
+      "summary": "앤트로픽이 클로드 데스크톱 앱을 통해 이용자 PC의 하드웨어와 보안 설정을 점검하던 테스트 중단",
+      "cves": []
+    },
+    {
+      "slug": "toss-securities-data-breach",
+      "title": "토스증권 설문 관리 오류로 임직원 및 거래처 개인정보 유출",
+      "category": "침해사고",
+      "summary": "토스증권 사내 업무 설문 관리 과정에서 시스템 연동 오류가 발생해 임직원과 거래처 등 997명의 개인정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "apr-customer-service-access",
+      "title": "에이피알, 고객상담 서비스 인증정보 유출로 개인정보 영향 조사",
+      "category": "침해사고",
+      "summary": "에이피알이 외부 고객상담 서비스 연동 인증정보 유출을 파악하고 개인정보 유출 여부를 조사 중",
+      "cves": []
+    },
+    {
+      "slug": "hotsisner-file-upload-breach",
+      "title": "동대문엽기떡볶이 웹 서버 파일 업로드 공격으로 개인정보 유출",
+      "category": "침해사고",
+      "summary": "동대문엽기떡볶이 운영사가 웹 서버 파일 업로드 공격으로 회원 개인정보 유출 가능성을 확인하고 조사 중",
+      "cves": []
+    },
+    {
+      "slug": "fss-crypto-exchange-hacking-hotline",
+      "title": "금융감독원, 가상자산 거래소 해킹 협박 대응 긴급 보고 핫라인 구축",
+      "category": "정책·제도",
+      "summary": "금융감독원이 한 금융회사의 해킹 시도 탐지 정보를 전 금융권에 실시간 공유하는 체계를 가동함",
+      "cves": []
+    },
+    {
+      "slug": "naver-cloud-data-breach",
+      "title": "네이버클라우드 공공 클라우드 서비스 해킹으로 관리자 정보 유출",
+      "category": "정책·제도",
+      "summary": "과기정통부가 주요 클라우드 사업자 침해사고와 관련해 업계 전반의 보안 현장 점검에 나선다",
+      "cves": []
+    },
+    {
+      "slug": "government-cybersecurity-comprehensive-measures",
+      "title": "정부, AI 해킹 대응 및 과징금 강화 등 사이버보안 종합대책 발표",
+      "category": "정책·제도",
+      "summary": "정부가 공공부문의 개인정보 보호 전담인력을 총 402명 확충하여 기존 대비 두 배 가까이 늘렸다",
+      "cves": []
+    },
+    {
+      "slug": "belgium-fwb-cyber-incident",
+      "title": "벨기에 프랑스어권 정부, 중대한 사이버 보안 사고 발생",
+      "category": "침해사고",
+      "summary": "벨기에 프랑스어권 정부는 중대한 사이버 보안 사고가 발생하여 주요 전산 서비스에 차질이 빚어졌다고 밝혔다",
+      "cves": []
+    },
+    {
+      "slug": "neowiz-pmang-cloud-breach",
+      "title": "네오위즈 피망, 클라우드 접근 키 악용으로 이용자 정보 유출",
+      "category": "침해사고",
+      "summary": "네오위즈는 피망 포털에서 클라우드 접근 키를 악용한 외부 무단 접근으로 이용자 개인정보가 유출됐다",
+      "cves": []
+    },
+    {
+      "slug": "glowpick-data-breach",
+      "title": "뷰티 플랫폼 글로우픽, 접근통제 미비로 개인정보 추가 유출",
+      "category": "침해사고",
+      "summary": "뷰티 플랫폼 글로우픽에서 접근통제 미비로 고객 8만3858명의 개인정보가 추가 유출된 것으로 확인됐다",
+      "cves": []
+    },
+    {
+      "slug": "ministry-of-justice-immigration-breach",
+      "title": "법무부 출입국 관련 홈페이지 잇따라 해킹당해 개인정보 유출",
+      "category": "침해사고",
+      "summary": "법무부 출입국 관련 홈페이지 3곳이 잇따라 해킹당해 외국인 개인정보 약 39만8000건이 유출됐다",
+      "cves": []
+    },
+    {
+      "slug": "open-ssh-auth-bypass-vuln",
+      "title": "이탈리아 국가사이버보안청, 오픈SSH 인증 우회 취약점 경보 발령",
+      "category": "취약점",
+      "summary": "이탈리아 국가사이버보안청, 오픈SSH 인증 우회 취약점에 심각도 높음 경보 발령",
+      "cves": []
+    },
+    {
+      "slug": "japan-digital-agency-breach",
+      "title": "일본 마이나포털 전자민원 시스템 침해로 개인정보 유출 가능성",
+      "category": "침해사고",
+      "summary": "일본 디지털청, 공공 파일 공유 서비스 GSS에서 약 6만 건의 유출 우려 발생",
+      "cves": []
+    },
+    {
+      "slug": "north-korea-ai-cybercrime",
+      "title": "북한 연계 해커 조직, AI를 범죄 전반에 악용해 가상화폐 탈취",
+      "category": "AI보안",
+      "summary": "북한 연계 해커 조직이 피해자 유인부터 데이터 분석까지 범행 전반에 미국산 AI를 활용해 가상화폐를 탈취함",
+      "cves": []
+    }
+  ],
+  "labels": [
+    {
+      "id": 1004198,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 1004220,
+      "label": "security",
+      "event_slug": "anthropic-claude-desktop-privacy-issue"
+    },
+    {
+      "id": 1004189,
+      "label": "security",
+      "event_slug": "north-korea-ai-cybercrime"
+    },
+    {
+      "id": 1004190,
+      "label": "security",
+      "event_slug": "toss-securities-data-breach"
+    },
+    {
+      "id": 1004219,
+      "label": "security",
+      "event_slug": "north-korea-ai-cybercrime"
+    },
+    {
+      "id": 1004150,
+      "label": "security",
+      "event_slug": "mattrix-cloud-breach"
+    },
+    {
+      "id": 1004153,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 1004152,
+      "label": "security",
+      "event_slug": "apr-customer-service-access"
+    },
+    {
+      "id": 1005329,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 1004218,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 1004217,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 1004216,
+      "label": "security",
+      "event_slug": "hotsisner-file-upload-breach"
+    },
+    {
+      "id": 1004158,
+      "label": "security",
+      "event_slug": "fss-crypto-exchange-hacking-hotline"
+    },
+    {
+      "id": 1004981,
+      "label": "security",
+      "event_slug": "naver-cloud-data-breach"
+    },
+    {
+      "id": 1004215,
+      "label": "security",
+      "event_slug": "government-cybersecurity-comprehensive-measures"
+    },
+    {
+      "id": 1004214,
+      "label": "security",
+      "event_slug": "belgium-fwb-cyber-incident"
+    },
+    {
+      "id": 1004156,
+      "label": "security",
+      "event_slug": "government-cybersecurity-comprehensive-measures"
+    },
+    {
+      "id": 1005026,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 1004980,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 1005323,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 1004213,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 1004268,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1004267,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 1004316,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 1004266,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 1004265,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 1004352,
+      "label": "security",
+      "event_slug": "naver-cloud-data-breach"
+    },
+    {
+      "id": 1004315,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 1004212,
+      "label": "security",
+      "event_slug": "neowiz-pmang-cloud-breach"
+    },
+    {
+      "id": 1005320,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 1004802,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 1004264,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 1005023,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 1004314,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 1004313,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 1004263,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1005020,
+      "label": "security",
+      "event_slug": "anthropic-claude-desktop-privacy-issue"
+    },
+    {
+      "id": 1004312,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 1004262,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 1004919,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1004971,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 1004794,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 1005495,
+      "label": "security",
+      "event_slug": "glowpick-data-breach"
+    },
+    {
+      "id": 1005494,
+      "label": "security",
+      "event_slug": "ministry-of-justice-immigration-breach"
+    },
+    {
+      "id": 1006250,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 1007481,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 1007480,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 1007479,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1007511,
+      "label": "security",
+      "event_slug": "government-cybersecurity-comprehensive-measures"
+    },
+    {
+      "id": 1007509,
+      "label": "security",
+      "event_slug": "naver-cloud-data-breach"
+    },
+    {
+      "id": 1008696,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1009142,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 1009884,
+      "label": "security",
+      "event_slug": "japan-digital-agency-breach"
+    },
+    {
+      "id": 1011073,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1011072,
+      "label": "security",
+      "event_slug": "open-ssh-auth-bypass-vuln"
+    }
+  ],
+  "security_events": [
+    {
+      "name": "AI 기반 자동화 침투 테스트 프레임워크 ARTEX 실전 교육",
+      "start_date": "2027-01-07",
+      "end_date": null,
+      "place": "서울 양재 aT센터",
+      "organizer": "스텔스모어",
+      "url": null,
+      "major": false,
+      "note": null,
+      "article_ids": [
+        1004268
+      ]
+    }
+  ]
+}
