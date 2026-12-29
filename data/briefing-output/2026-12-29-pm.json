@@ -1,0 +1,504 @@
+{
+  "date": "2026-12-29",
+  "edition": "pm",
+  "briefing_path": "briefings/2026-12-29-pm.md",
+  "stats": {
+    "candidates": 86,
+    "security": 60,
+    "trend": 6,
+    "pr": 10,
+    "column": 2,
+    "not_security": 8,
+    "events": 8
+  },
+  "events": [
+    {
+      "slug": "mattrix-cloud-breach",
+      "title": "콜센터 솔루션 업체 매트릭스클라우드 서버 해킹으로 고객 정보 유출",
+      "category": "침해사고",
+      "summary": "동원F&B에 이어 오뚜기와 오뚜기라면의 콜센터 위탁 서버가 해킹당해 고객 전화번호 등 개인정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "nhn-cloud-isms-p-issue",
+      "title": "NHN클라우드 해킹 신고 당일 보안인증 갱신으로 실효성 논란",
+      "category": "정책·제도",
+      "summary": "NHN클라우드가 해킹 피해를 신고한 이튿날 ISMS-P 인증을 갱신하면서 정부 보안인증 제도의 실효성이 도마에 올름",
+      "cves": []
+    },
+    {
+      "slug": "toss-securities-data-breach",
+      "title": "토스증권 설문 관리 오류로 임직원 및 거래처 개인정보 유출",
+      "category": "침해사고",
+      "summary": "토스증권 사내 업무 설문 관리 과정에서 시스템 연동 오류가 발생해 임직원과 거래처 등 997명의 개인정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "riss-malware-breach",
+      "title": "학술연구정보서비스(RISS) 홈페이지 악성코드 삽입으로 개인정보 유출",
+      "category": "침해사고",
+      "summary": "한국교육학술정보원이 운영하는 RISS 홈페이지에 외부 공격자가 악성코드를 삽입해 회원 정보와 소셜 로그인 정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "medistaff-data-breach",
+      "title": "의료인 커뮤니티 메디스태프 시스템 취약점 악용 개인정보 유출",
+      "category": "침해사고",
+      "summary": "의료인 커뮤니티 메디스태프가 외부 공격자의 시스템 취약점 악용으로 회원 계정 정보가 대량 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "samsung-sds-netherlands-leak",
+      "title": "랜섬웨어 조직 하이플록, 삼성SDS 네덜란드 법인 탈취 자료 공개",
+      "category": "침해사고",
+      "summary": "삼성그룹을 해킹했다고 주장한 랜섬웨어 조직 하이플록이 협상 결렬을 이유로 삼성SDS 네덜란드 물류법인 관련 내부 문서를 공개함",
+      "cves": []
+    },
+    {
+      "slug": "global-semiconductor-ransomware-claim",
+      "title": "랜섬웨어 조직 더 젠틀맨, TSMC·AMD 등 글로벌 반도체 기업 해킹 주장",
+      "category": "악성코드·랜섬웨어",
+      "summary": "랜섬웨어 조직 더 젠틀맨이 TSMC와 AMD 등 글로벌 반도체 기업과 후공정 기업들을 무더기로 해킹했다고 주장함",
+      "cves": []
+    },
+    {
+      "slug": "lg-uplus-server-discard-investigation",
+      "title": "경찰, LG유플러스 해킹 의심 서버 폐기 의혹 최종 법리 검토",
+      "category": "침해사고",
+      "summary": "경찰이 LG유플러스의 해킹 의심 서버 폐기 의혹과 관련해 최종 법리 검토에 착수함",
+      "cves": []
+    }
+  ],
+  "labels": [
+    {
+      "id": 1003106,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 1002874,
+      "label": "security",
+      "event_slug": "lg-uplus-server-discard-investigation"
+    },
+    {
+      "id": 1001281,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1001193,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 1001189,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 1001680,
+      "label": "security",
+      "event_slug": "mattrix-cloud-breach"
+    },
+    {
+      "id": 1001188,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1000711,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 1001740,
+      "label": "security",
+      "event_slug": "global-semiconductor-ransomware-claim"
+    },
+    {
+      "id": 1000612,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1001185,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 1000710,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1001678,
+      "label": "security",
+      "event_slug": "nhn-cloud-isms-p-issue"
+    },
+    {
+      "id": 1001739,
+      "label": "security",
+      "event_slug": "lg-uplus-server-discard-investigation"
+    },
+    {
+      "id": 1001177,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 1001175,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1001677,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1000748,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1001173,
+      "label": "security",
+      "event_slug": "lg-uplus-server-discard-investigation"
+    },
+    {
+      "id": 1000611,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1000709,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1001165,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1001275,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1000610,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1000609,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 1001408,
+      "label": "security",
+      "event_slug": "mattrix-cloud-breach"
+    },
+    {
+      "id": 1002401,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1001811,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1001810,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1002395,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1002394,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 1002388,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 1002381,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1002377,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1001809,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 1002519,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 1002371,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1002605,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 1002370,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 1002518,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1002602,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 1002927,
+      "label": "security",
+      "event_slug": "samsung-sds-netherlands-leak"
+    },
+    {
+      "id": 1002368,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 1003695,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1002364,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 1002599,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1001808,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1001807,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1004108,
+      "label": "security",
+      "event_slug": "mattrix-cloud-breach"
+    },
+    {
+      "id": 1001938,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 1001899,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1001806,
+      "label": "security",
+      "event_slug": "toss-securities-data-breach"
+    },
+    {
+      "id": 1002864,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 1001805,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1002516,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1001804,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1002358,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1004104,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1002514,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1002357,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1003693,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 1001803,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 1004102,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1001802,
+      "label": "security",
+      "event_slug": "medistaff-data-breach"
+    },
+    {
+      "id": 1001801,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 1001800,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1001799,
+      "label": "security",
+      "event_slug": "mattrix-cloud-breach"
+    },
+    {
+      "id": 1004101,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1003139,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1002989,
+      "label": "security",
+      "event_slug": "riss-malware-breach"
+    },
+    {
+      "id": 1002988,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 1002987,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 1003131,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1003089,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 1003755,
+      "label": "security",
+      "event_slug": "nhn-cloud-isms-p-issue"
+    },
+    {
+      "id": 1003753,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 1004096,
+      "label": "security",
+      "event_slug": "toss-securities-data-breach"
+    },
+    {
+      "id": 1003749,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1003127,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1003688,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1003687,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1003088,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1004088,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1003739,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1003087,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1003565,
+      "label": "not_security",
+      "event_slug": null
+    }
+  ]
+}
