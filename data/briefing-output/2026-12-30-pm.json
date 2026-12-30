@@ -1,0 +1,410 @@
+{
+  "date": "2026-12-30",
+  "edition": "pm",
+  "briefing_path": "briefings/2026-12-30-pm.md",
+  "stats": {
+    "candidates": 70,
+    "security": 31,
+    "trend": 8,
+    "pr": 17,
+    "column": 2,
+    "not_security": 12,
+    "events": 6
+  },
+  "events": [
+    {
+      "slug": "neowiz-pmang-cloud-breach",
+      "title": "네오위즈 피망, 클라우드 접근 키 악용으로 이용자 정보 유출",
+      "category": "침해사고",
+      "summary": "네오위즈가 운영하는 게임 포털 피망에서 외부 무단 접근으로 회원 5만6926명의 개인정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "google-gemini-code-breach",
+      "title": "구글, 해킹으로 제미나이 4 모델 코드 유출",
+      "category": "취약점",
+      "summary": "구글이 시험 환경에 발생한 해킹으로 제미나이 4 하이드로젠과 카본 모델의 일부 코드를 탈취당함",
+      "cves": []
+    },
+    {
+      "slug": "government-cybersecurity-comprehensive-measures",
+      "title": "정부, AI 해킹 대응 및 과징금 강화 등 사이버보안 종합대책 발표",
+      "category": "정책·제도",
+      "summary": "정부가 사이버 보안 컨트롤타워인 사이버안보처 신설을 추진하고 공공기관 상담사의 AI 에이전트 응대 기준을 발표함",
+      "cves": []
+    },
+    {
+      "slug": "cu-school-data-breach",
+      "title": "편의점 CU 점포 관리 앱 서버 외부 침입으로 개인정보 유출",
+      "category": "침해사고",
+      "summary": "편의점 CU의 점포 관리 앱 CU스쿨 서버에 외부 침입이 발생해 점주와 근무자 4만 8000여 명의 개인정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "mattrix-cloud-breach",
+      "title": "콜센터 솔루션 업체 매트릭스클라우드 서버 해킹으로 고객 정보 유출",
+      "category": "침해사고",
+      "summary": "콜센터 위탁업체 매트릭스클라우드 서버 해킹으로 동원F&B, 오뚜기에 이어 팔도와 매일유업 등 고객 정보 유출 발생",
+      "cves": []
+    },
+    {
+      "slug": "anthropic-claude-desktop-privacy-issue",
+      "title": "앤트로픽, 클로드 데스크톱 앱의 PC 정보 수집 논란에 테스트 중단",
+      "category": "개인정보",
+      "summary": "앤트로픽이 클로드 데스크톱 앱을 통해 이용자 PC의 하드웨어와 보안 설정을 점검하던 테스트 중단",
+      "cves": []
+    }
+  ],
+  "labels": [
+    {
+      "id": 1016098,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 1018162,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 1017330,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 1015114,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1015155,
+      "label": "security",
+      "event_slug": "neowiz-pmang-cloud-breach"
+    },
+    {
+      "id": 1015014,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 1015113,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 1015013,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 1015610,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 1015608,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 1016158,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 1015012,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 1015803,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 1015112,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 1015802,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1015150,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1016151,
+      "label": "security",
+      "event_slug": "government-cybersecurity-comprehensive-measures"
+    },
+    {
+      "id": 1016210,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1016211,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 1016212,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 1016213,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1015149,
+      "label": "security",
+      "event_slug": "government-cybersecurity-comprehensive-measures"
+    },
+    {
+      "id": 1015796,
+      "label": "security",
+      "event_slug": "government-cybersecurity-comprehensive-measures"
+    },
+    {
+      "id": 1015066,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 1015065,
+      "label": "security",
+      "event_slug": "cu-school-data-breach"
+    },
+    {
+      "id": 1015064,
+      "label": "security",
+      "event_slug": "mattrix-cloud-breach"
+    },
+    {
+      "id": 1015063,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1015147,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1015062,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1015687,
+      "label": "security",
+      "event_slug": "government-cybersecurity-comprehensive-measures"
+    },
+    {
+      "id": 1015786,
+      "label": "security",
+      "event_slug": "neowiz-pmang-cloud-breach"
+    },
+    {
+      "id": 1016209,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1015738,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 1016264,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 1016263,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 1016262,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 1016903,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1017003,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 1016351,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 1017432,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 1017433,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1016810,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 1016310,
+      "label": "security",
+      "event_slug": "government-cybersecurity-comprehensive-measures"
+    },
+    {
+      "id": 1016261,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1017304,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 1017312,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 1017310,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 1017367,
+      "label": "security",
+      "event_slug": "neowiz-pmang-cloud-breach"
+    },
+    {
+      "id": 1016309,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1017431,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1016787,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 1016260,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1016259,
+      "label": "security",
+      "event_slug": "google-gemini-code-breach"
+    },
+    {
+      "id": 1016778,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 1017576,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 1018615,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 1018562,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1018145,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 1018613,
+      "label": "security",
+      "event_slug": "google-gemini-code-breach"
+    },
+    {
+      "id": 1017430,
+      "label": "security",
+      "event_slug": "anthropic-claude-desktop-privacy-issue"
+    },
+    {
+      "id": 1017429,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 1018611,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 1018560,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 1018198,
+      "label": "security",
+      "event_slug": "neowiz-pmang-cloud-breach"
+    },
+    {
+      "id": 1018197,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 1017428,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1017427,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 1018605,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 1017527,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 1018190,
+      "label": "pr",
+      "event_slug": null
+    }
+  ]
+}
