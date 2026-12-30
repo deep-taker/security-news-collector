@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-31",
+  "edition": "am",
+  "briefing_path": "briefings/2026-12-31-am.md",
+  "stats": {
+    "candidates": 22,
+    "security": 15,
+    "trend": 4,
+    "pr": 0,
+    "column": 0,
+    "not_security": 3,
+    "events": 2
+  },
+  "events": [
+    {
+      "slug": "glowpick-data-breach",
+      "title": "뷰티 플랫폼 글로우픽, 접근통제 미비로 개인정보 추가 유출",
+      "category": "침해사고",
+      "summary": "글로우픽이 기존 해킹 사고 외에 추가 개인정보 유출을 확인하고 사과문 게시",
+      "cves": []
+    },
+    {
+      "slug": "letuin-data-breach",
+      "title": "이공계 취업교육 플랫폼 렛유인 해킹 개인정보 유출",
+      "category": "침해사고",
+      "summary": "렛유인에듀가 운영하는 온라인 교육 플랫폼 렛유인이 외부 해킹으로 개인정보 유출",
+      "cves": []
+    }
+  ],
+  "labels": [
+    {
+      "id": 1019789,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1018665,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1019394,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1018664,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1019448,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1019847,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1019439,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 1019436,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1019385,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 1019435,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1019254,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1018716,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 1019434,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 1018715,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1018714,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1019433,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 1021740,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 1022440,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1024833,
+      "label": "security",
+      "event_slug": "glowpick-data-breach"
+    },
+    {
+      "id": 1024832,
+      "label": "security",
+      "event_slug": "letuin-data-breach"
+    },
+    {
+      "id": 1024831,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 1024830,
+      "label": "security",
+      "event_slug": null
+    }
+  ]
+}
