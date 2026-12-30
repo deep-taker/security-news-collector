@@ -1,0 +1,348 @@
+{
+  "date": "2026-12-30",
+  "edition": "noon",
+  "briefing_path": "briefings/2026-12-30-noon.md",
+  "stats": {
+    "candidates": 60,
+    "security": 37,
+    "trend": 6,
+    "pr": 7,
+    "column": 3,
+    "not_security": 7,
+    "events": 2
+  },
+  "events": [
+    {
+      "slug": "google-gemini-code-breach",
+      "title": "구글, 해킹으로 제미나이 4 모델 코드 유출",
+      "category": "취약점",
+      "summary": "구글이 클라우드 시험 환경에 발생한 해킹으로 제미나이 4 모델 코드를 탈취당함",
+      "cves": []
+    },
+    {
+      "slug": "neowiz-pmang-cloud-breach",
+      "title": "네오위즈 피망, 클라우드 접근 키 악용으로 이용자 정보 유출",
+      "category": "침해사고",
+      "summary": "네오위즈는 피망 포털에서 클라우드 접근 키를 악용한 외부 무단 접근으로 이용자 개인정보가 유출됐다",
+      "cves": []
+    }
+  ],
+  "labels": [
+    {
+      "id": 1012541,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 1013958,
+      "label": "security",
+      "event_slug": "google-gemini-code-breach"
+    },
+    {
+      "id": 1012605,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 1011605,
+      "label": "security",
+      "event_slug": "google-gemini-code-breach"
+    },
+    {
+      "id": 1012538,
+      "label": "security",
+      "event_slug": "google-gemini-code-breach"
+    },
+    {
+      "id": 1012181,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 1012599,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 1012535,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1012131,
+      "label": "security",
+      "event_slug": "google-gemini-code-breach"
+    },
+    {
+      "id": 1013774,
+      "label": "security",
+      "event_slug": "google-gemini-code-breach"
+    },
+    {
+      "id": 1013231,
+      "label": "security",
+      "event_slug": "google-gemini-code-breach"
+    },
+    {
+      "id": 1013230,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1013227,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 1013220,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1012707,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1013215,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1013212,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1013454,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1013451,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 1013450,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 1012757,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 1013449,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1013442,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 1014922,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 1013355,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1013206,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 1013204,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1013203,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1014963,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1014962,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 1013840,
+      "label": "security",
+      "event_slug": "google-gemini-code-breach"
+    },
+    {
+      "id": 1014961,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1014919,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1014632,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1013839,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1014428,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1014908,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1013838,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 1013837,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 1014960,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 1013836,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 1014418,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1013931,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1014957,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1014543,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1014415,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 1013881,
+      "label": "security",
+      "event_slug": "neowiz-pmang-cloud-breach"
+    },
+    {
+      "id": 1013835,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1013834,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 1014954,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 1014395,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 1014593,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 1014633,
+      "label": "security",
+      "event_slug": "google-gemini-code-breach"
+    },
+    {
+      "id": 1013833,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 1014887,
+      "label": "security",
+      "event_slug": "neowiz-pmang-cloud-breach"
+    },
+    {
+      "id": 1013832,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1014385,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1013831,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 1014619,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1014616,
+      "label": "security",
+      "event_slug": null,
+      "line": "금융회사 송금과 결제 업무에 블록체인 기술을 활용할 수 있도록 규제 특례가 추진된다"
+    }
+  ],
+  "security_events": [
+    {
+      "name": "미국 의회 AI 안전성 청문회",
+      "start_date": "2027-02-09",
+      "end_date": null,
+      "place": "미국 의회",
+      "organizer": "미국 하원 에너지상무위원회",
+      "url": null,
+      "major": true,
+      "note": null,
+      "article_ids": [
+        1013204
+      ]
+    }
+  ]
+}
