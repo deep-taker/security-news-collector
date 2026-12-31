@@ -1,0 +1,143 @@
+{
+  "date": "2027-01-01",
+  "edition": "am",
+  "briefing_path": "briefings/2027-01-01-am.md",
+  "stats": {
+    "candidates": 18,
+    "security": 9,
+    "trend": 6,
+    "pr": 1,
+    "column": 1,
+    "not_security": 1,
+    "events": 5
+  },
+  "events": [
+    {
+      "slug": "kfc-korea-data-breach",
+      "title": "KFC코리아 그룹웨어 해킹으로 임직원 정보 유출",
+      "category": "침해사고",
+      "summary": "KFC코리아 사내 그룹웨어가 외부 비인가 접근을 받아 임직원 급여 및 계좌정보 유출",
+      "cves": []
+    },
+    {
+      "slug": "hy-data-breach",
+      "title": "hy 전자서명 시스템 외부 침입으로 개인정보 유출",
+      "category": "침해사고",
+      "summary": "hy의 전자서명 시스템에 외부 비정상적 접근이 발생해 임직원과 매니저 정보 유출",
+      "cves": []
+    },
+    {
+      "slug": "sono-international-data-breach",
+      "title": "소노인터내셔널 내부 설정 오류로 고객 정보 유출",
+      "category": "침해사고",
+      "summary": "소노인터내셔널 시스템 설정 오류로 고객의 입퇴실일과 차량번호 등 개인정보 유출",
+      "cves": []
+    },
+    {
+      "slug": "shinyoung-data-breach",
+      "title": "현대차·기아 협력사 신영 해킹으로 대규모 데이터 탈취 주장",
+      "category": "침해사고",
+      "summary": "자동차 부품사 신영이 해킹 조직의 공격을 받아 5.3TB 규모 데이터가 탈취당함",
+      "cves": []
+    },
+    {
+      "slug": "volvo-korea-data-breach",
+      "title": "볼보자동차코리아 딜러관리시스템 해킹으로 개인정보 유출 우려",
+      "category": "침해사고",
+      "summary": "볼보코리아 딜러관리시스템에 외부 비인가 접근이 발생해 고객 정보 유출 우려 제기",
+      "cves": []
+    }
+  ],
+  "labels": [
+    {
+      "id": 1033685,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 1033684,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 1033106,
+      "label": "security",
+      "event_slug": "kfc-korea-data-breach"
+    },
+    {
+      "id": 1034091,
+      "label": "security",
+      "event_slug": "hy-data-breach"
+    },
+    {
+      "id": 1033734,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 1033057,
+      "label": "security",
+      "event_slug": "sono-international-data-breach"
+    },
+    {
+      "id": 1033056,
+      "label": "security",
+      "event_slug": "kfc-korea-data-breach"
+    },
+    {
+      "id": 1033576,
+      "label": "security",
+      "event_slug": "kfc-korea-data-breach"
+    },
+    {
+      "id": 1033574,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 1034794,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 1037654,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 1034292,
+      "label": "security",
+      "event_slug": "shinyoung-data-breach"
+    },
+    {
+      "id": 1035364,
+      "label": "security",
+      "event_slug": "volvo-korea-data-breach"
+    },
+    {
+      "id": 1037636,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 1037640,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 1037649,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 1039917,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1039915,
+      "label": "security",
+      "event_slug": null
+    }
+  ]
+}
