@@ -1,0 +1,278 @@
+{
+  "date": "2026-12-31",
+  "edition": "pm",
+  "briefing_path": "briefings/2026-12-31-pm.md",
+  "stats": {
+    "candidates": 42,
+    "security": 21,
+    "trend": 9,
+    "pr": 4,
+    "column": 0,
+    "not_security": 8,
+    "events": 5
+  },
+  "events": [
+    {
+      "slug": "google-gemini-code-breach",
+      "title": "구글, 해킹으로 제미나이 4 모델 코드 유출",
+      "category": "취약점",
+      "summary": "구글과 앤트로픽이 테스트 환경에서 AI 모델 관련 코드 침입 시도를 탐지해 차단함",
+      "cves": []
+    },
+    {
+      "slug": "tmaxsoft-data-breach",
+      "title": "티맥스소프트 및 관계사 시스템 비인가 DB 조회",
+      "category": "침해사고",
+      "summary": "티맥스소프트와 관계사 시스템에서 비인가 조회로 사번과 비밀번호 등 개인정보가 유출됨",
+      "cves": []
+    },
+    {
+      "slug": "woolworths-data-breach",
+      "title": "호주 최대 슈퍼 울워스, 해킹으로 8600억원 매출 피해",
+      "category": "침해사고",
+      "summary": "울워스가 대규모 사이버 공격으로 연말 성수기 매출 손실을 입고 온라인 쇼핑 재개를 준비함",
+      "cves": []
+    },
+    {
+      "slug": "lg-cns-data-breach",
+      "title": "LG CNS 및 위탁 서비스 외부 침해로 개인정보 유출",
+      "category": "침해사고",
+      "summary": "LG CNS의 기업용 서비스 기술지원 시스템에 외부 불법 접근이 발생해 투썸플레이스 등 다수 고객사 임직원 정보 유출",
+      "cves": []
+    },
+    {
+      "slug": "microsoft-ai-agent-hacking-investigation",
+      "title": "마이크로소프트, 해커들이 AI 에이전트를 자율 공격에 악용하는 실태 공개",
+      "category": "AI보안",
+      "summary": "마이크로소프트가 해커들이 저비용 AI 에이전트를 활용해 자율적으로 공격을 수행하는 실태를 공개함",
+      "cves": []
+    }
+  ],
+  "labels": [
+    {
+      "id": 1030633,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 1030630,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 1029517,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 1030076,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 1030219,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 1030068,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1030067,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1030277,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 1029617,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 1030217,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1029516,
+      "label": "security",
+      "event_slug": "tmaxsoft-data-breach"
+    },
+    {
+      "id": 1030566,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 1030167,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1031737,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 1031791,
+      "label": "security",
+      "event_slug": "google-gemini-code-breach"
+    },
+    {
+      "id": 1029616,
+      "label": "security",
+      "event_slug": "google-gemini-code-breach"
+    },
+    {
+      "id": 1030296,
+      "label": "security",
+      "event_slug": "woolworths-data-breach"
+    },
+    {
+      "id": 1031217,
+      "label": "security",
+      "event_slug": "microsoft-ai-agent-hacking-investigation"
+    },
+    {
+      "id": 1031215,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1031838,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1031370,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 1031873,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1031780,
+      "label": "security",
+      "event_slug": "woolworths-data-breach"
+    },
+    {
+      "id": 1031779,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1031714,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 1031420,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 1031367,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 1031413,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 1033012,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 1032434,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1031872,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1032638,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 1031924,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 1031923,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1033003,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 1031922,
+      "label": "security",
+      "event_slug": "lg-cns-data-breach"
+    },
+    {
+      "id": 1031921,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1032999,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 1032424,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 1032661,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 1031871,
+      "label": "security",
+      "event_slug": "google-gemini-code-breach"
+    },
+    {
+      "id": 1032004,
+      "label": "security",
+      "event_slug": null
+    }
+  ],
+  "security_events": [
+    {
+      "name": "2027 CISO 조찬세미나",
+      "start_date": "2027-01-01",
+      "end_date": null,
+      "place": "국내",
+      "organizer": "데일리시큐",
+      "url": null,
+      "major": true,
+      "note": null,
+      "article_ids": [
+        1031924
+      ]
+    }
+  ]
+}
