@@ -1,0 +1,358 @@
+{
+  "date": "2026-12-31",
+  "edition": "noon",
+  "briefing_path": "briefings/2026-12-31-noon.md",
+  "stats": {
+    "candidates": 48,
+    "security": 33,
+    "trend": 10,
+    "pr": 2,
+    "column": 1,
+    "not_security": 2,
+    "events": 14
+  },
+  "events": [
+    {
+      "slug": "google-gemini-code-breach",
+      "title": "구글, 해킹으로 제미나이 4 모델 코드 유출",
+      "category": "취약점",
+      "summary": "구글과 앤트로픽이 테스트 환경에서 AI 모델 관련 코드 침입 시도를 탐지해 차단함",
+      "cves": []
+    },
+    {
+      "slug": "tiving-ci-data-breach",
+      "title": "티빙, 1300만여 건 연계정보 유출로 방미통위 과태료 처분",
+      "category": "개인정보",
+      "summary": "티빙이 연계정보 보호 조치 의무 위반으로 과태료 1125만 원과 시정명령을 받음",
+      "cves": []
+    },
+    {
+      "slug": "government-cybersecurity-comprehensive-measures",
+      "title": "정부, AI 해킹 대응 및 과징금 강화 등 사이버보안 종합대책 발표",
+      "category": "정책·제도",
+      "summary": "정부가 핵심 시스템 3000여 개 보안점검과 보안 특화 AI 조기 투입 등 종합대책 발표",
+      "cves": []
+    },
+    {
+      "slug": "sonict-wall-sma-auth-bypass",
+      "title": "소닉월 원격접속 장비 인증 우회 취약점 실제 악용 확인",
+      "category": "취약점",
+      "summary": "소닉월 원격접속 장비 SMA 1000의 관리자 인증 우회 취약점이 실제 공격에 악용됨",
+      "cves": [
+        "CVE-2026-152654"
+      ]
+    },
+    {
+      "slug": "italy-xchanging-financial-breach",
+      "title": "이탈리아 금융권 IT 위탁사 엑스체인징 해킹으로 고객 정보 노출",
+      "category": "침해사고",
+      "summary": "이탈리아 금융 위탁사 시스템 침해로 금융사 약 30곳의 고객 개인정보가 유출될 우려 제기",
+      "cves": []
+    },
+    {
+      "slug": "yellow-umbrella-data-breach",
+      "title": "중소기업중앙회 노란우산 해킹으로 고유식별정보 추가 유출",
+      "category": "침해사고",
+      "summary": "노란우산 해킹 사고 후속 검사에서 주민등록번호와 건강 상담정보 등 추가 유출 확인",
+      "cves": []
+    },
+    {
+      "slug": "webzen-sun-classic-breach",
+      "title": "웹젠 썬 클래식 글로벌 서비스 해킹으로 계정 정보 유출",
+      "category": "침해사고",
+      "summary": "웹젠의 썬 클래식 글로벌 서버에서 비인가 접근으로 아이디와 이메일 등 개인정보 유출",
+      "cves": []
+    },
+    {
+      "slug": "hotsisner-file-upload-breach",
+      "title": "동대문엽기떡볶이 웹 서버 파일 업로드 공격으로 개인정보 유출",
+      "category": "침해사고",
+      "summary": "핫시즈너가 웹서버 파일 업로드 공격을 받아 회원 개인정보 유출 가능성 공지",
+      "cves": []
+    },
+    {
+      "slug": "bgood-b2b-platform-breach",
+      "title": "농축수산물 B2B 플랫폼 비굿 해킹으로 거래처 정보 유출",
+      "category": "침해사고",
+      "summary": "에스앤이컴퍼니의 비굿 플랫폼이 해킹당해 계좌번호와 계약정보 등 유출",
+      "cves": []
+    },
+    {
+      "slug": "riss-malware-breach",
+      "title": "학술연구정보서비스(RISS) 홈페이지 악성코드 삽입으로 개인정보 유출",
+      "category": "침해사고",
+      "summary": "한국교육학술정보원 RISS 홈페이지에 악성코드가 삽입되어 회원 및 소셜 로그인 정보 유출",
+      "cves": []
+    },
+    {
+      "slug": "toss-nightfall-breach",
+      "title": "미국 보안업체 나이트폴 해킹으로 토스 임직원 정보 유출",
+      "category": "침해사고",
+      "summary": "보안기업 나이트폴 인프라 침해로 토스와 싱가포르 엔다우어스 등 고객사 정보 유출",
+      "cves": []
+    },
+    {
+      "slug": "ministry-of-justice-immigration-breach",
+      "title": "법무부 출입국 관련 홈페이지 잇따라 해킹당해 개인정보 유출",
+      "category": "침해사고",
+      "summary": "출입국 관련 홈페이지 해킹으로 개인정보가 유출됨에 따라 법무부가 320억 원 투입해 재구축",
+      "cves": []
+    },
+    {
+      "slug": "kg-steel-data-breach",
+      "title": "KG스틸 사내 시스템 불법 접근으로 개인정보 유출",
+      "category": "침해사고",
+      "summary": "KG스틸의 3개 시스템에서 외부 불법 접근으로 주민등록번호 등 민감정보 유출",
+      "cves": []
+    },
+    {
+      "slug": "apache-syncope-demo-breach",
+      "title": "아파치 싱코프 시연 서버 취약점으로 내부 시스템 침입 발생",
+      "category": "취약점",
+      "summary": "아파치재단이 공개 시연 서버의 취약점을 통해 내부 백업과 인증정보에 접근당함",
+      "cves": []
+    }
+  ],
+  "labels": [
+    {
+      "id": 1027046,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 1026033,
+      "label": "security",
+      "event_slug": "government-cybersecurity-comprehensive-measures"
+    },
+    {
+      "id": 1026032,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1026031,
+      "label": "security",
+      "event_slug": "tiving-ci-data-breach"
+    },
+    {
+      "id": 1026030,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1027048,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1026029,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1026028,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1026027,
+      "label": "security",
+      "event_slug": "sonict-wall-sma-auth-bypass"
+    },
+    {
+      "id": 1026026,
+      "label": "security",
+      "event_slug": "italy-xchanging-financial-breach"
+    },
+    {
+      "id": 1027115,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 1026025,
+      "label": "security",
+      "event_slug": "yellow-umbrella-data-breach"
+    },
+    {
+      "id": 1026643,
+      "label": "security",
+      "event_slug": "google-gemini-code-breach"
+    },
+    {
+      "id": 1028225,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 1028223,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 1028222,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1028221,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1027731,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 1027223,
+      "label": "security",
+      "event_slug": "webzen-sun-classic-breach"
+    },
+    {
+      "id": 1027726,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 1027222,
+      "label": "security",
+      "event_slug": "hotsisner-file-upload-breach"
+    },
+    {
+      "id": 1027221,
+      "label": "security",
+      "event_slug": "bgood-b2b-platform-breach"
+    },
+    {
+      "id": 1027952,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 1027220,
+      "label": "security",
+      "event_slug": "riss-malware-breach"
+    },
+    {
+      "id": 1027716,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1027713,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1027219,
+      "label": "security",
+      "event_slug": "toss-nightfall-breach"
+    },
+    {
+      "id": 1027218,
+      "label": "security",
+      "event_slug": "ministry-of-justice-immigration-breach"
+    },
+    {
+      "id": 1028927,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 1029394,
+      "label": "security",
+      "event_slug": "google-gemini-code-breach"
+    },
+    {
+      "id": 1028345,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1028912,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 1028344,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1029482,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 1028904,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1028898,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 1029466,
+      "label": "security",
+      "event_slug": "government-cybersecurity-comprehensive-measures"
+    },
+    {
+      "id": 1028395,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 1028343,
+      "label": "security",
+      "event_slug": "kg-steel-data-breach"
+    },
+    {
+      "id": 1028394,
+      "label": "security",
+      "event_slug": "apache-syncope-demo-breach"
+    },
+    {
+      "id": 1029462,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1028393,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1028895,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 1028893,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 1028891,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1028476,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1028475,
+      "label": "security",
+      "event_slug": "tiving-ci-data-breach"
+    },
+    {
+      "id": 1029119,
+      "label": "trend",
+      "event_slug": null
+    }
+  ]
+}
