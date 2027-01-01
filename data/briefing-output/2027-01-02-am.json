@@ -1,0 +1,96 @@
+{
+  "date": "2027-01-02",
+  "edition": "am",
+  "briefing_path": "briefings/2027-01-02-am.md",
+  "stats": {
+    "candidates": 10,
+    "security": 4,
+    "trend": 2,
+    "pr": 1,
+    "column": 3,
+    "not_security": 0,
+    "events": 4
+  },
+  "events": [
+    {
+      "slug": "us-states-cyber-emergency",
+      "title": "미국 내 연쇄 사이버 공격으로 5개 주 비상사태 선포",
+      "category": "침해사고",
+      "summary": "미국 내 공공 서비스가 중단되는 연쇄 사이버 공격으로 5개 주가 잇달아 비상사태를 선포함",
+      "cves": []
+    },
+    {
+      "slug": "anthropic-chat-title-leak",
+      "title": "앤트로픽, 클로드 대화 제목 및 위치 정보 외부 유출로 전면 감사",
+      "category": "개인정보",
+      "summary": "앤트로픽이 이용자 대화 제목과 위치 정보를 외부 업체에 잘못 전송해 데이터 수집 실태 전면 감사 착수",
+      "cves": []
+    },
+    {
+      "slug": "seoul-national-univ-mail-breach",
+      "title": "서울대 구글 메일 이용자 개인정보 유출",
+      "category": "침해사고",
+      "summary": "외부 유지보수 업체 해킹으로 서울대 구글 메일 이용자 개인정보 유출",
+      "cves": []
+    },
+    {
+      "slug": "yonsei-univ-ransomware-breach",
+      "title": "연세대학교, 랜섬웨어 추정 해킹으로 홈페이지 접속 장애 발생",
+      "category": "침해사고",
+      "summary": "연세대학교 미래캠퍼스 교내 홈페이지 비인가 접근으로 주민등록번호와 학적정보 유출",
+      "cves": []
+    }
+  ],
+  "labels": [
+    {
+      "id": 1047371,
+      "label": "security",
+      "event_slug": "us-states-cyber-emergency"
+    },
+    {
+      "id": 1047832,
+      "label": "security",
+      "event_slug": "anthropic-chat-title-leak"
+    },
+    {
+      "id": 1047471,
+      "label": "security",
+      "event_slug": "seoul-national-univ-mail-breach"
+    },
+    {
+      "id": 1048624,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 1048524,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 1047974,
+      "label": "security",
+      "event_slug": "yonsei-univ-ransomware-breach"
+    },
+    {
+      "id": 1048430,
+      "label": "column",
+      "event_slug": null
+    },
+    {
+      "id": 1049523,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 1049522,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 1049713,
+      "label": "column",
+      "event_slug": null
+    }
+  ]
+}
