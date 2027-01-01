@@ -1,0 +1,189 @@
+{
+  "date": "2027-01-01",
+  "edition": "pm",
+  "briefing_path": "briefings/2027-01-01-pm.md",
+  "stats": {
+    "candidates": 23,
+    "security": 12,
+    "trend": 5,
+    "pr": 2,
+    "column": 1,
+    "not_security": 3,
+    "events": 8
+  },
+  "events": [
+    {
+      "slug": "seoul-national-univ-mail-breach",
+      "title": "서울대 구글 메일 이용자 개인정보 유출",
+      "category": "침해사고",
+      "summary": "외부 유지보수 업체 해킹으로 서울대 구글 메일 이용자 개인정보 유출",
+      "cves": []
+    },
+    {
+      "slug": "volvo-korea-data-breach",
+      "title": "볼보자동차코리아 딜러관리시스템 해킹으로 개인정보 유출 우려",
+      "category": "침해사고",
+      "summary": "볼보코리아 딜러관리시스템에 외부 비인가 접근이 발생해 고객 개인정보 유출 우려 제기",
+      "cves": []
+    },
+    {
+      "slug": "hy-data-breach",
+      "title": "hy 전자서명 시스템 외부 침입으로 개인정보 유출",
+      "category": "침해사고",
+      "summary": "hy 전자서명 시스템 외부 비정상 접근으로 임직원과 매니저 정보 유출",
+      "cves": []
+    },
+    {
+      "slug": "sono-international-data-breach",
+      "title": "소노인터내셔널 내부 설정 오류로 고객 정보 유출",
+      "category": "침해사고",
+      "summary": "소노인터내셔널 시스템 설정 오류로 고객의 입퇴실일과 차량번호 등 개인정보 유출",
+      "cves": []
+    },
+    {
+      "slug": "woongjin-data-breach",
+      "title": "웅진 지주사 및 ERP 고객지원 서버 개인정보 유출",
+      "category": "침해사고",
+      "summary": "웅진IT 해킹 사고로 임직원 개인정보와 WPMS 계정 암호화된 비밀번호 추가 유출",
+      "cves": []
+    },
+    {
+      "slug": "bdan-platform-data-breach",
+      "title": "디지털 상품거래 플랫폼 비단 해킹으로 자산정보 유출 우려",
+      "category": "침해사고",
+      "summary": "디지털 상품거래 플랫폼 비단이 외부 해킹으로 고객 개인정보와 거래·자산정보 유출 가능성 공지",
+      "cves": []
+    },
+    {
+      "slug": "italy-xchanging-financial-breach",
+      "title": "이탈리아 금융권 IT 위탁사 엑스체인징 해킹으로 고객 정보 노출",
+      "category": "침해사고",
+      "summary": "이탈리아 금융 위탁사 시스템 침해로 증권사 삭소SIM 등 고객 개인정보 유출",
+      "cves": []
+    },
+    {
+      "slug": "yonsei-univ-ransomware-breach",
+      "title": "연세대학교, 랜섬웨어 추정 해킹으로 홈페이지 접속 장애 발생",
+      "category": "침해사고",
+      "summary": "연세대학교 미래캠퍼스 교내 홈페이지 비인가 접근으로 주민등록번호와 학적정보 유출",
+      "cves": []
+    }
+  ],
+  "labels": [
+    {
+      "id": 1044499,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 1043492,
+      "label": "security",
+      "event_slug": "seoul-national-univ-mail-breach"
+    },
+    {
+      "id": 1043434,
+      "label": "security",
+      "event_slug": "sono-international-data-breach"
+    },
+    {
+      "id": 1043567,
+      "label": "security",
+      "event_slug": "seoul-national-univ-mail-breach"
+    },
+    {
+      "id": 1043491,
+      "label": "security",
+      "event_slug": "volvo-korea-data-breach"
+    },
+    {
+      "id": 1043490,
+      "label": "security",
+      "event_slug": "hy-data-breach"
+    },
+    {
+      "id": 1043489,
+      "label": "security",
+      "event_slug": "sono-international-data-breach"
+    },
+    {
+      "id": 1044141,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 1043488,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 1043487,
+      "label": "security",
+      "event_slug": "yonsei-univ-ransomware-breach"
+    },
+    {
+      "id": 1044167,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 1043486,
+      "label": "security",
+      "event_slug": "woongjin-data-breach"
+    },
+    {
+      "id": 1043485,
+      "label": "security",
+      "event_slug": "bdan-platform-data-breach"
+    },
+    {
+      "id": 1043484,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 1045621,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 1044561,
+      "label": "security",
+      "event_slug": "italy-xchanging-financial-breach"
+    },
+    {
+      "id": 1044560,
+      "label": "security",
+      "event_slug": "italy-xchanging-financial-breach"
+    },
+    {
+      "id": 1045259,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 1044559,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 1044558,
+      "label": "security",
+      "event_slug": "seoul-national-univ-mail-breach"
+    },
+    {
+      "id": 1046285,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 1046281,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 1046411,
+      "label": "column",
+      "event_slug": null
+    }
+  ]
+}
