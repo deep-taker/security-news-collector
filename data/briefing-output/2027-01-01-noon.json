@@ -1,0 +1,218 @@
+{
+  "date": "2027-01-01",
+  "edition": "noon",
+  "briefing_path": "briefings/2027-01-01-noon.md",
+  "stats": {
+    "candidates": 35,
+    "security": 25,
+    "trend": 6,
+    "pr": 1,
+    "column": 1,
+    "not_security": 2,
+    "events": 3
+  },
+  "events": [
+    {
+      "slug": "government-cybersecurity-comprehensive-measures",
+      "title": "정부, AI 해킹 대응 및 과징금 강화 등 사이버보안 종합대책 발표",
+      "category": "정책·제도",
+      "summary": "정부가 핵심 시스템 보안점검과 보안 특화 AI 조기 투입 등 종합대책 발표",
+      "cves": []
+    },
+    {
+      "slug": "france-gov-cyber-incident",
+      "title": "프랑스 하원 및 공공망 연쇄 해킹으로 수사 착수",
+      "category": "침해사고",
+      "summary": "프랑스 하원과 지적정보 등 공공망이 연쇄 해킹을 당해 검찰이 수사에 착수함",
+      "cves": []
+    },
+    {
+      "slug": "datadog-data-breach",
+      "title": "미국 데이터독 해킹으로 협력사 인증키 노출",
+      "category": "침해사고",
+      "summary": "데이터독이 직원 계정 유출로 해킹을 당해 협력사 API 인증키 등 정보 노출",
+      "cves": []
+    }
+  ],
+  "labels": [
+    {
+      "id": 1041060,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1041061,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1040547,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1040546,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1041892,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 1041890,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1041687,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 1041686,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 1041917,
+      "label": "security",
+      "event_slug": "datadog-data-breach"
+    },
+    {
+      "id": 1042311,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1041226,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1041914,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 1041225,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1042412,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1042821,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 1042411,
+      "label": "security",
+      "event_slug": "datadog-data-breach"
+    },
+    {
+      "id": 1042362,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1042410,
+      "label": "security",
+      "event_slug": null,
+      "line": "마이크로소프트 AI 부문 CEO가 올해 국가 핵심 기반시설 해킹과 AI 통제 상실 사고를 경고했다"
+    },
+    {
+      "id": 1042361,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1042819,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 1042409,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1042360,
+      "label": "security",
+      "event_slug": null,
+      "line": "미국 AI 기업 앤트로픽이 해킹 시도를 탐지하고 차단했으며 AI 개발보다 보안을 강화하겠다고 밝혔다"
+    },
+    {
+      "id": 1042816,
+      "label": "pr",
+      "event_slug": null
+    },
+    {
+      "id": 1042359,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1042815,
+      "label": "trend",
+      "event_slug": null
+    },
+    {
+      "id": 1042408,
+      "label": "not_security",
+      "event_slug": null
+    },
+    {
+      "id": 1042358,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1043042,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1042959,
+      "label": "security",
+      "event_slug": "government-cybersecurity-comprehensive-measures"
+    },
+    {
+      "id": 1042310,
+      "label": "column",
+      "event_slug": null,
+      "line": "자율해킹이 국가 안보와 일상을 위협하는 치명적 변수로 부상해 철저한 대비가 시급하다"
+    },
+    {
+      "id": 1043044,
+      "label": "security",
+      "event_slug": "france-gov-cyber-incident"
+    },
+    {
+      "id": 1043043,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1042309,
+      "label": "security",
+      "event_slug": null
+    },
+    {
+      "id": 1042308,
+      "label": "security",
+      "event_slug": "france-gov-cyber-incident"
+    },
+    {
+      "id": 1043039,
+      "label": "security",
+      "event_slug": null,
+      "line": "국정원 정부 보안업무 평가에서 금융위원회가 미흡 등급을 받았고 과기정통부는 양호로 상승했다"
+    }
+  ]
+}
